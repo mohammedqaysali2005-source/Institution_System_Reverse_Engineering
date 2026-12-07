@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1040" width="1560" height="1040" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect width="1560" height="1040" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1560" height="72" fill="#1b305a"/>
+  <text x="1530" y="33" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">خريطة الاعتماديات البيانية والربط الوظيفي الشامل (Data Dependency Map — PH-06)</text>
+  <text x="1530" y="56" text-anchor="end" fill="#cbd5e1" font-size="13">ربط الشاشات والتقارير (180 عنصراً) ← الوظائف (FUN-001..035) ← القيم المحسوبة وتغييرات الحالة ← الجداول (40 + 10) والعروض (30)</text>
+
+  <!-- Column 1 (Right): Actors, Screens & Reports -->
+  <rect x="1185" y="88" width="350" height="770" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <rect x="1185" y="88" width="350" height="38" rx="10" fill="#1e3a8a"/>
+  <text x="1360" y="112" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">1. الأدوار والشاشات والتقارير (UI / Actors)</text>
+
+  <rect x="1202" y="142" width="316" height="115" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="1506" y="164" text-anchor="end" fill="#1e3a8a" font-size="12.5" font-weight="bold">الأدوار ومجموعات الصلاحيات (116 عمود bit)</text>
+  <text x="1506" y="185" text-anchor="end" fill="#334155" font-size="11">• 5 مجموعات فعلية في users (13 مستخدماً)</text>
+  <text x="1506" y="204" text-anchor="end" fill="#334155" font-size="11">• 4 نطاقات رؤية (أنا / القسم / الإدارة / الكل)</text>
+  <text x="1506" y="223" text-anchor="end" fill="#b91c1c" font-size="11">• قيد ثابت: زر التوجيه الحر باسم "هاني نواس"</text>
+  <text x="1506" y="242" text-anchor="end" fill="#64748b" font-size="10.5">• 12 صلاحية معطلة كلياً و12 مشتركة للجميع</text>
+
+  <rect x="1202" y="274" width="316" height="232" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="1506" y="296" text-anchor="end" fill="#1e3a8a" font-size="12.5" font-weight="bold">الشاشات الفعالة والميتة (110 شاشة رئيسية)</text>
+  <text x="1506" y="318" text-anchor="end" fill="#334155" font-size="11">• الإقلاع واللوحة (19): SplScr, pass, g_mainform</text>
+  <text x="1506" y="338" text-anchor="end" fill="#334155" font-size="11">• السجل العقاري (12): tamem, *_inbox, tawgih</text>
+  <text x="1506" y="358" text-anchor="end" fill="#334155" font-size="11">• الوارد والصادر (28): new_*, wared*, sader*</text>
+  <text x="1506" y="378" text-anchor="end" fill="#334155" font-size="11">• الأرشفة والصناديق (16): frm_attch*, frm_faw</text>
+  <text x="1506" y="398" text-anchor="end" fill="#334155" font-size="11">• الإدارة والمرجعيات (20): props, userscontrol</text>
+  <text x="1506" y="418" text-anchor="end" fill="#334155" font-size="11">• التواصل والطباعة والنسخ (15): SendEMail1, backup</text>
+  <text x="1506" y="440" text-anchor="end" fill="#b91c1c" font-size="10.5">• منها 9 شاشات ميتة/غير مربوطة (Admin, koko...)</text>
+  <text x="1506" y="460" text-anchor="end" fill="#b45309" font-size="10.5">• 38 وحدة مساعدة (Cover2022, All_waradFinl)</text>
+  <text x="1506" y="480" text-anchor="end" fill="#b91c1c" font-size="10.5">• 8 برامج EXE مفقودة (\Scanner, \Eng, \Doc...)</text>
+
+  <rect x="1202" y="524" width="316" height="316" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+  <text x="1506" y="546" text-anchor="end" fill="#92400e" font-size="12.5" font-weight="bold">تبعيات التقارير (30 تقريراً: REP-001..030)</text>
+  <text x="1506" y="568" text-anchor="end" fill="#334155" font-size="11">• تقارير السجل (REP-001..005): tamem + tamem_sub</text>
+  <text x="1506" y="586" text-anchor="end" fill="#334155" font-size="10.5">  و notes و all_tamem_t و tamem_inbox</text>
+  <text x="1506" y="608" text-anchor="end" fill="#334155" font-size="11">• تقارير الوارد (REP-006..012): wared + wared_sub</text>
+  <text x="1506" y="626" text-anchor="end" fill="#334155" font-size="10.5">  و notes و wared_inbox و k_taslem_w</text>
+  <text x="1506" y="648" text-anchor="end" fill="#334155" font-size="11">• تقارير الصادر (REP-013..019): sader + sader_sub</text>
+  <text x="1506" y="666" text-anchor="end" fill="#b91c1c" font-size="10.5">  خلل: all_tamem_t تستدعي REP-018 للصادر!</text>
+  <text x="1506" y="688" text-anchor="end" fill="#334155" font-size="11">• الباركود والأرشفة (REP-020..022): barcode, Tb_Files</text>
+  <text x="1506" y="708" text-anchor="end" fill="#64748b" font-size="10.5">• تقارير مبيعات/محاسبة ميتة (REP-023..024)</text>
+  <text x="1506" y="730" text-anchor="end" fill="#b91c1c" font-size="11">• Crystal المساعدة (REP-025..030): Cover2022</text>
+  <text x="1506" y="748" text-anchor="end" fill="#b91c1c" font-size="10.5">  (D:\cover.txt) و All_waradFinl [انهيار تشغيل]</text>
+  <text x="1506" y="772" text-anchor="end" fill="#92400e" font-size="10.5">• الترويسة والشعار: كل التقارير تعتمد prop.logo_img</text>
+  <text x="1506" y="794" text-anchor="end" fill="#b45309" font-size="10.5">• تقارير خارجية مفقودة: \Rep.exe و \RepSajal.exe</text>
+
+  <!-- Column 2 (Center-Right): Functions & Multi-Table Hubs -->
+  <rect x="815" y="88" width="350" height="770" rx="10" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.8"/>
+  <rect x="815" y="88" width="350" height="38" rx="10" fill="#6b21a8"/>
+  <text x="990" y="112" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">2. الوظائف والعمليات متعددة الجداول (FUN / BR)</text>
+
+  <rect x="832" y="142" width="316" height="106" rx="8" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="1136" y="164" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">تأسيس الجلسة والمراقبة (FUN-001..006)</text>
+  <text x="1136" y="185" text-anchor="end" fill="#334155" font-size="11">• FUN-003 (pass2): يقرأ users + hikal ويكتب logs</text>
+  <text x="1136" y="204" text-anchor="end" fill="#334155" font-size="11">• FUN-004 (contorolform): يقرأ prop + \View.txt</text>
+  <text x="1136" y="223" text-anchor="end" fill="#334155" font-size="11">• FUN-005 (timer_noti): يراقب 3 جداول *_sub</text>
+
+  <rect x="832" y="264" width="316" height="224" rx="8" fill="#ffffff" stroke="#7e22ce" stroke-width="1.6"/>
+  <text x="1136" y="286" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">أكبر الوظائف متعددة الجداول (Multi-Table Hubs)</text>
+  <text x="1136" y="308" text-anchor="end" fill="#1e3a8a" font-size="11" font-weight="bold">• FUN-009 (tawgih_tamem — 9 كيانات):</text>
+  <text x="1136" y="326" text-anchor="end" fill="#334155" font-size="10.5">  يقرأ hikal/hikal_flow ويدرج tamem_sub/notes/rodod/Tb_Files</text>
+  <text x="1136" y="346" text-anchor="end" fill="#1e3a8a" font-size="11" font-weight="bold">• FUN-024 (props — 12+ جدولاً):</text>
+  <text x="1136" y="364" text-anchor="end" fill="#334155" font-size="10.5">  إعداد prop + حذف المرجعيات 8 + users + w_s_kind + Tb_Files</text>
+  <text x="1136" y="384" text-anchor="end" fill="#1e3a8a" font-size="11" font-weight="bold">• FUN-013/017 (wared / sader — 8+ جداول):</text>
+  <text x="1136" y="402" text-anchor="end" fill="#334155" font-size="10.5">  ربط ثنائي wared&lt;-&gt;sader + notes + *_sub + Tb_Files + gehat</text>
+  <text x="1136" y="422" text-anchor="end" fill="#b91c1c" font-size="11" font-weight="bold">• FUN-008/014/018 (الحذف المتسلسل all_*):</text>
+  <text x="1136" y="440" text-anchor="end" fill="#b91c1c" font-size="10.5">  يحذف *_sub, notes, mail_out, Tb_Files ويغفل rodod دوماً!</text>
+  <text x="1136" y="460" text-anchor="end" fill="#334155" font-size="10.5">• FUN-010/015/019 (الصناديق): Views *_inbox* + notes + rodod</text>
+
+  <rect x="832" y="504" width="316" height="162" rx="8" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="1136" y="526" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">وظائف الأرشفة والتواصل والنسخ (FUN-020..035)</text>
+  <text x="1136" y="548" text-anchor="end" fill="#334155" font-size="11">• FUN-020..023 (MOD-05): Tb_Files, w_s_kind, fill_tree</text>
+  <text x="1136" y="568" text-anchor="end" fill="#b91c1c" font-size="10.5">  تصطدم بغياب arch_user و kesm وانهيار files_out</text>
+  <text x="1136" y="590" text-anchor="end" fill="#334155" font-size="11">• FUN-029/030 (MOD-08): mail_out/morfakat و sms_out/temp</text>
+  <text x="1136" y="610" text-anchor="end" fill="#334155" font-size="11">• FUN-027/028 (MOD-07): barcode + sys.databases + D:\Backup</text>
+  <text x="1136" y="630" text-anchor="end" fill="#334155" font-size="11">• FUN-031/032 (MOD-09): Cover2022 + البرامج المفقودة</text>
+
+  <rect x="832" y="682" width="316" height="158" rx="8" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.4"/>
+  <text x="1136" y="704" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">ترابط حالات الاستخدام والقواعد (UC &amp; BR)</text>
+  <text x="1136" y="726" text-anchor="end" fill="#334155" font-size="11">• 18 حالة استخدام (UC-001..018) تغطي كل الوظائف</text>
+  <text x="1136" y="746" text-anchor="end" fill="#334155" font-size="11">• 45 قاعدة عمل (BR-001..045) مدمجة بـ 95% في VB.NET</text>
+  <text x="1136" y="766" text-anchor="end" fill="#b45309" font-size="11">• 0 قواعد CHECK أو FK مفروضة داخل SQL Server</text>
+  <text x="1136" y="786" text-anchor="end" fill="#334155" font-size="11">• كافة التحديثات تتجاوز الطبقة المخزنة (0 SPs)</text>
+
+  <!-- Column 3 (Center-Left): Computed Values, State Changes & Tx Deps -->
+  <rect x="425" y="88" width="370" height="770" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <rect x="425" y="88" width="370" height="38" rx="10" fill="#166534"/>
+  <text x="610" y="112" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">3. القيم المحسوبة، تغييرات الحالة، والتاريخي</text>
+
+  <rect x="442" y="142" width="336" height="196" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="766" y="164" text-anchor="end" fill="#14532d" font-size="12.5" font-weight="bold">القيم المحسوبة (Calculated Values)</text>
+  <text x="766" y="186" text-anchor="end" fill="#334155" font-size="11">1. الترقيم MAX()+1: maxid_tamem (بقيد ثابت h_yr='1447')</text>
+  <text x="766" y="205" text-anchor="end" fill="#334155" font-size="10.5">   و maxid_wared / maxid_sader عبر View un_id</text>
+  <text x="766" y="226" text-anchor="end" fill="#334155" font-size="11">2. تركيب المفتاح id_ky: &lt;t_id&gt;-&lt;branch&gt;-&lt;yr&gt;-&lt;h_yr&gt;</text>
+  <text x="766" y="246" text-anchor="end" fill="#334155" font-size="11">3. التاريخ الهجري m_date: UmAlQuraCalendar بـ .NET (99.98%)</text>
+  <text x="766" y="266" text-anchor="end" fill="#334155" font-size="11">4. المهل والتنبيهات: date_b_rd = b_date + khlal</text>
+  <text x="766" y="285" text-anchor="end" fill="#334155" font-size="10.5">   و DATEADD(Day, -khlal, rd_b_date) في Views (*_w_rd)</text>
+  <text x="766" y="306" text-anchor="end" fill="#334155" font-size="11">5. مؤشرات الإنجاز: baky المتبقية + sum_Sajal / View_1</text>
+  <text x="766" y="325" text-anchor="end" fill="#334155" font-size="10.5">6. تشفير الاتصال TripleDES('123') وتحويل SMS إلى Unicode Hex</text>
+
+  <rect x="442" y="354" width="336" height="190" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="766" y="376" text-anchor="end" fill="#14532d" font-size="12.5" font-weight="bold">تغييرات الحالة وتأثير المشغل (State Changes)</text>
+  <text x="766" y="398" text-anchor="end" fill="#334155" font-size="11">• الاطلاع: t_open0 (0 -&gt; 1) وتحديث t_open_date في *_inbox</text>
+  <text x="766" y="418" text-anchor="end" fill="#334155" font-size="11">• الاستلام: SureDone (0 -&gt; 1) في taked/taked_t [يُغفل في taked_s]</text>
+  <text x="766" y="438" text-anchor="end" fill="#334155" font-size="11">• الإنجاز: tam=1 و enjaz=1 [تغفلهما tawgih_tamem/sader]</text>
+  <text x="766" y="458" text-anchor="end" fill="#b91c1c" font-size="11">• انتكاس التراجع: Trigger update_delt يعيد tam=0, enjaz=0</text>
+  <text x="766" y="478" text-anchor="end" fill="#b91c1c" font-size="11">• تلوث الحالة: wared_inbox.Button10 يكتب @etaha في w_m_hala</text>
+  <text x="766" y="498" text-anchor="end" fill="#334155" font-size="11">• التعليق: tamem.w_m_hala (10 أسباب) بلا تحديث لـ tamem_sub</text>
+  <text x="766" y="518" text-anchor="end" fill="#334155" font-size="11">• الإتاحة والحذف المنطقي: etaha (متاح/مغلق) و w_s_kind.dell</text>
+
+  <rect x="442" y="560" width="336" height="145" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="766" y="582" text-anchor="end" fill="#115e59" font-size="12.5" font-weight="bold">تبعيات التسلسل المعاملاتي (Tx Dependencies)</text>
+  <text x="766" y="604" text-anchor="end" fill="#334155" font-size="11">• بوابة الإلزام: pass -&gt; GlobalVariables2 -&gt; كافة الشاشات</text>
+  <text x="766" y="624" text-anchor="end" fill="#334155" font-size="11">• التجهيز المسبق: FaxColl/t_outlook -&gt; إلزام folder_w_s عند الحفظ</text>
+  <text x="766" y="644" text-anchor="end" fill="#334155" font-size="11">• الربط الدائري: wared &lt;-&gt; sader عبر update_wared/update_sader</text>
+  <text x="766" y="664" text-anchor="end" fill="#334155" font-size="11">• المسار المعكوس: hikal_flow (to_edara -&gt; edara) يوجه tamem_sub</text>
+  <text x="766" y="684" text-anchor="end" fill="#334155" font-size="11">• الحذف النصفي: dell_sub_* لا يحذف rodod</text>
+
+  <rect x="442" y="720" width="336" height="120" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="766" y="742" text-anchor="end" fill="#9f1239" font-size="12.5" font-weight="bold">السجلات التاريخية والأثر الجنائي (Historical Data)</text>
+  <text x="766" y="764" text-anchor="end" fill="#881337" font-size="11">• 10,333 يتيماً: أثر حذف 402 معاملة تاريخية من tamem</text>
+  <text x="766" y="784" text-anchor="end" fill="#881337" font-size="11">• 62.47% من tamem_sub يعود لموظفين محذوفين من hikal</text>
+  <text x="766" y="804" text-anchor="end" fill="#881337" font-size="11">• 2,004 ملاحظة 'wared' تخص tamem (2022–2023) + فجوة 2024</text>
+  <text x="766" y="824" text-anchor="end" fill="#881337" font-size="11">• سجل logs (6 صفوف) و wared (حتى 2026-11-29 محلياً)</text>
+
+  <!-- Column 4 (Left): Entities, Views & Unverified Data -->
+  <rect x="25" y="88" width="380" height="770" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="1.8"/>
+  <rect x="25" y="88" width="380" height="38" rx="10" fill="#854d0e"/>
+  <text x="215" y="112" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">4. كيانات Amran (40+10) والفجوات (UDM)</text>
+
+  <rect x="42" y="142" width="346" height="236" rx="8" fill="#ffffff" stroke="#a16207" stroke-width="1.6"/>
+  <text x="376" y="164" text-anchor="end" fill="#713f12" font-size="12.5" font-weight="bold">نقاط الارتكاز البيانية (High-Coupling Entities)</text>
+  <text x="376" y="186" text-anchor="end" fill="#1e3a8a" font-size="11" font-weight="bold">• Tb_Files (27 شاشة / 7 وحدات) — 13.02MB BLOB/Disk</text>
+  <text x="376" y="206" text-anchor="end" fill="#1e3a8a" font-size="11" font-weight="bold">• hikal (22 شاشة / 6 وحدات) — مرجع الموظفين</text>
+  <text x="376" y="226" text-anchor="end" fill="#1e3a8a" font-size="11" font-weight="bold">• notes (20 شاشة / 4 وحدات) — 11,129 صفاً</text>
+  <text x="376" y="246" text-anchor="end" fill="#1e3a8a" font-size="11" font-weight="bold">• users (17 شاشة / 4 وحدات) — 133 عموداً</text>
+  <text x="376" y="266" text-anchor="end" fill="#334155" font-size="11">• mail_out (12) | sader (12) | wared (10) | wared_sub (9)</text>
+  <text x="376" y="286" text-anchor="end" fill="#334155" font-size="11">• w_s_kind (9) | sader_sub (8) | tamem_sub (7) | tamem (5)</text>
+  <text x="376" y="306" text-anchor="end" fill="#334155" font-size="11">• المرجعيات (edarat, aksam, gehat, halat, mashro, momlah)</text>
+  <text x="376" y="326" text-anchor="end" fill="#334155" font-size="11">• الإعدادات والطباعة (prop, barcode, multi_barcode)</text>
+  <text x="376" y="346" text-anchor="end" fill="#334155" font-size="11">• الردود والتدقيق (rodod 4,825 | logs 6)</text>
+  <text x="376" y="366" text-anchor="end" fill="#b45309" font-size="10.5">• 38 علاقة منطقية: 30 VERIFIED | 3 INFERRED | 5 UNKNOWN</text>
+
+  <rect x="42" y="394" width="346" height="150" rx="8" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="376" y="416" text-anchor="end" fill="#713f12" font-size="12.5" font-weight="bold">ربط العروض البرمجية (30 Views: VW-001..030)</text>
+  <text x="376" y="438" text-anchor="end" fill="#15803d" font-size="11">• 17 View مستهلكة مباشرة في IL (*_inbox, all_tamem_t, un_id, fill_tree)</text>
+  <text x="376" y="458" text-anchor="end" fill="#b45309" font-size="11">• 13 View غير مرجوعة في EXE الرئيسي (sum_Sajal, View_1, *_stic...)</text>
+  <text x="376" y="478" text-anchor="end" fill="#b91c1c" font-size="11">• خلل View: wared_inbox3 تقرأ tamem بدلاً من wared</text>
+  <text x="376" y="498" text-anchor="end" fill="#334155" font-size="11">• تكرار عروض: out == out_sader و tamem_inbox2 == tamemFalse</text>
+  <text x="376" y="518" text-anchor="end" fill="#334155" font-size="10.5">• استدعاءات تقارير/بحث: out_wared/out_sader في files_out</text>
+
+  <rect x="42" y="560" width="346" height="280" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="376" y="582" text-anchor="end" fill="#991b1b" font-size="12.5" font-weight="bold">الربط غير المتحقق والمفقود (UDM-001..022)</text>
+  <text x="376" y="604" text-anchor="end" fill="#991b1b" font-size="11" font-weight="bold">1. 10 جداول كود مفقودة من Amran:</text>
+  <text x="376" y="623" text-anchor="end" fill="#334155" font-size="10.5">   arch_user, kesm, files, kinds_frist_r, Tb_Users, Tb_Setting,</text>
+  <text x="376" y="641" text-anchor="end" fill="#334155" font-size="10.5">   AppUserSkins, AppUserBackGrounds, ids, sub_gornal</text>
+  <text x="376" y="662" text-anchor="end" fill="#991b1b" font-size="11" font-weight="bold">2. 6 جداول بالقاعدة بلا شاشة بالبرنامج:</text>
+  <text x="376" y="681" text-anchor="end" fill="#334155" font-size="10.5">   PropRequest* (3 جداول=817 صفاً), aksamSajal, Visitors, w_eng, QRCode, docx_Files</text>
+  <text x="376" y="702" text-anchor="end" fill="#991b1b" font-size="11" font-weight="bold">3. 11 جدولاً بـ 0 صف محلياً (مثل sader*, mail_out, sms_out)</text>
+  <text x="376" y="722" text-anchor="end" fill="#334155" font-size="10.5">   تعذر اختبارها ديناميكياً دون قاعدة الإنتاج Aldiwan</text>
+  <text x="376" y="743" text-anchor="end" fill="#991b1b" font-size="11" font-weight="bold">4. حواجز التشغيل الحي:</text>
+  <text x="376" y="762" text-anchor="end" fill="#334155" font-size="10.5">   97 شاشة محجوبة بحساب اختباري + انهيار All_waradFinl.exe</text>
+  <text x="376" y="782" text-anchor="end" fill="#334155" font-size="10.5">   + 8 EXEs مفقودة + 12 صلاحية users بدون استخدام مرئي</text>
+
+  <!-- Cross-Column Flow Arrows -->
+  <line x1="1185" y1="200" x2="1168" y2="200" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="1185" y1="380" x2="1168" y2="380" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="1185" y1="640" x2="1168" y2="640" stroke="#d97706" stroke-width="2.2" marker-end="url(#arrO)"/>
+
+  <line x1="815" y1="240" x2="798" y2="240" stroke="#15803d" stroke-width="2.2" marker-end="url(#arrG)"/>
+  <line x1="815" y1="450" x2="798" y2="450" stroke="#15803d" stroke-width="2.2" marker-end="url(#arrG)"/>
+  <line x1="815" y1="630" x2="798" y2="630" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrG)"/>
+
+  <line x1="425" y1="260" x2="408" y2="260" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="425" y1="470" x2="408" y2="470" stroke="#d97706" stroke-width="2.2" marker-end="url(#arrO)"/>
+  <line x1="425" y1="740" x2="408" y2="740" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrR)"/>
+
+  <!-- Bottom Quantitative Summary Bar -->
+  <rect x="25" y="878" width="1510" height="138" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="1515" y="904" text-anchor="end" fill="#1e293b" font-size="13.5" font-weight="bold">ملخص التغطية التحليلية للربط بين الوظائف والبيانات (Traceability Coverage Summary — PH-06)</text>
+  <text x="1515" y="930" text-anchor="end" fill="#1e3a8a" font-size="12">• الشاشات والتقارير والوحدات: 180 عنصراً مربوطة 100% ← 35 وظيفة (FUN-001..035) ← 18 حالة استخدام (UC-001..018) ← 45 قاعدة عمل (BR-001..045).</text>
+  <text x="1515" y="954" text-anchor="end" fill="#14532d" font-size="12">• التغطية البيانية: 50 كياناً (40 جدولاً في Amran + 10 جداول مفقودة بالكود) + 30 عرضاً (Views) + 38 علاقة منطقية + 30 تقريراً مدمجاً ومساعداً.</text>
+  <text x="1515" y="978" text-anchor="end" fill="#991b1b" font-size="12" font-weight="bold">• رصد المجاهيل الموثق (Unverified Register): 22 بنداً مصنفاً (UDM-001..022) يشمل 10 جداول مفقودة، 8 EXEs مفقودة، 8 كيانات معزولة بالقاعدة، 13 عرضاً غير مقروء، وخادم الإنتاج المنقطع.</text>
+</svg>

@@ -1,0 +1,33 @@
+flowchart LR
+    CORE["11نظام تراسل 2022.exe\n(VB.NET + DevExpress v21.2)"]
+
+    subgraph OUT["1. التقارير والقوالب (30 + 9 ملفات)"]
+        XR["24 XtraReport مدمج\nREP-001..024 + PDF/Image Export"]
+        CR["6 Crystal Reports\nCover2022 + All_waradFinl [CRASH]"]
+        TPL["قوالب القرص\n4 .docx + 4 .rpt + bar_p2.repx (v16.2)"]
+    end
+
+    subgraph EXT["2. التكاملات الخارجية"]
+        SMS["mobily.ws HTTP API (+966)\nBalance + SendMessage"]
+        MAIL["SMTP (SendEMail1) + Outlook COM\n+ WhatsApp Web"]
+        MISS["8 EXEs مفقودة\n\Scanner, \Eng, \Doc, \Rep..."]
+        SUP["AnyDesk.exe / TeamViewerQS [مفقود]"]
+    end
+
+    subgraph DEV["3. الأجهزة والملفات المحلية"]
+        HW["InstalledPrinters (A4/باركود)\nماسح ضوئي: 0 أجهزة PnP"]
+        TXT["13 ملف .txt + user.config\nconn.txt / conn.dll / D:\cover.txt"]
+        REG["HKCU\International\ndd/MM/yyyy + D:\mlafat / D:\Backup"]
+    end
+
+    subgraph OPS["4. الروتين والجدولة"]
+        TMR["timer_noti_Tick\nاستطلاع دوري للصناديق"]
+        BAK["g_mainform_FormClosing\nu_bak_ok -> D:\Backup"]
+        MAN["كشوف k_taslem* + arc_atten2\n+ edit_atten* + صيانة props"]
+    end
+
+    CORE --> XR & CR & TPL
+    CORE --> SMS & MAIL & SUP
+    CORE -.->|"فشل التشغيل"| MISS
+    CORE --> HW & TXT & REG
+    CORE --> TMR & BAK & MAN

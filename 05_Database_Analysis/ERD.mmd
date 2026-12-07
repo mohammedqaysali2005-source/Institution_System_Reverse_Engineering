@@ -1,0 +1,87 @@
+erDiagram
+    %% Logical ERD for Amran (0 Physical Foreign Keys — All Relationships Logical Only)
+
+    tamem ||..o{ tamem_sub : "REL-001 id_ky=id_ky_sub [VERIFIED]"
+    tamem_sub ||..o{ tamem_sub : "REL-002 ParentFieldName [VERIFIED]"
+    tamem_sub ||..o{ rodod : "REL-003 oto_sub+tbl_kind [VERIFIED]"
+    tamem ||..o{ notes : "REL-004 id_ky+tbl_kind [VERIFIED]"
+
+    wared ||..o{ wared_sub : "REL-005 id_ky=id_ky_sub [VERIFIED]"
+    wared_sub ||..o{ wared_sub : "REL-006 ParentFieldName [VERIFIED]"
+    wared_sub ||..o{ rodod : "REL-007 oto_sub+tbl_kind [VERIFIED]"
+    wared ||..o{ notes : "REL-008 id_ky+tbl_kind [VERIFIED]"
+
+    sader ||..o{ sader_sub : "REL-009 id_ky=id_ky_sub [VERIFIED]"
+    sader_sub ||..o{ sader_sub : "REL-010 ParentFieldName [VERIFIED]"
+    sader_sub ||..o{ rodod : "REL-011 oto_sub+tbl_kind [INFERRED]"
+    sader ||..o{ notes : "REL-012 id_ky+tbl_kind [VERIFIED]"
+    wared o{..o{ sader : "REL-013 link_sader/link_wared [VERIFIED]"
+
+    tamem ||..o{ Tb_Files : "REL-014 id_ky+tbl_kind [VERIFIED]"
+    wared ||..o{ Tb_Files : "REL-014 id_ky+tbl_kind [VERIFIED]"
+    sader ||..o{ Tb_Files : "REL-014 id_ky+tbl_kind [VERIFIED]"
+
+    tamem ||..o{ mail_out : "REL-015 id_ky+tabel_kind [VERIFIED]"
+    wared ||..o{ mail_out : "REL-015 id_ky+tabel_kind [VERIFIED]"
+    sader ||..o{ mail_out : "REL-015 id_ky+tabel_kind [VERIFIED]"
+    hikal ||..o{ mail_out : "REL-016 u_nom=from_u_nom [VERIFIED]"
+
+    users ||..o{ tamem : "REL-017 U_username=UserCreated [VERIFIED]"
+    users ||..o{ wared : "REL-017 U_username=UserCreated [VERIFIED]"
+    users ||..o{ sader : "REL-017 U_username=UserCreated [VERIFIED]"
+    hikal ||..o{ users : "REL-018 u_nom=emplo_id [VERIFIED]"
+    users ||..o{ user_year_h : "REL-019 U_username [VERIFIED]"
+    hikal ||..o{ sub_sender : "REL-020 u_nom [VERIFIED]"
+    hikal ||..o{ tamem_sub : "REL-021 from_u_nom/to_u_nom [VERIFIED]"
+
+    aksam ||..o{ hikal : "REL-022 k_nom [VERIFIED]"
+    edarat ||..o{ hikal : "REL-023 edara [VERIFIED]"
+    hikal_flow ||..o{ tamem_sub : "REL-024 inverted flow template [VERIFIED]"
+    gehat ||..o{ wared : "REL-025 w_geha_nom [VERIFIED]"
+    gehat ||..o{ sader : "REL-025 s_geha_nom [VERIFIED]"
+    mashro ||..o{ tamem : "REL-026 project [VERIFIED]"
+    halat ||..o{ tamem : "REL-027 w_m_hala [VERIFIED]"
+
+    w_s_kind ||..o{ w_s_kind : "REL-028 p_id self tree [VERIFIED]"
+    w_s_kind ||..o{ w_s_kind_perm : "REL-029 id=w_s_id [VERIFIED]"
+    hikal ||..o{ w_s_kind_perm : "REL-030 u_nom [VERIFIED]"
+    users ||..o{ logs : "REL-031 user_name [INFERRED]"
+
+    PropRequest ||..o{ PropRequestSub : "REL-032 RequestID [INFERRED]"
+    PropStructure ||..o{ PropRequestSub : "REL-033 PositionID [INFERRED]"
+
+    tamem {
+        int oto PK
+        int t_id
+        nvarchar id_ky
+        nvarchar w_m_hala
+        nvarchar project
+    }
+    tamem_sub {
+        int oto_sub PK
+        nvarchar id_ky_sub
+        int ParentFieldName
+        bit tam
+        bit enjaz
+        bit SureDone
+    }
+    users {
+        int id PK
+        nvarchar U_username
+        nvarchar U_pasward "Plaintext"
+        nvarchar emplo_id
+    }
+    hikal {
+        int k_oto PK
+        nvarchar u_nom
+        nvarchar edara
+        nvarchar kesm_name
+    }
+    Tb_Files {
+        int autoId PK
+        uniqueidentifier id "UQ"
+        nvarchar id_ky
+        nvarchar tbl_kind
+        image Files "0 of 3"
+        varbinary files2 "3 of 3"
+    }

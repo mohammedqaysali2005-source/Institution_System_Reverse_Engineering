@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 1000" width="1540" height="1000" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect width="1540" height="1000" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1540" height="72" fill="#1b305a"/>
+  <text x="1510" y="33" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">معمارية التحكم بالوصول والأمان الحالية As-Is (Security &amp; Access Control — PH-07)</text>
+  <text x="1510" y="56" text-anchor="end" fill="#cbd5e1" font-size="13">توزيع الأدوار الـ 5 (13 مستخدماً مقنّعاً)، الـ 116 بت، نطاقات الرؤية الـ 4، فصل المهام، الثغرات، وفجوات التدقيق في dbo.logs</text>
+
+  <!-- Zone 1 (Right): Authentication & Entry -->
+  <rect x="1155" y="90" width="360" height="440" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <rect x="1155" y="90" width="360" height="36" rx="10" fill="#1e3a8a"/>
+  <text x="1335" y="113" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">1. بوابة المصادقة والاتصال (Auth Gate)</text>
+
+  <rect x="1172" y="142" width="326" height="98" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="1486" y="164" text-anchor="end" fill="#1e3a8a" font-size="12.5" font-weight="bold">اتصال القاعدة وتكوين الدخول</text>
+  <text x="1486" y="185" text-anchor="end" fill="#b91c1c" font-size="11">• conn.txt: TripleDES بمفتاح ثابت MD5("123")</text>
+  <text x="1486" y="204" text-anchor="end" fill="#b91c1c" font-size="11">• كلمات مرور SQL [REDACTED] مدمجة بـ 4 أدوات</text>
+  <text x="1486" y="223" text-anchor="end" fill="#334155" font-size="11">• ريجستري الويندوز: إجبار dd/MM/yyyy</text>
+
+  <rect x="1172" y="254" width="326" height="142" rx="7" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+  <text x="1486" y="276" text-anchor="end" fill="#9f1239" font-size="12.5" font-weight="bold">شاشة الدخول (pass.pass2)</text>
+  <text x="1486" y="297" text-anchor="end" fill="#881337" font-size="11">• كشف كل أسماء المستخدمين في _uname قبل الدخول!</text>
+  <text x="1486" y="316" text-anchor="end" fill="#881337" font-size="11">• مقارنة نصية صريحة U_pasward (13/13 بلا Hashing)</text>
+  <text x="1486" y="335" text-anchor="end" fill="#881337" font-size="11">• حقن SQL (SQLi) + غياب قفل المحاولات والتعقيد</text>
+  <text x="1486" y="354" text-anchor="end" fill="#b91c1c" font-size="11" font-weight="bold">• خلل حظر admin: نسيان Exit Sub يكمل التحقق!</text>
+  <text x="1486" y="373" text-anchor="end" fill="#334155" font-size="10.5">• حقول تدقيق users الخمسة فارغة 100% NULL</text>
+
+  <rect x="1172" y="410" width="326" height="106" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="1486" y="432" text-anchor="end" fill="#1e3a8a" font-size="12.5" font-weight="bold">الجلسة والسياق (GlobalVariables2)</text>
+  <text x="1486" y="453" text-anchor="end" fill="#334155" font-size="11">• تحميل 116 علم صلاحية bit إلى الذاكرة دفعة واحدة</text>
+  <text x="1486" y="472" text-anchor="end" fill="#334155" font-size="11">• تحميل السنة النشطة (user_year_h: 1 صف فقط)</text>
+  <text x="1486" y="491" text-anchor="end" fill="#b45309" font-size="11">• غياب مهلة الخمول Session Timeout أو Token</text>
+
+  <!-- Zone 2 (Center): Verified 5 Anonymized Roles & 116 Permissions -->
+  <rect x="440" y="90" width="695" height="440" rx="10" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.8"/>
+  <rect x="440" y="90" width="695" height="36" rx="10" fill="#6b21a8"/>
+  <text x="787" y="113" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">2. الأدوار المجمَّعة الـ 5 ومصفوفة الـ 116 صلاحية (مقنّعة الهوية: USR-01..USR-13)</text>
+
+  <rect x="795" y="142" width="322" height="114" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.6"/>
+  <text x="1105" y="164" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">ROLE-01 (M1) &amp; ROLE-02 (M2): مسئولو النظام</text>
+  <text x="1105" y="185" text-anchor="end" fill="#334155" font-size="11">• M1 (USR-13): 102/116 بت | الكل | copydb=True</text>
+  <text x="1105" y="204" text-anchor="end" fill="#334155" font-size="11">• M2 (USR-01): 101/116 بت | الكل | copydb=False</text>
+  <text x="1105" y="223" text-anchor="end" fill="#b91c1c" font-size="10.5">• غياب SoD: يجمع إدارة users/prop والتشغيل والنسخ</text>
+  <text x="1105" y="241" text-anchor="end" fill="#64748b" font-size="10.5">• الوحيدان اللذان يملكان صلاحيات tam_* و arch_* و faw_*</text>
+
+  <rect x="458" y="142" width="322" height="114" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.6"/>
+  <text x="768" y="164" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">ROLE-03/04/05 (M3–M5): المستخدمون (11)</text>
+  <text x="768" y="185" text-anchor="end" fill="#334155" font-size="11">• M3 (USR-10, 11): 25/116 بت | الكل (وارد+صادر+بريد)</text>
+  <text x="768" y="204" text-anchor="end" fill="#334155" font-size="11">• M4 (8 مستخدمين): 14/116 بت (الوارد الأساسي + إضافة)</text>
+  <text x="768" y="223" text-anchor="end" fill="#b91c1c" font-size="10.5">• تناقض USR-12: يحمل scope=الكل مثل المدراء!</text>
+  <text x="768" y="241" text-anchor="end" fill="#334155" font-size="10.5">• M5 (USR-03): 13/116 بت | الإدارة | بدون wared_add</text>
+
+  <rect x="458" y="270" width="659" height="122" rx="7" fill="#ffffff" stroke="#9333ea" stroke-width="1.5"/>
+  <text x="1105" y="292" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">نطاقات الرؤية الـ 4 والصلاحيات الفرعية والأخطاء البرمجية</text>
+  <text x="1105" y="313" text-anchor="end" fill="#334155" font-size="11">• نطاق البيانات (u_level2): [أنا فقط] → [القسم] → [الإدارة] → [الكل] (تصفية WHERE داخل VB.NET بلا RLS)</text>
+  <text x="1105" y="333" text-anchor="end" fill="#334155" font-size="11">• 12 صلاحية ممنوحة لـ 13/13 (ehala_all, sms_on, wared_box...) مقابل 12 معطلة 0/13 (wared_edit, wared_dell...)</text>
+  <text x="1105" y="353" text-anchor="end" fill="#b91c1c" font-size="11">• صلاحيات مكسورة: قراءة u_wared_sms_1 في sader.Button4 | قراءة w_s_kind_perm في add_u_sender</text>
+  <text x="1105" y="373" text-anchor="end" fill="#b91c1c" font-size="11">• استثناء صلب بالكود: زر التوجيه الحر _SimpleButton2 مقيد حرفياً بالمستخدم "هاني نواس" في tawgih_tamem</text>
+
+  <rect x="458" y="406" width="659" height="110" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="1105" y="428" text-anchor="end" fill="#92400e" font-size="12.5" font-weight="bold">تحكم الأرشفة والتفويض والديون التاريخية (26 حساباً محذوفاً)</text>
+  <text x="1105" y="449" text-anchor="end" fill="#78350f" font-size="11">• الأرشفة: w_s_kind_perm (0 صف) + add_u_arch معطل لغياب arch_user و kesm في Amran</text>
+  <text x="1105" y="469" text-anchor="end" fill="#78350f" font-size="11">• التفويض: sub_sender (0 صف) • ربط الحساب بموقع واحد في hikal أدى لتعدد حسابات الشخص الواحد سابقاً</text>
+  <text x="1105" y="489" text-anchor="end" fill="#92400e" font-size="11">• في hikal: موظفان بلا حساب users + موظف مكرر بإدارتين + حذف 26 حساباً تاريخياً (99.9%+ من العمليات)</text>
+
+  <!-- Zone 3 (Left): Audit Logging & Data Exposure -->
+  <rect x="25" y="90" width="395" height="440" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <rect x="25" y="90" width="395" height="36" rx="10" fill="#166534"/>
+  <text x="222" y="113" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">3. التدقيق الأمني وكشف البيانات (Audit &amp; PII)</text>
+
+  <rect x="42" y="142" width="360" height="176" rx="7" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="390" y="164" text-anchor="end" fill="#14532d" font-size="12.5" font-weight="bold">تقييم سجل التدقيق (dbo.logs)</text>
+  <text x="390" y="186" text-anchor="end" fill="#334155" font-size="11">• يسجل الدخول الناجح فقط (6 صفوف بين 2024-10 و2026-11)</text>
+  <text x="390" y="206" text-anchor="end" fill="#334155" font-size="11">• الحقول: ip, user_name, m_name, date_time, msg, apr, loc</text>
+  <text x="390" y="226" text-anchor="end" fill="#b91c1c" font-size="11">• 0 تسجيل لمحاولات الدخول الفاشلة أو تعديل الصلاحيات</text>
+  <text x="390" y="246" text-anchor="end" fill="#b91c1c" font-size="11">• 0 تسجيل لحذف المعاملات أو تصدير الملفات أو النسخ</text>
+  <text x="390" y="266" text-anchor="end" fill="#334155" font-size="11">• DateCreated/UserModified توجد بـ 4 جداول فقط دون history</text>
+  <text x="390" y="286" text-anchor="end" fill="#b91c1c" font-size="11">• حذف 402 معاملة تاريخية تم بلا أثر تدقيقي (10,333 يتيماً)</text>
+
+  <rect x="42" y="332" width="360" height="184" rx="7" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="390" y="354" text-anchor="end" fill="#9f1239" font-size="12.5" font-weight="bold">التعرض للبيانات الحساسة (Sensitive Exposure)</text>
+  <text x="390" y="376" text-anchor="end" fill="#881337" font-size="11">• عرض أسماء المواطنين، أرقام البطاقات، والجوالات بلا إخفاء</text>
+  <text x="390" y="396" text-anchor="end" fill="#881337" font-size="11">• تخزين ونقل المرفقات بالقرص D:\mlafat و BLOB بلا تشفير</text>
+  <text x="390" y="416" text-anchor="end" fill="#881337" font-size="11">• بوابة SMS (mobily.ws) و SMTP مخزنة في prop بنص مقروء</text>
+  <text x="390" y="436" text-anchor="end" fill="#881337" font-size="11">• إمكانية كشف كلمات المرور من شاشة userscontrol / DB</text>
+  <text x="390" y="456" text-anchor="end" fill="#881337" font-size="11">• وجود 7 ملفات .pdb و conn.dll النصي في مجلد التوزيع</text>
+  <text x="390" y="476" text-anchor="end" fill="#64748b" font-size="10.5">• PropRequest* (817 صفاً) منفصلة بلا حدود أمان معروفة</text>
+
+  <!-- Flow arrows -->
+  <line x1="1155" y1="220" x2="1120" y2="220" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="440" y1="230" x2="405" y2="230" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arrR)"/>
+  <line x1="1155" y1="460" x2="1120" y2="460" stroke="#d97706" stroke-width="2" marker-end="url(#arrO)"/>
+
+  <!-- Bottom Target Modernization Guardrails -->
+  <rect x="25" y="555" width="1490" height="420" rx="10" fill="#ffffff" stroke="#1b305a" stroke-width="1.8"/>
+  <rect x="25" y="555" width="1490" height="36" rx="10" fill="#1b305a"/>
+  <text x="770" y="578" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">4. مصفوفة المتطلبات الأمنية وضوابط التحديث المستهدفة (SR-001..SR-020 — Zero Trust Target)</text>
+
+  <rect x="1030" y="608" width="465" height="170" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="1480" y="632" text-anchor="end" fill="#1e3a8a" font-size="13" font-weight="bold">أ) المصادقة وإدارة الجلسات والأسرار</text>
+  <text x="1480" y="654" text-anchor="end" fill="#334155" font-size="11.5">• SR-001: إزالة كلمات المرور النصية وتطبيق Argon2id / PBKDF2 مع Salt.</text>
+  <text x="1480" y="675" text-anchor="end" fill="#334155" font-size="11.5">• SR-002: سياسة تعقيد كلمات المرور + قفل الحساب عند تكرار الفشل.</text>
+  <text x="1480" y="696" text-anchor="end" fill="#334155" font-size="11.5">• SR-003: إزالة اتصال DB المباشر من العميل وعزل الأسرار بـ Vault/KMS.</text>
+  <text x="1480" y="717" text-anchor="end" fill="#334155" font-size="11.5">• SR-004: إصلاح أو إزالة حظر admin الثابت وإلغاء كشف _uname قبل الدخول.</text>
+  <text x="1480" y="738" text-anchor="end" fill="#334155" font-size="11.5">• SR-005: جلسات Token قصيرة الأمد مع انتهاء تلقائي عند الخمول (Idle Timeout).</text>
+
+  <rect x="530" y="608" width="480" height="170" rx="8" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.4"/>
+  <text x="995" y="632" text-anchor="end" fill="#581c87" font-size="13" font-weight="bold">ب) نموذج الصلاحيات (RBAC) وفصل المهام (SoD)</text>
+  <text x="995" y="654" text-anchor="end" fill="#334155" font-size="11.5">• SR-006: استبدال الـ 116 عمود bit بنموذج RBAC معياري (Roles/Permissions).</text>
+  <text x="995" y="675" text-anchor="end" fill="#334155" font-size="11.5">• SR-007: تطبيق فصل المهام (SoD) لعزل مسؤول النظام عن تعديل المعاملات.</text>
+  <text x="995" y="696" text-anchor="end" fill="#334155" font-size="11.5">• SR-008: نقل استثناء التوجيه الحر من اسم "هاني نواس" إلى صلاحية دور إداري.</text>
+  <text x="995" y="717" text-anchor="end" fill="#334155" font-size="11.5">• SR-009: فرض التحقق من الصلاحيات ونطاق الرؤية الـ 4 في الخادم و DB (RLS).</text>
+  <text x="995" y="738" text-anchor="end" fill="#334155" font-size="11.5">• SR-010: دعم تعدد أدوار الموظف بحساب واحد بدل إنشاء حسابات متكررة.</text>
+
+  <rect x="45" y="608" width="465" height="170" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="495" y="632" text-anchor="end" fill="#14532d" font-size="13" font-weight="bold">ج) حماية البيانات، التدقيق، ومنع الحقن</text>
+  <text x="495" y="654" text-anchor="end" fill="#334155" font-size="11.5">• SR-011: منع SQL Injection باستخدام ORM / الاستعلامات المعلمة حصراً.</text>
+  <text x="495" y="675" text-anchor="end" fill="#334155" font-size="11.5">• SR-012: سجل تدقيق شامل غير قابل للتعديل (Audit Log) لكل عمليات CRUD.</text>
+  <text x="495" y="696" text-anchor="end" fill="#334155" font-size="11.5">• SR-013: تطبيق Soft Delete فقط ومنع الحذف الفيزيائي للمعاملات والموظفين.</text>
+  <text x="495" y="717" text-anchor="end" fill="#334155" font-size="11.5">• SR-014: تقنيع أرقام البطاقات والجوالات في الشبكات وتشفير المرفقات والاتصال TLS.</text>
+  <text x="495" y="738" text-anchor="end" fill="#334155" font-size="11.5">• SR-015: تصحيح مصمم التجميعات وتدوير كلمات مرور خادم Aldiwan فوراً.</text>
+
+  <!-- Immediate vs Blocked Notice Box -->
+  <rect x="45" y="798" width="1450" height="156" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="1480" y="824" text-anchor="end" fill="#92400e" font-size="13" font-weight="bold">حدود الفحص الأمني الآمن والامتثال للسياسة (Strict Non-Exploitation Policy Compliance)</text>
+  <text x="1480" y="848" text-anchor="end" fill="#334155" font-size="11.5">1. لم يتم تنفيذ أي محاولة تجاوز مصادقة، أو حقن SQL، أو تصعيد صلاحيات، أو تغيير كلمات مرور، أو استعلام أسماء المواطنين/أرقام الهويات أو كلمات المرور الصريحة.</text>
+  <text x="1480" y="870" text-anchor="end" fill="#334155" font-size="11.5">2. تم تجميع ملفات المستخدمين الـ 13 عبر قراءة أصفار/آحاد الـ 117 بتاً فقط مع ترميز الحسابات بـ USR-01..USR-13 وحجب الأسماء الصريحة وكلمات المرور.</text>
+  <text x="1480" y="892" text-anchor="end" fill="#334155" font-size="11.5">3. ما يزال التحقق التفاعلي الحي لضوابط الصلاحيات بعد شاشة pass محجوباً لغياب حساب اختباري معزول وسياسة عدم تلويث dbo.logs؛ كما يظل خادم Aldiwan منقطعاً.</text>
+  <text x="1480" y="914" text-anchor="end" fill="#b91c1c" font-size="11.5" font-weight="bold">4. إجراء فوري موصى به قبل البناء: تدوير كافة كلمات مرور SQL Server المكشوفة في ملفات التصميم و conn.txt / conn.dll ومراجعة أيتام الصلاحيات في الإنتاج.</text>
+</svg>

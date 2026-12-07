@@ -1,0 +1,40 @@
+flowchart LR
+    subgraph ACTORS["الجهات الفاعلة (Actors)"]
+        U1["موظف / مدخل بيانات"]
+        U2["رئيس قسم / مدير إدارة"]
+        U3["مسجل عقاري / أرشفة"]
+        U4["مسؤول النظام"]
+    end
+
+    subgraph BOUNDARY["داخل حدود التطبيق التنفيذي (Desktop System Boundary - Windows 10 x64 / .NET 4.8)"]
+        MAIN["11نظام تراسل 2022.exe<br/>(VB.NET WinForms + DevExpress v21.2 + XtraReports)<br/>110 شاشة + 24 تقريراً"]
+        HELP["الوحدات المساعدة:<br/>Cover2022.exe / cover2021.exe<br/>ConnectionStringDialogTest.exe + .dll"]
+        DEAD["مكونات متعطلة / ميتة:<br/>All_waradFinl.exe (انهيار DotNetBar2)<br/>11 شاشة وتقريراً مهجوراً (MOD-10)<br/>PdfSharp.dll (مفقودة)"]
+        LOCALENV["ملفات وبيئة محلية:<br/>conn.txt (TripleDES Key='123')<br/>user.config / D:\cover.txt / D:\mlafat<br/>HKCU International (dd/MM/yyyy)<br/>قوالب .rpt / .repx / Letter*.docx"]
+    end
+
+    subgraph DATA["طبقة البيانات المحلية المتاحة (LocalDB)"]
+        DB1[("Amran (MSSQLLocalDB)<br/>40 جدولاً | 30 View | 1 Trigger<br/>0 FKs | 0 Indexes")]
+        DB2[("BETASYSDB<br/>(داخل db.bak — لم يُسترجع)")]
+        PORTAL_TBL[("جداول معزولة في Amran:<br/>PropRequest* (817 صفاً)<br/>aksamSajal (19) | Visitors | w_eng")]
+    end
+
+    subgraph EXTERNAL["خارج الحدود / محجوب / مفقود (External & Inaccessible Boundaries)"]
+        PROD[("سيرفر الإنتاج البعيد<br/>192.168.150.150,1433 / Aldiwan<br/>[NOT_ACCESSIBLE]")]
+        PORTAL["نظام / بوابة خارجية مجهولة المصدر<br/>تغذي PropRequest* [OQ-001]"]
+        MISSING["8 ملفات EXE مفقودة:<br/>Scanner.exe | Wared_Move.exe | tamem.exe<br/>Doc.exe | Eng.exe | RepSajal.exe | Rep.exe | TeamViewerQS.exe"]
+        EXTSRV["خدمات ويب وتكامل خارجي:<br/>mobily.ws (SMS) | SMTP / Outlook<br/>MS Word (Interop) | web.whatsapp.com<br/>kwidesoft.com | YouTube | AnyDesk.exe"]
+        HW["أجهزة ومخرجات:<br/>طابعات افتراضية (PDF/XPS/Fax)<br/>ماسح ضوئي TWAIN (غير متصل بالتحليل)"]
+    end
+
+    U1 & U2 & U3 & U4 --> MAIN
+    MAIN <-->|"ADO.NET SqlClient (مباشر 2-Tier)"| DB1
+    MAIN -->|"D:\cover.txt + Process.Start"| HELP
+    MAIN -.->|"قراءة/كتابة محلية"| LOCALENV
+    HELP -.->|"سلاسل اتصال تاريخية (192.168.30.1 / 100.161)"| PROD
+    MAIN -.->|"Process.Start [مفقود]"| MISSING
+    MAIN -.->|"روابط ويب و COM Interop"| EXTSRV
+    MAIN -.->|"LEADTOOLS Twain / Print"| HW
+    DB1 -.->|"نفس قاعدة النسخة الاحتياطية db.bak"| DB2
+    PORTAL -.->|"يُستدل من التحديثات 2022-12-18"| PORTAL_TBL
+    U1 -.->|"دخول مشروط / فشل اتصال"| HELP

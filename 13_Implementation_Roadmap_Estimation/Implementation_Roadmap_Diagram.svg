@@ -1,0 +1,147 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1580 1040" width="1580" height="1040" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <rect width="1580" height="1040" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1580" height="78" fill="#0f172a"/>
+  <text x="1548" y="34" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">خارطة طريق التنفيذ الواقعية والمراحل الـ 11 (PH-13 Implementation Roadmap)</text>
+  <text x="1548" y="60" text-anchor="end" fill="#cbd5e1" font-size="13.5">الجدول النسبي (أسابيع من T0 بعد حسم DEC-007..014) | OPT-A: 18-26 أسبوعاً | OPT-B/C: 21-32 أسبوعاً | 182-404 يوم-عمل أساسي</text>
+
+  <!-- Gate 0 Banner -->
+  <rect x="32" y="94" width="1516" height="74" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+  <text x="1528" y="120" text-anchor="end" fill="#9f1239" font-size="14" font-weight="bold">بوابة ما قبل البدء (Pre-T0 / MS-00 — Wave 0 الإلزامية، 2–4 أسابيع قبل ساعة الصفر):</text>
+  <text x="1528" y="143" text-anchor="end" fill="#881337" font-size="12">1) تفعيل نسخ FULL + 3-2-1 فوراً على Aldiwan  |  2) استلام وفحص نسخة القراءة فقط من Aldiwan (OQ-001/009)  |  3) مسح العتاد (OQ-027/028)  |  4) توقيع DEC-007..014</text>
+  <text x="1528" y="160" text-anchor="end" fill="#b91c1c" font-size="11" font-weight="bold">لا تبدأ ساعة T0 ولا التعاقد التفصيلي قبل إغلاق MS-00 (PBI-001..002: 6–15 يوم-عمل)</text>
+
+  <!-- Timeline Column Headers (Right-to-Left RTL Timeline or Left-to-Right Grid: Left-to-Right weeks makes Gantt intuitive with Arabic labels on the Right) -->
+  <!-- Let's place Arabic Phase Labels cleanly on the RIGHT (x=1140..1548) and Gantt Timeline flowing Right-to-Left (W1 near right -> W28 on left)! Wait: RTL Gantt is super clean if labels are on Right and W1..W28 move Leftward, OR standard LTR bars with clear W1..W28 header. Actually standard LTR grid with Arabic Phase Labels on Left/Right? Let's keep Phase Labels on RIGHT (x=1160..1548) and Timeline W1 -> W28 from x=1140 down to x=48 (RTL flow)! Let's verify coordinates! -->
+
+  <rect x="32" y="182" width="1516" height="38" rx="6" fill="#1e293b"/>
+  <text x="1354" y="206" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">المرحلة المعيارية والمعلم (Phase &amp; MS)</text>
+  <!-- Timeline ticks from Right (W1 at x=1120) to Left (W28 at x=60): width = 1060px for 28 weeks => ~37.8px per week -->
+  <!-- Wait: RTL Gantt feels weird for some readers if bars go right-to-left vs left-to-right. Let's make Phases on RIGHT (x=1170..1548) and Timeline Grid Left-to-Right (W1 at x=50 -> W28 at x=1130) with thin vertical week guides, OR put labels on LEFT and W1->W28 LTR! Wait: Arabic tables put Title on Right, Columns Leftward. If we put 4-row card blocks or a crisp RTL Milestone Flow + Gantt grid from W1 (x=1100) to W28 (x=60), wait - let's check both. Actually a clean LTR Timeline x=48..1120 with W1..W28 and Phase Labels at x=1140..1548 might look inverted if W1 is far from label! If W1 is at x=1100 (right next to the Phase label on the right!) and progress moves LEFTWARD to W28 (x=60), then each bar starts right next to its label! Let's check: in Arabic RTL interfaces, progress bars or timelines starting right beside the Arabic label and advancing left are totally natural, OR putting Phase Labels on Left (x=32..420) and W1->W28 rightward (x=440..1548). Actually placing Arabic Phase column at RIGHT (1170..1548) and moving RIGHT-TO-LEFT (W1 at 1130 -> W28 at 50) keeps the Arabic eye reading Right-to-Left naturally! Let's label every 4 weeks clearly: W1, W4, W8, W12, W16, W20, W24, W28! -->
+
+  <text x="1115" y="206" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="bold">W1</text>
+  <text x="1001" y="206" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="bold">W4</text>
+  <text x="849" y="206" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="bold">W8</text>
+  <text x="697" y="206" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="bold">W12</text>
+  <text x="545" y="206" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="bold">W16</text>
+  <text x="393" y="206" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="bold">W20</text>
+  <text x="241" y="206" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="bold">W24</text>
+  <text x="89" y="206" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="bold">W28</text>
+
+  <!-- Vertical Grid Lines (x = 1153 - (w * 38)) -->
+  <!-- W1 start = 1130; 1 week = 38px. W4=982, W8=830, W12=678, W16=526, W20=374, W24=222, W28=70 -->
+  <line x1="1150" y1="220" x2="1150" y2="855" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="1001" y1="220" x2="1001" y2="855" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="849" y1="220" x2="849" y2="855" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="697" y1="220" x2="697" y2="855" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="545" y1="220" x2="545" y2="855" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="393" y1="220" x2="393" y2="855" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="241" y1="220" x2="241" y2="855" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="89" y1="220" x2="89" y2="855" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- 11 Rows (each height = 56px, starting y=224) -->
+  <!-- Row 1: Foundation (W1..W3 -> x=1130 down to 1016) -->
+  <rect x="32" y="224" width="1516" height="52" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="1534" y="247" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">1. الأساس (MS-01: Foundation)</text>
+  <text x="1534" y="266" text-anchor="end" fill="#475569" font-size="11">SQL النظيف، الهيكل، التوطين، CI/CD (16–36 PD)</text>
+  <rect x="1020" y="234" width="114" height="32" rx="6" fill="#dc2626"/>
+  <text x="1077" y="255" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W1–W3 (مسار حرج)</text>
+
+  <!-- Row 2: Security & Admin (W3..W6 -> x=1058 down to 915) -->
+  <rect x="32" y="281" width="1516" height="52" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="1534" y="304" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">2. الأمن والإدارة (MS-02: Security &amp; Admin)</text>
+  <text x="1534" y="323" text-anchor="end" fill="#475569" font-size="11">RBAC/RLS، AuditLogs، الهيكل، prop (27–58 PD)</text>
+  <rect x="915" y="291" width="140" height="32" rx="6" fill="#dc2626"/>
+  <text x="985" y="312" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W3–W6 (مسار حرج)</text>
+
+  <!-- Row 3: Core Modules (W6..W11 -> x=925 down to 725) -->
+  <rect x="32" y="338" width="1516" height="52" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="1534" y="361" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">3. الوحدات الأساسية (MS-03: Core Modules)</text>
+  <text x="1534" y="380" text-anchor="end" fill="#475569" font-size="11">الكيان الموحد، البحث، الأرشفة/ZIP (32–69 PD)</text>
+  <rect x="725" y="348" width="200" height="32" rx="6" fill="#dc2626"/>
+  <text x="825" y="369" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W6–W11 (مسار حرج)</text>
+
+  <!-- Row 4: Business Workflows (W10..W14 -> x=773 down to 610) -->
+  <rect x="32" y="395" width="1516" height="52" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="1534" y="418" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">4. سير العمل التجاري (MS-04: Workflows)</text>
+  <text x="1534" y="437" text-anchor="end" fill="#475569" font-size="11">State Machine، hikal_flow، قائمة التحصيل (22–46 PD)</text>
+  <rect x="610" y="405" width="163" height="32" rx="6" fill="#dc2626"/>
+  <text x="691" y="426" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W10–W14 (مسار حرج)</text>
+
+  <!-- Row 5: Reports & Notifications (W13..W17 -> x=659 down to 496) -->
+  <rect x="32" y="452" width="1516" height="52" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="1534" y="475" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">5. التقارير، المسح وSignalR (MS-05: Reports)</text>
+  <text x="1534" y="494" text-anchor="end" fill="#475569" font-size="11">PDF/XLSX RTL، QR، SLA، المسح، /health (30–69 PD)</text>
+  <rect x="496" y="462" width="163" height="32" rx="6" fill="#2563eb"/>
+  <text x="577" y="483" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W13–W17</text>
+
+  <!-- Row 6: Migration (W8..W17 -> x=849 down to 496) -->
+  <rect x="32" y="509" width="1516" height="52" rx="5" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="1534" y="532" text-anchor="end" fill="#92400e" font-size="12.5" font-weight="bold">6. ترحيل البيانات (MS-06: Migration &amp; ETL)</text>
+  <text x="1534" y="551" text-anchor="end" fill="#78350f" font-size="11">CLN-001..012، الأيتام، VAL، بروفات Aldiwan (17–41 PD)</text>
+  <rect x="496" y="519" width="353" height="32" rx="6" fill="#d97706"/>
+  <text x="672" y="540" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W8–W17 (متوازٍ — بروفة #1 ثم Aldiwan #2)</text>
+
+  <!-- Row 7: Testing (W16..W19 -> x=545 down to 420) -->
+  <rect x="32" y="566" width="1516" height="52" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="1534" y="589" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">7. الاختبارات الشاملة والتعافي (MS-07: Testing)</text>
+  <text x="1534" y="608" text-anchor="end" fill="#475569" font-size="11">وحدة >=70%، SAST، حمل 100، WCAG، DR Drill (15–32 PD)</text>
+  <rect x="420" y="576" width="125" height="32" rx="6" fill="#dc2626"/>
+  <text x="482" y="597" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W16–W19 (حرج)</text>
+
+  <!-- Row 8: Pilot (W19..W21 -> x=431 down to 344) -->
+  <rect x="32" y="623" width="1516" height="52" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="1534" y="646" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">8. التشغيل التجريبي المقيد (MS-08: Pilot &amp; UAT)</text>
+  <text x="1534" y="665" text-anchor="end" fill="#475569" font-size="11">4–6 ممثلين بالإدارات + اختبار أجهزة حقيقي</text>
+  <rect x="344" y="633" width="87" height="32" rx="6" fill="#7c3aed"/>
+  <text x="387" y="654" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W19–W21</text>
+
+  <!-- Row 9: Training (W20..W22 -> x=393 down to 306) -->
+  <rect x="32" y="680" width="1516" height="52" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="1534" y="703" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">9. التدريب والتأهيل (MS-09: Training)</text>
+  <text x="1534" y="722" text-anchor="end" fill="#475569" font-size="11">أدلة عربية + تدريب 13+ موظفاً وفريق IT/DR</text>
+  <rect x="306" y="690" width="87" height="32" rx="6" fill="#0891b2"/>
+  <text x="349" y="711" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W20–W22</text>
+
+  <!-- Row 10: Deployment & Cutover (W22..W23 -> x=316 down to 268) -->
+  <rect x="32" y="737" width="1516" height="52" rx="5" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="1534" y="760" text-anchor="end" fill="#14532d" font-size="12.5" font-weight="bold">10. النشر والقطع الإنتاجي (MS-10: Deployment)</text>
+  <text x="1534" y="779" text-anchor="end" fill="#166534" font-size="11">قطع نهاية الأسبوع، غلق 1433، تدوير الأسرار، Hypercare 72h</text>
+  <rect x="260" y="747" width="58" height="32" rx="6" fill="#15803d"/>
+  <text x="289" y="768" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="bold">W22-23</text>
+
+  <!-- Row 11: Support & Wave 3 Closure (W24..W28 -> x=255 down to 89) -->
+  <rect x="32" y="794" width="1516" height="52" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="1534" y="817" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">11. الدعم والاستدامة (MS-11: Support &amp; Wave 3)</text>
+  <text x="1534" y="836" text-anchor="end" fill="#475569" font-size="11">متابعة 30 يوماً، أول DR Drill حي، إسقاط MOD-10 بموافقة الإدارة</text>
+  <rect x="89" y="804" width="166" height="32" rx="6" fill="#475569"/>
+  <text x="172" y="825" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">W24–W28 (+ مستمر)</text>
+
+  <!-- Variance & Conditional Note Strip -->
+  <rect x="32" y="866" width="1516" height="148" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="1528" y="892" text-anchor="end" fill="#1e3a8a" font-size="14" font-weight="bold">ملاحظات المرونة الزمنية وفارق الخيارات المعمارية والبنود المشروطة:</text>
+  <text x="1528" y="916" text-anchor="end" fill="#334155" font-size="12">• الشريط الزمني أعلاه يمثل النطاق المرجح لخيار OPT-A (18–26 أسبوعاً حتى الإطلاق MS-10 بفريق 3–4 أفراد؛ 182–279–404 يوم-عمل أساسي).</text>
+  <text x="1528" y="938" text-anchor="end" fill="#334155" font-size="12">• تحت OPT-B (Modular + SPA) يرتفع النطاق إلى 22–32 أسبوعاً (215–340–505 يوم-عمل)؛ وتحت OPT-C (Desktop .NET 8 + API) إلى 21–30 أسبوعاً (205–320–470 يوم-عمل).</text>
+  <text x="1528" y="960" text-anchor="end" fill="#b45309" font-size="12" font-weight="bold">• البنود المعلقة خارج النطاق الأساسي: PBI-035 (بوابات SMS/SMTP: +4..9 PD حسب DEC-013) و PBI-036 (تقارير All_waradFinl / PropRequest* / \Eng.exe: +11..44 PD حسب DEC-009 و OQ-003).</text>
+  <text x="1528" y="982" text-anchor="end" fill="#9f1239" font-size="12" font-weight="bold">• تحذير سنة 1448هـ (ISS-046): يجب تسريع إغلاق MS-00 وربط موعد إطلاق MS-10 بدخول العام الهجري القادم لتفادي توقف الترقيم الصلب في النظام القديم.</text>
+
+  <!-- Legend -->
+  <rect x="52" y="990" width="14" height="14" rx="3" fill="#dc2626"/>
+  <text x="72" y="1002" text-anchor="start" fill="#1e293b" font-size="11">مسار حرج (Critical Path)</text>
+  <rect x="220" y="990" width="14" height="14" rx="3" fill="#d97706"/>
+  <text x="240" y="1002" text-anchor="start" fill="#1e293b" font-size="11">هجرة البيانات المتوازية (ETL)</text>
+  <rect x="420" y="990" width="14" height="14" rx="3" fill="#2563eb"/>
+  <text x="440" y="1002" text-anchor="start" fill="#1e293b" font-size="11">ميزات تكميلية (Reports/UI)</text>
+  <rect x="610" y="990" width="14" height="14" rx="3" fill="#15803d"/>
+  <text x="630" y="1002" text-anchor="start" fill="#1e293b" font-size="11">نشر وإطلاق إنتاجي (Cutover)</text>
+</svg>

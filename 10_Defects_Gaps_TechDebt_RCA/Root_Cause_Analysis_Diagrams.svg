@@ -1,0 +1,119 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" dir="rtl" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgHdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a2639"/>
+      <stop offset="100%" stop-color="#2c4464"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#486581"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="780" fill="#f5f7fa"/>
+  <rect x="24" y="18" width="1152" height="72" rx="10" fill="url(#bgHdr)"/>
+  <text x="1150" y="48" text-anchor="end" fill="#ffffff" font-size="21" font-weight="bold">الخريطة السببية وتحليل الأسباب الجذرية (PH-10 — Root Cause &amp; Impact Tree)</text>
+  <text x="1150" y="72" text-anchor="end" fill="#cbd5e1" font-size="13">مبني حصرياً على أدلة تفكيك IL + بيانات Amran + فحص الملفات (بدون مصدر WinForms أو بيئة الإنتاج Aldiwan)</text>
+
+  <!-- Left Column: Primary Systemic Root Causes (x=820..1160) -->
+  <rect x="830" y="114" width="346" height="122" rx="8" fill="#ffffff" stroke="#b71c1c" stroke-width="2"/>
+  <rect x="830" y="114" width="346" height="30" rx="6" fill="#b71c1c"/>
+  <text x="1162" y="134" text-anchor="end" fill="#ffffff" font-size="13.5" font-weight="bold">جذر 1: معمارية العميل السميك المباشر (Fat Client)</text>
+  <text x="1162" y="162" text-anchor="end" fill="#102a43" font-size="12">• اتصال مباشر من WinForms إلى SQL Server</text>
+  <text x="1162" y="182" text-anchor="end" fill="#102a43" font-size="12">• غياب طبقة API / ORM / Unit of Work</text>
+  <text x="1162" y="202" text-anchor="end" fill="#102a43" font-size="12">• تشتت 5 EXEs واعتماد ملفات حالة نصية</text>
+  <text x="1162" y="222" text-anchor="end" fill="#b71c1c" font-size="11.5" font-weight="bold">الأدلة: IL Disassembly + conn.txt + frmSqlServerSetting</text>
+
+  <rect x="830" y="264" width="346" height="122" rx="8" fill="#ffffff" stroke="#e65100" stroke-width="2"/>
+  <rect x="830" y="264" width="346" height="30" rx="6" fill="#e65100"/>
+  <text x="1162" y="284" text-anchor="end" fill="#ffffff" font-size="13.5" font-weight="bold">جذر 2: تطوير بالنسخ واللصق فوق قالب قديم</text>
+  <text x="1162" y="312" text-anchor="end" fill="#102a43" font-size="12">• استنساخ 3 مسارات (wared, sader, tamem)</text>
+  <text x="1162" y="332" text-anchor="end" fill="#102a43" font-size="12">• استخدام قالب مبيعات ومحاسبة سابق مع ترك كود ميت</text>
+  <text x="1162" y="352" text-anchor="end" fill="#102a43" font-size="12">• غياب اختبارات وحدة أو مراجعة نظراء</text>
+  <text x="1162" y="372" text-anchor="end" fill="#e65100" font-size="11.5" font-weight="bold">الأدلة: 43+ شاشة مكررة + 9 شاشات ميتة + BUG-001..012</text>
+
+  <rect x="830" y="414" width="346" height="122" rx="8" fill="#ffffff" stroke="#1565c0" stroke-width="2"/>
+  <rect x="830" y="414" width="346" height="30" rx="6" fill="#1565c0"/>
+  <text x="1162" y="434" text-anchor="end" fill="#ffffff" font-size="13.5" font-weight="bold">جذر 3: إهمال قيود البيانات وحوكمة القاعدة</text>
+  <text x="1162" y="462" text-anchor="end" fill="#102a43" font-size="12">• 0 Foreign Keys + 5 جداول بلا Primary Key</text>
+  <text x="1162" y="482" text-anchor="end" fill="#102a43" font-size="12">• 0 فهارس ثانوية + تخزين نصوص وتواريخ حرة</text>
+  <text x="1162" y="502" text-anchor="end" fill="#102a43" font-size="12">• غياب سياسة Soft Delete وRBAC وسجل التدقيق</text>
+  <text x="1162" y="522" text-anchor="end" fill="#1565c0" font-size="11.5" font-weight="bold">الأدلة: Amran sys.* + 10,333-12,336 يتيم + logs=6</text>
+
+  <rect x="830" y="564" width="346" height="132" rx="8" fill="#ffffff" stroke="#455a64" stroke-width="2"/>
+  <rect x="830" y="564" width="346" height="30" rx="6" fill="#455a64"/>
+  <text x="1162" y="584" text-anchor="end" fill="#ffffff" font-size="13.5" font-weight="bold">حدود المعرفة (Explicit Evidence Boundaries)</text>
+  <text x="1162" y="612" text-anchor="end" fill="#102a43" font-size="12">• كود المصدر لـ 11نظام تراسل غير متاح (فقط IL)</text>
+  <text x="1162" y="632" text-anchor="end" fill="#102a43" font-size="12">• بيئة الإنتاج Aldiwan (192.168.150.150) غير متاحة</text>
+  <text x="1162" y="652" text-anchor="end" fill="#102a43" font-size="12">• 8 EXEs مفقودة + قاعدة BETASYSDB غير مسترجعة</text>
+  <text x="1162" y="672" text-anchor="end" fill="#455a64" font-size="11.5" font-weight="bold">القرار: RCA-011 &amp; RCA-012 موثقة كحدود غير مستنتجة</text>
+
+  <!-- Middle Column: 5 Whys Mechanisms (x=420..760) -->
+  <rect x="425" y="114" width="340" height="122" rx="8" fill="#fff5f5" stroke="#e57373"/>
+  <text x="752" y="138" text-anchor="end" fill="#b71c1c" font-size="13.5" font-weight="bold">آليات الفشل الأمني والنسخي (RCA-004, RCA-009)</text>
+  <text x="752" y="162" text-anchor="end" fill="#102a43" font-size="12">• كلمات مرور صريحة + SQLi بـ pass.pass2() + مفتاح '123'</text>
+  <text x="752" y="184" text-anchor="end" fill="#102a43" font-size="12">• تشبع واجهة backup بـ D:\Backup\ وSIMPLE Recovery</text>
+  <text x="752" y="206" text-anchor="end" fill="#102a43" font-size="12">• إغفال المرفقات وVERIFYONLY وSINGLE_USER وRPO/RTO</text>
+
+  <rect x="425" y="264" width="340" height="122" rx="8" fill="#fff8e1" stroke="#ffb74d"/>
+  <text x="752" y="288" text-anchor="end" fill="#e65100" font-size="13.5" font-weight="bold">آليات العيوب والتضارب الوظيفي (RCA-001/002/006)</text>
+  <text x="752" y="312" text-anchor="end" fill="#102a43" font-size="12">• كتابة الإتاحة في w_m_hala + نسيان SureDone بـ taked_s</text>
+  <text x="752" y="334" text-anchor="end" fill="#102a43" font-size="12">• انهيار Process.Start في files_out + قراءة wared_inbox3 لـ tamem</text>
+  <text x="752" y="356" text-anchor="end" fill="#102a43" font-size="12">• تثبيت 'هاني نواس' و'1447' وريغستري ويندوز (RCA-010)</text>
+
+  <rect x="425" y="414" width="340" height="122" rx="8" fill="#e3f2fd" stroke="#64b5f6"/>
+  <text x="752" y="438" text-anchor="end" fill="#1565c0" font-size="13.5" font-weight="bold">آليات التلف والأداء (RCA-003/005/007/008)</text>
+  <text x="752" y="462" text-anchor="end" fill="#102a43" font-size="12">• 0 معاملات SQL + Trigger update_delt أحادي الصف</text>
+  <text x="752" y="484" text-anchor="end" fill="#102a43" font-size="12">• حذف 381 رأس معاملة ← 10,333-12,336 يتيم + 26 ممثلاً مفقوداً</text>
+  <text x="752" y="506" text-anchor="end" fill="#102a43" font-size="12">• 196 SELECT* + 841 LIKE '% + 0 Async + 0 Pagination</text>
+
+  <rect x="425" y="564" width="340" height="132" rx="8" fill="#eceff1" stroke="#90a4ae"/>
+  <text x="752" y="588" text-anchor="end" fill="#37474f" font-size="13.5" font-weight="bold">بنود غير مستنتجة ومؤجلة للتحقق (RCA-011/012)</text>
+  <text x="752" y="612" text-anchor="end" fill="#102a43" font-size="12">• السبب الداخلي لتعطل All_waradFinl بعد DotNetBar2</text>
+  <text x="752" y="634" text-anchor="end" fill="#102a43" font-size="12">• نشاط وحدة الصادر وحجم البيانات الحالي بـ Aldiwan</text>
+  <text x="752" y="656" text-anchor="end" fill="#102a43" font-size="12">• مواصفات الأجهزة الطرفية وأدوار 817 صفاً في PropRequest*</text>
+
+  <!-- Rightmost/Output Column: Prioritized Remediation (x=24..365) -->
+  <rect x="24" y="114" width="342" height="582" rx="10" fill="#ffffff" stroke="#1b5e20" stroke-width="2"/>
+  <rect x="24" y="114" width="342" height="36" rx="8" fill="#1b5e20"/>
+  <text x="352" y="138" text-anchor="end" fill="#ffffff" font-size="14" font-weight="bold">خطة المعالجة الموجهة بالأولوية (P0..P3)</text>
+
+  <rect x="40" y="166" width="310" height="122" rx="6" fill="#ffebee" stroke="#ef9a9a"/>
+  <text x="338" y="188" text-anchor="end" fill="#b71c1c" font-size="13" font-weight="bold">P0 - إجراءات عاجلة (Stop-Bleed): 16 بنداً</text>
+  <text x="338" y="210" text-anchor="end" fill="#102a43" font-size="11.5">• تدوير أسرار Aldiwan وإلغاء الاتصال المباشر لـ SQL</text>
+  <text x="338" y="230" text-anchor="end" fill="#102a43" font-size="11.5">• تفعيل نسخ احتياطي FULL يومي شامل لـ D:\mlafat</text>
+  <text x="338" y="250" text-anchor="end" fill="#102a43" font-size="11.5">• تدقيق صفوف w_m_hala وتفادي حذف tamem المباشر</text>
+  <text x="338" y="270" text-anchor="end" fill="#102a43" font-size="11.5">• حسم قرارات الأيتام DEC-007 وطلب نسخة Aldiwan</text>
+
+  <rect x="40" y="302" width="310" height="122" rx="6" fill="#fff3e0" stroke="#ffcc80"/>
+  <text x="338" y="324" text-anchor="end" fill="#e65100" font-size="13" font-weight="bold">P1 - ركائز البناء والترحيل: 22 بنداً</text>
+  <text x="338" y="346" text-anchor="end" fill="#102a43" font-size="11.5">• معمارية Backend API + ORM + Transactions + Audit</text>
+  <text x="338" y="366" text-anchor="end" fill="#102a43" font-size="11.5">• كيان مراسلات موحد + FK/PK + RBAC + Argon2id</text>
+  <text x="338" y="386" text-anchor="end" fill="#102a43" font-size="11.5">• ETL نظيف: id_ky + عكس hikal_flow + توحيد datetime2</text>
+  <text x="338" y="406" text-anchor="end" fill="#102a43" font-size="11.5">• Pagination + Covering Indexes + Full-Text Search</text>
+
+  <rect x="40" y="438" width="310" height="114" rx="6" fill="#e3f2fd" stroke="#90caf9"/>
+  <text x="338" y="460" text-anchor="end" fill="#1565c0" font-size="13" font-weight="bold">P2 - تجربة الاستخدام والتكاملات: 15 بنداً</text>
+  <text x="338" y="482" text-anchor="end" fill="#102a43" font-size="11.5">• تبسيط الشاشات العملاقة + مؤشرات التحميل + WCAG</text>
+  <text x="338" y="502" text-anchor="end" fill="#102a43" font-size="11.5">• استبدال الـ 30 View وتوحيد تقارير HTML5/PDF</text>
+  <text x="338" y="522" text-anchor="end" fill="#102a43" font-size="11.5">• تطبيع النصوص المرجعية وحسم P2 الصادر والـ SMS</text>
+
+  <rect x="40" y="566" width="310" height="114" rx="6" fill="#e8f5e9" stroke="#a5d6a7"/>
+  <text x="338" y="588" text-anchor="end" fill="#1b5e20" font-size="13" font-weight="bold">P3 - تنظيف وتحسينات مستقبلية: 3 بنود</text>
+  <text x="338" y="610" text-anchor="end" fill="#102a43" font-size="11.5">• إسقاط شيفرة المبيعات والنماذج الميتة الـ 11 وvshost</text>
+  <text x="338" y="630" text-anchor="end" fill="#102a43" font-size="11.5">• تعريب كامل واختصارات لوحة المفاتيح + QR ذكي</text>
+  <text x="338" y="650" text-anchor="end" fill="#102a43" font-size="11.5">• CI/CD نظيف للنشر والإصدارات المعيارية</text>
+
+  <!-- Arrows -->
+  <line x1="830" y1="175" x2="770" y2="175" stroke="#486581" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="830" y1="325" x2="770" y2="325" stroke="#486581" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="830" y1="475" x2="770" y2="475" stroke="#486581" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="830" y1="630" x2="770" y2="630" stroke="#486581" stroke-width="2" marker-end="url(#arr)"/>
+
+  <line x1="425" y1="175" x2="372" y2="215" stroke="#486581" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="425" y1="325" x2="372" y2="360" stroke="#486581" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="425" y1="475" x2="372" y2="495" stroke="#486581" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="425" y1="630" x2="372" y2="620" stroke="#486581" stroke-width="2" marker-end="url(#arr)"/>
+
+  <text x="1152" y="748" text-anchor="end" fill="#627d98" font-size="12">تحليل الأسباب الجذرية (PH-10) — مشروع الهندسة العكسية لنظام تراسل (الهيئة العامة للأراضي والمساحة والتخطيط العمراني)</text>
+  <text x="44" y="748" text-anchor="start" fill="#627d98" font-size="12">Total Unified Issues: 56 | RCA Clusters: 12</text>
+</svg>

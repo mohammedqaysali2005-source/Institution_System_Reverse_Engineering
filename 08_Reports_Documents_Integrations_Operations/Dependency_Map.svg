@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1030" width="1560" height="1030" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect width="1560" height="1030" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1560" height="72" fill="#1b305a"/>
+  <text x="1530" y="33" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">خريطة اعتماديات المخرجات، التكاملات، الأجهزة، والعمليات التشغيلية (PH-08)</text>
+  <text x="1530" y="56" text-anchor="end" fill="#cbd5e1" font-size="13">ربط النواة التطبيقية مع التقارير الـ 30، القوالب (docx / rpt / repx)، الأنظمة الخارجية، الأجهزة الطرفية، الملفات النصية، والروتين التشغيلي</text>
+
+  <!-- Central Hub -->
+  <rect x="595" y="320" width="370" height="190" rx="14" fill="#1e3a8a" stroke="#1e40af" stroke-width="2.5"/>
+  <text x="780" y="362" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="bold">11نظام تراسل 2022.exe</text>
+  <text x="780" y="388" text-anchor="middle" fill="#bfdbfe" font-size="12">VB.NET WinForms • DevExpress v21.2 • Crystal v13</text>
+  <line x1="620" y1="404" x2="940" y2="404" stroke="#60a5fa" stroke-width="1"/>
+  <text x="780" y="428" text-anchor="middle" fill="#e2e8f0" font-size="11.5">• محرك التقارير: 24 XtraReport مدمج + التصدير</text>
+  <text x="780" y="448" text-anchor="middle" fill="#e2e8f0" font-size="11.5">• المؤقت المجدول: timer_noti_Tick (إشعار الصناديق)</text>
+  <text x="780" y="468" text-anchor="middle" fill="#e2e8f0" font-size="11.5">• إغلاق الجلسة: u_bak_ok (نسخ D:\Backup\)</text>
+  <text x="780" y="488" text-anchor="middle" fill="#fde047" font-size="11.5">• قاعدة Amran (LocalDB) مقابل Aldiwan الإنتاجية</text>
+
+  <!-- Top-Right: Reports & Documents -->
+  <rect x="1040" y="92" width="495" height="310" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="1518" y="118" text-anchor="end" fill="#1e3a8a" font-size="14.5" font-weight="bold">1. التقارير والقوالب المولَّدة (Outputs &amp; Templates)</text>
+  <rect x="1058" y="132" width="460" height="122" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="1505" y="154" text-anchor="end" fill="#1e3a8a" font-size="12" font-weight="bold">التقارير الـ 30 (XtraReports 24 + Crystal 6)</text>
+  <text x="1505" y="174" text-anchor="end" fill="#334155" font-size="11">• السجل العقاري (REP-001..005): بيان معاملة/ملاحظات/كشوف</text>
+  <text x="1505" y="193" text-anchor="end" fill="#334155" font-size="11">• الوارد (REP-006..012) والصادر (REP-013..019 + خلل all_tamem_t)</text>
+  <text x="1505" y="212" text-anchor="end" fill="#334155" font-size="11">• الباركود (REP-020..022) + ميتة (REP-023..024) + التصدير Image/PDF</text>
+  <text x="1505" y="232" text-anchor="end" fill="#b91c1c" font-size="10.5">• التجميعات المساعدة: Cover2022/2021 (sanad) + All_waradFinl [CRASH]</text>
+
+  <rect x="1058" y="266" width="460" height="122" rx="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="1505" y="288" text-anchor="end" fill="#1e3a8a" font-size="12" font-weight="bold">ملفات القوالب والنماذج على القرص</text>
+  <text x="1505" y="308" text-anchor="end" fill="#334155" font-size="11">• Word (.docx × 4): Letter, Letter01, LetterCop ([Bar1..4]), LetterCop0</text>
+  <text x="1505" y="328" text-anchor="end" fill="#334155" font-size="11">• Crystal (.rpt × 4): InOutfrmRep01-02, ALL01, Tot01-05, Tot01-07_2</text>
+  <text x="1505" y="348" text-anchor="end" fill="#334155" font-size="11">• XtraReport XML (.repx × 1): bar_p2.repx (نسخة قديمة v16.2.3.0!)</text>
+  <text x="1505" y="368" text-anchor="end" fill="#64748b" font-size="10.5">• أرشيف الصناديق: Add_WaterMarkandStamp (علامة مائية وختم آلي)</text>
+
+  <!-- Top-Left: External Integrations & Services -->
+  <rect x="25" y="92" width="495" height="310" rx="10" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.8"/>
+  <text x="502" y="118" text-anchor="end" fill="#581c87" font-size="14.5" font-weight="bold">2. التكاملات والخدمات الخارجية (External Integrations)</text>
+  <rect x="42" y="132" width="460" height="132" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.4"/>
+  <text x="488" y="154" text-anchor="end" fill="#581c87" font-size="12" font-weight="bold">قنوات التواصل والدعم والويب</text>
+  <text x="488" y="174" text-anchor="end" fill="#b91c1c" font-size="11">• SMS: http://www.mobily.ws/api (msgSend/balance) + رمز +966 (سعودي)</text>
+  <text x="488" y="194" text-anchor="end" fill="#334155" font-size="11">• SMTP Email (SendEMail1): حفظ التوثيق في mail_out (0 صف محلياً)</text>
+  <text x="488" y="214" text-anchor="end" fill="#334155" font-size="11">• Outlook COM (t_outlook): استيراد رسائل البريد الإلكتروني المعلقة</text>
+  <text x="488" y="234" text-anchor="end" fill="#334155" font-size="11">• WhatsApp Web &amp; الدعم عن بعد (AnyDesk.exe / TeamViewerQS.exe المفقود)</text>
+  <text x="488" y="253" text-anchor="end" fill="#b45309" font-size="10.5">• بوابة معزولة: PropRequest* (817 صفاً حتى 12-2022 بدون مصدر معروف)</text>
+
+  <rect x="42" y="276" width="460" height="112" rx="7" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="488" y="298" text-anchor="end" fill="#9f1239" font-size="12" font-weight="bold">التكامل عبر البرامج الفرعية والملفات الوسيطة</text>
+  <text x="488" y="318" text-anchor="end" fill="#881337" font-size="11">• Cover2022.exe / cover2021.exe: عبر D:\cover.txt (config يشير لـ Trasal)</text>
+  <text x="488" y="338" text-anchor="end" fill="#881337" font-size="11">• برامج تنفيذية مفقودة (8): \Scanner.exe, \Wared_Move.exe, \Eng.exe,</text>
+  <text x="488" y="357" text-anchor="end" fill="#881337" font-size="11">  \Doc.exe, \tamem.exe, \Rep.exe, \RepSajal.exe, \TeamViewerQS.exe</text>
+
+  <!-- Bottom-Right: Devices & Local Files/Registry -->
+  <rect x="1040" y="424" width="495" height="320" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="1518" y="450" text-anchor="end" fill="#14532d" font-size="14.5" font-weight="bold">3. الأجهزة الطرفية والملفات المحلية (Devices &amp; Files)</text>
+  <rect x="1058" y="466" width="460" height="118" rx="7" fill="#ffffff" stroke="#15803d" stroke-width="1.4"/>
+  <text x="1505" y="488" text-anchor="end" fill="#14532d" font-size="12" font-weight="bold">الأجهزة الطرفية (Hardware &amp; Drivers)</text>
+  <text x="1505" y="510" text-anchor="end" fill="#334155" font-size="11">• الطابعات (InstalledPrinters): دعم طباعة A4 وملصقات الباركود</text>
+  <text x="1505" y="530" text-anchor="end" fill="#64748b" font-size="10.5">  (بيئة التحليل تحوي طابعات افتراضية فقط مثل Microsoft Print to PDF)</text>
+  <text x="1505" y="550" text-anchor="end" fill="#b91c1c" font-size="11">• الماسح الضوئي: 0 أجهزة Image PnP + تعطل \Scanner.exe المفقود</text>
+  <text x="1505" y="570" text-anchor="end" fill="#334155" font-size="10.5">• الشاشات اللمسية (محتمل): نموذج لوحة tch غير المستخدم عملياً</text>
+
+  <rect x="1058" y="596" width="460" height="134" rx="7" fill="#ffffff" stroke="#15803d" stroke-width="1.4"/>
+  <text x="1505" y="618" text-anchor="end" fill="#14532d" font-size="12" font-weight="bold">الملفات المحلية والريجستري (13 .txt + Config + Paths)</text>
+  <text x="1505" y="638" text-anchor="end" fill="#334155" font-size="11">• conn.txt (TripleDES '123') • user.config • conn.dll [كشف سري]</text>
+  <text x="1505" y="658" text-anchor="end" fill="#334155" font-size="11">• ملفات تبادل الحالة .txt: fpath, id, id_ky, lvl, doc_id2, filesave, lok_net0/00</text>
+  <text x="1505" y="678" text-anchor="end" fill="#b91c1c" font-size="11">• مسارات قرصية صلبة: D:\mlafat, D:\cover.txt, D:\Backup\, \View.txt [مفقود]</text>
+  <text x="1505" y="698" text-anchor="end" fill="#334155" font-size="11">• سجل ويندوز: HKCU\Control Panel\International (sShortDate=dd/MM/yyyy)</text>
+
+  <!-- Bottom-Left: Scheduled & Operational Procedures -->
+  <rect x="25" y="424" width="495" height="320" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="502" y="450" text-anchor="end" fill="#92400e" font-size="14.5" font-weight="bold">4. العمليات المجدولة والروتين التشغيلي (Operations)</text>
+  <rect x="42" y="466" width="460" height="122" rx="7" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/>
+  <text x="488" y="488" text-anchor="end" fill="#92400e" font-size="12" font-weight="bold">المهام الدورية والروتين اليومي (Daily &amp; Polling)</text>
+  <text x="488" y="510" text-anchor="end" fill="#334155" font-size="11">• استطلاع دوري (timer_noti_Tick): فحص t_open0=False والمتأخرات كل دورة</text>
+  <text x="488" y="530" text-anchor="end" fill="#334155" font-size="11">• الروتين الصباحي/اليومي: فتح *_inbox + تأكيد taked + طباعة كشوف k_taslem*</text>
+  <text x="488" y="550" text-anchor="end" fill="#334155" font-size="11">• متابعة انتهاء الصلاحية: مراجعة arch_attention و تمديد arc_atten2</text>
+  <text x="488" y="570" text-anchor="end" fill="#334155" font-size="11">• مراقبة الرد الملزم: شاشات *_rd_atention و تمديد المهل via edit_atten*</text>
+
+  <rect x="42" y="600" width="460" height="130" rx="7" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/>
+  <text x="488" y="622" text-anchor="end" fill="#92400e" font-size="12" font-weight="bold">إغلاق الفترة، النسخ الاحتياطي، والصيانة الإدارية</text>
+  <text x="488" y="644" text-anchor="end" fill="#334155" font-size="11">• إغلاق الجلسة/اليوم: رسالة g_mainform_FormClosing إذا كان u_bak_ok=True</text>
+  <text x="488" y="664" text-anchor="end" fill="#334155" font-size="11">• النسخ/الاستعادة: شاشات backup / restor (إلى D:\Backup\ و sys.databases)</text>
+  <text x="488" y="684" text-anchor="end" fill="#334155" font-size="11">• إغلاق السنة الهجرية: تحديد user_year_h (يواجه قيد h_yr='1447' الثابت!)</text>
+  <text x="488" y="704" text-anchor="end" fill="#334155" font-size="11">• الصيانة الإدارية: ضغط المرجعيات بـ props + عدم توفر شاشة لـ hikal_flow</text>
+
+  <!-- Connectors to Center Hub -->
+  <line x1="965" y1="360" x2="1036" y2="260" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="595" y1="360" x2="524" y2="260" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrR)"/>
+  <line x1="965" y1="455" x2="1036" y2="560" stroke="#15803d" stroke-width="2.2" marker-end="url(#arrG)"/>
+  <line x1="595" y1="455" x2="524" y2="560" stroke="#d97706" stroke-width="2.2" marker-end="url(#arrO)"/>
+
+  <!-- Bottom Findings Strip -->
+  <rect x="25" y="770" width="1510" height="236" rx="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="1515" y="798" text-anchor="end" fill="#1e293b" font-size="14" font-weight="bold">ملخص ثغرات المخرجات والتكامل والعمليات التشغيلية (PH-08 Key Findings)</text>
+  <text x="1515" y="826" text-anchor="end" fill="#991b1b" font-size="12">1. الاعتماديات المنقطعة والمفقودة: فقدان 8 برامج EXE (\Scanner, \Eng, \Doc, \Rep, \RepSajal, \Wared_Move...) وتعطل ملف \View.txt وأجهزة المسح الضوئي.</text>
+  <text x="1515" y="850" text-anchor="end" fill="#991b1b" font-size="12">2. اختلال التكامل والبيئات: توجيه Cover2022.exe.config لقاعدة Trasal القديمة؛ انهيار All_waradFinl.exe؛ وفشل تصدير files_out باستثناء Win32Exception.</text>
+  <text x="1515" y="874" text-anchor="end" fill="#b45309" font-size="12">3. خلل القوالب والتقارير: وجود نسخة XtraReport قديمة (bar_p2.repx v16.2)، واستدعاء all_tamem_t لتقرير الصادر (REP-018) بالخطأ، وتقارير ميتة (REP-023/024).</text>
+  <text x="1515" y="898" text-anchor="end" fill="#1e3a8a" font-size="12">4. توطين ومخاطر تشغيلية: استخدام بوابة mobily.ws السعودية (+966)، وتصلب مسارات D:\Backup و D:\cover.txt و D:\mlafat، وغياب محرك جدولة خلفي (Windows Service).</text>
+  <text x="1515" y="922" text-anchor="end" fill="#14532d" font-size="12">5. التوثيق بالملفات النصية (13 .txt) وقوالب Word (.docx × 4): استخدام قوالب [Bar1]..[Bar4] والملفات النصية لتمرير الهوية والمسارات خارج قاعدة البيانات.</text>
+  <text x="1515" y="950" text-anchor="end" fill="#334155" font-size="11.5" font-weight="bold">الدليل: تفكيك IL للتقارير الـ 24 + فحص XML لقوالب .docx و .repx + حصر ملفات TRASOL111 + الفحص الحي للعتاد والطابعات والماسحات (PnpDevice=0).</text>
+</svg>

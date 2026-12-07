@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1020" width="1480" height="1020" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2c3e50"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b71c1c"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00695c"/>
+    </marker>
+  </defs>
+
+  <rect width="1480" height="1020" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1480" height="74" fill="#1b305a"/>
+  <text x="1450" y="34" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">مخطط حدود النظام والبيئة التشغيلية (System Boundary Diagram — PH-01)</text>
+  <text x="1450" y="58" text-anchor="end" fill="#cbd5e1" font-size="13">نظام التراسل الإداري والسجل العقاري (11نظام تراسل 2022.exe) — الهيئة العامة للأراضي والمساحة والتخطيط العمراني</text>
+
+  <!-- Actors (Right) -->
+  <rect x="1160" y="100" width="290" height="820" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <rect x="1160" y="100" width="290" height="40" rx="12" fill="#4f46e5"/>
+  <text x="1305" y="126" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">الجهات الفاعلة (Actors)</text>
+
+  <rect x="1185" y="170" width="240" height="80" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="1305" y="202" text-anchor="middle" fill="#1e1b4b" font-size="14" font-weight="bold">موظف / مدخل بيانات</text>
+  <text x="1305" y="226" text-anchor="middle" fill="#475569" font-size="12">تسجيل الوارد والصادر والأرشفة</text>
+
+  <rect x="1185" y="280" width="240" height="80" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="1305" y="312" text-anchor="middle" fill="#1e1b4b" font-size="14" font-weight="bold">رئيس قسم / مدير إدارة</text>
+  <text x="1305" y="336" text-anchor="middle" fill="#475569" font-size="12">المتابعة والتوجيه وتأكيد الإنجاز</text>
+
+  <rect x="1185" y="390" width="240" height="80" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="1305" y="422" text-anchor="middle" fill="#1e1b4b" font-size="14" font-weight="bold">مختص السجل العقاري</text>
+  <text x="1305" y="446" text-anchor="middle" fill="#475569" font-size="12">معاملات الجمهور والأراضي (tamem)</text>
+
+  <rect x="1185" y="500" width="240" height="80" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="1305" y="532" text-anchor="middle" fill="#1e1b4b" font-size="14" font-weight="bold">مسؤول النظام والدعم الفني</text>
+  <text x="1305" y="556" text-anchor="middle" fill="#475569" font-size="12">إدارة 116 صلاحية، النسخ، وconn.txt</text>
+
+  <rect x="1185" y="630" width="240" height="120" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="1305" y="658" text-anchor="middle" fill="#92400e" font-size="13" font-weight="bold">قيود الملاحظة في التحليل</text>
+  <text x="1305" y="682" text-anchor="middle" fill="#78350f" font-size="11.5">• تم رصد الإقلاع والدخول فقط</text>
+  <text x="1305" y="702" text-anchor="middle" fill="#78350f" font-size="11.5">• ما بعد الدخول محجوب بسياسة</text>
+  <text x="1305" y="722" text-anchor="middle" fill="#78350f" font-size="11.5">  عدم الإدراج في logs وعدم التخمين</text>
+
+  <!-- System Boundary (Center) -->
+  <rect x="440" y="100" width="670" height="820" rx="14" fill="#ffffff" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="10,6"/>
+  <rect x="440" y="100" width="670" height="44" rx="14" fill="#0f172a"/>
+  <text x="775" y="128" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">حدود النظام المحلي — بيئة Windows 10 Pro x64 / .NET Framework 4.8</text>
+
+  <!-- Main App Box -->
+  <rect x="470" y="168" width="610" height="250" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="775" y="196" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="bold">التطبيق الرئيسي: 11نظام تراسل 2022.exe (12.28 MB | VB.NET WinForms)</text>
+  <text x="775" y="218" text-anchor="middle" fill="#334155" font-size="12">Assembly: afdal / WindowsApplication1 / باركود.exe | DevExpress v21.2.5.0 | XtraReports</text>
+
+  <rect x="490" y="236" width="180" height="72" rx="6" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="580" y="260" text-anchor="middle" fill="#1e40af" font-size="12.5" font-weight="bold">المصادقة والقشرة (MOD-01)</text>
+  <text x="580" y="280" text-anchor="middle" fill="#475569" font-size="11">SplScr, pass, g_mainform</text>
+  <text x="580" y="296" text-anchor="middle" fill="#475569" font-size="11">contorolform (7 تبويبات)</text>
+
+  <rect x="685" y="236" width="180" height="72" rx="6" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="775" y="260" text-anchor="middle" fill="#1e40af" font-size="12.5" font-weight="bold">قلب التراسل (MOD-02..04)</text>
+  <text x="775" y="280" text-anchor="middle" fill="#475569" font-size="11">tamem (عقاري) | wared | sader</text>
+  <text x="775" y="296" text-anchor="middle" fill="#475569" font-size="11">الصناديق والتوجيه والردود</text>
+
+  <rect x="880" y="236" width="180" height="72" rx="6" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="970" y="260" text-anchor="middle" fill="#1e40af" font-size="12.5" font-weight="bold">الأرشفة والإدارة (MOD-05..08)</text>
+  <text x="970" y="280" text-anchor="middle" fill="#475569" font-size="11">أرشفة، صناديق، باركود، SMO</text>
+  <text x="970" y="296" text-anchor="middle" fill="#475569" font-size="11">بريد، SMS، هيكل، 116 صلاحية</text>
+
+  <rect x="490" y="324" width="570" height="76" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-dasharray="4,3"/>
+  <text x="775" y="348" text-anchor="middle" fill="#991b1b" font-size="12.5" font-weight="bold">أجزاء ميتة أو متعطلة داخل المجلد: MOD-10 &amp; Legacy Binaries</text>
+  <text x="775" y="368" text-anchor="middle" fill="#7f1d1d" font-size="11.5">• 9 شاشات + 2 تقرير مهجور (koyod, regest, Admin, bar1...) + بقايا Flash وvshost و7 ملفات PDB</text>
+  <text x="775" y="386" text-anchor="middle" fill="#7f1d1d" font-size="11.5">• مكتبة PdfSharp.dll مفقودة من الـ Manifest + وحدة All_waradFinl.exe منهارة (DotNetBar2 11 vs 10.4)</text>
+
+  <!-- Helper EXEs & Local Assets -->
+  <rect x="470" y="440" width="295" height="190" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <text x="617" y="468" text-anchor="middle" fill="#166534" font-size="14" font-weight="bold">الوحدات المساعدة والربط (.NET 4.0/4.7)</text>
+  <text x="617" y="492" text-anchor="middle" fill="#1e293b" font-size="12">• Cover2022.exe / cover2021.exe</text>
+  <text x="617" y="510" text-anchor="middle" fill="#475569" font-size="11">(طباعة الأغلفة عبر D:\cover.txt + Crystal 13)</text>
+  <text x="617" y="534" text-anchor="middle" fill="#1e293b" font-size="12">• cover2021_3.exe (نسخة احتياطية)</text>
+  <text x="617" y="558" text-anchor="middle" fill="#1e293b" font-size="12">• ConnectionStringDialogTest.exe + DLL</text>
+  <text x="617" y="576" text-anchor="middle" fill="#475569" font-size="11">(تهيئة سلسلة الاتصال لـ SQL عند الفشل)</text>
+  <text x="617" y="604" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="bold">تحذير: كلمات مرور افتراضية في المصمم [REDACTED]</text>
+
+  <rect x="785" y="440" width="295" height="190" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="932" y="468" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="bold">الملفات المحلية والريجستري والتشغيل</text>
+  <text x="932" y="494" text-anchor="middle" fill="#334155" font-size="11.5">• conn.txt (TripleDES Key='123') &amp; conn.dll (صريح)</text>
+  <text x="932" y="514" text-anchor="middle" fill="#334155" font-size="11.5">• AppData\Local\...\user.config (نسختان)</text>
+  <text x="932" y="534" text-anchor="middle" fill="#334155" font-size="11.5">• fpath.txt ('D:\mlafat') و 7 ملفات txt حالة</text>
+  <text x="932" y="554" text-anchor="middle" fill="#334155" font-size="11.5">• 4 قوالب Letter*.docx + 4 *.rpt + bar_p2.repx</text>
+  <text x="932" y="574" text-anchor="middle" fill="#334155" font-size="11.5">• HKCU\International (ar-YE, dd/MM/yyyy)</text>
+  <text x="932" y="594" text-anchor="middle" fill="#334155" font-size="11.5">• خطوط (13) + موارد (ar-SA / de / es / ja)</text>
+  <text x="932" y="614" text-anchor="middle" fill="#b91c1c" font-size="11">• ملف \View.txt و D:\mlafat غير موجودين بالتحليل</text>
+
+  <!-- Local Database Box inside System Boundary / Data Layer -->
+  <rect x="470" y="655" width="610" height="240" rx="10" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+  <text x="775" y="684" text-anchor="middle" fill="#155e75" font-size="15" font-weight="bold">طبقة البيانات المحلية (SQL Server LocalDB — (localdb)\MSSQLLocalDB)</text>
+
+  <rect x="490" y="704" width="320" height="170" rx="8" fill="#ffffff" stroke="#0891b2"/>
+  <text x="650" y="730" text-anchor="middle" fill="#0e7490" font-size="14" font-weight="bold">قاعدة Amran (مستعادة من db.bak)</text>
+  <text x="650" y="752" text-anchor="middle" fill="#334155" font-size="12">• 40 جدولاً (766 عموداً) | 30 View | 1 Trigger</text>
+  <text x="650" y="772" text-anchor="middle" fill="#334155" font-size="12">• 0 Foreign Keys | 0 Indexes إضافية | 5 بلا PK</text>
+  <text x="650" y="792" text-anchor="middle" fill="#334155" font-size="12">• التشفير مفقود: كلمات مرور U_pasward نص صريح</text>
+  <text x="650" y="812" text-anchor="middle" fill="#334155" font-size="12">• تقويم أم القرى (UmAlQuraCalendar)</text>
+  <text x="650" y="832" text-anchor="middle" fill="#b91c1c" font-size="11.5">• 10,333 صفاً يتيماً + sader فارغ + View معيبة</text>
+
+  <rect x="830" y="704" width="230" height="78" rx="8" fill="#fef3c7" stroke="#d97706"/>
+  <text x="945" y="730" text-anchor="middle" fill="#92400e" font-size="13" font-weight="bold">جداول معزولة عن EXE الرئيسي</text>
+  <text x="945" y="750" text-anchor="middle" fill="#78350f" font-size="11.5">PropRequest* (817 صفاً — 2022)</text>
+  <text x="945" y="768" text-anchor="middle" fill="#78350f" font-size="11.5">aksamSajal (19) | Visitors | w_eng</text>
+
+  <rect x="830" y="796" width="230" height="78" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-dasharray="4,3"/>
+  <text x="945" y="822" text-anchor="middle" fill="#334155" font-size="13" font-weight="bold">قاعدة BETASYSDB</text>
+  <text x="945" y="842" text-anchor="middle" fill="#475569" font-size="11.5">داخل ملف db.bak (20 MB)</text>
+  <text x="945" y="860" text-anchor="middle" fill="#b91c1c" font-size="11">لم تُسترجع (OQ-007)</text>
+
+  <!-- External & Inaccessible Boundaries (Left) -->
+  <rect x="30" y="100" width="370" height="820" rx="12" fill="#fff1f2" stroke="#be123c" stroke-width="2"/>
+  <rect x="30" y="100" width="370" height="40" rx="12" fill="#be123c"/>
+  <text x="215" y="126" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">خارج الحدود / محجوب / مفقود</text>
+
+  <rect x="52" y="162" width="326" height="125" rx="8" fill="#ffffff" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="215" y="188" text-anchor="middle" fill="#9f1239" font-size="14" font-weight="bold">سيرفر الإنتاج البعيد [NOT_ACCESSIBLE]</text>
+  <text x="215" y="210" text-anchor="middle" fill="#334155" font-size="12">• 192.168.150.150,1433 — قاعدة Aldiwan (conn.txt.bak)</text>
+  <text x="215" y="230" text-anchor="middle" fill="#475569" font-size="11">• قواعد تاريخية مسجلة: Trasal (192.168.30.1)</text>
+  <text x="215" y="248" text-anchor="middle" fill="#475569" font-size="11">  DB_A2DB0F_barcode (192.168.100.161)</text>
+  <text x="215" y="266" text-anchor="middle" fill="#475569" font-size="11">  سحابة قديمة: sql7003.site4now.net (conn.dll)</text>
+
+  <rect x="52" y="308" width="326" height="150" rx="8" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="215" y="334" text-anchor="middle" fill="#9f1239" font-size="14" font-weight="bold">8 برامج تنفيذية مفقودة [MISSING]</text>
+  <text x="215" y="356" text-anchor="middle" fill="#334155" font-size="12">\Scanner.exe  |  \Wared_Move.exe</text>
+  <text x="215" y="376" text-anchor="middle" fill="#334155" font-size="12">\tamem.exe    |  \Doc.exe</text>
+  <text x="215" y="396" text-anchor="middle" fill="#334155" font-size="12">\Eng.exe      |  \RepSajal.exe</text>
+  <text x="215" y="416" text-anchor="middle" fill="#334155" font-size="12">\Rep.exe      |  \TeamViewerQS.exe</text>
+  <text x="215" y="440" text-anchor="middle" fill="#b91c1c" font-size="11">يستدعيها الكود عبر Process.Start وتفشل لغيابها</text>
+
+  <rect x="52" y="478" width="326" height="155" rx="8" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="215" y="504" text-anchor="middle" fill="#9f1239" font-size="14" font-weight="bold">خدمات خارجية وتكامل أطراف ثالثة</text>
+  <text x="215" y="528" text-anchor="middle" fill="#334155" font-size="11.5">• بوابة SMS: mobily.ws (سعودية — الجداول فارغة)</text>
+  <text x="215" y="548" text-anchor="middle" fill="#334155" font-size="11.5">• البريد والأتمتة: Outlook Interop / SMTP / Word 15</text>
+  <text x="215" y="568" text-anchor="middle" fill="#334155" font-size="11.5">• روابط خارجية: web.whatsapp.com | YouTube</text>
+  <text x="215" y="588" text-anchor="middle" fill="#334155" font-size="11.5">• موقع المطور والتحديث: kwidesoft.com</text>
+  <text x="215" y="608" text-anchor="middle" fill="#334155" font-size="11.5">• الدعم عن بعد البديل: AnyDesk.exe (v5.4.2)</text>
+
+  <rect x="52" y="654" width="326" height="115" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="215" y="680" text-anchor="middle" fill="#92400e" font-size="13.5" font-weight="bold">نظام/بوابة خارجية مجهولة [OQ-001]</text>
+  <text x="215" y="704" text-anchor="middle" fill="#334155" font-size="11.5">تغذي جداول PropRequest* (817 صفاً حتى 12-2022)</text>
+  <text x="215" y="724" text-anchor="middle" fill="#334155" font-size="11.5">أو مرتبطة بملف \RepSajal.exe المفقود</text>
+  <text x="215" y="746" text-anchor="middle" fill="#b91c1c" font-size="11">غير مرئية في واجهة 11نظام تراسل 2022.exe</text>
+
+  <rect x="52" y="788" width="326" height="108" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <text x="215" y="814" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="bold">الأجهزة الملحقة (Devices &amp; Peripherals)</text>
+  <text x="215" y="838" text-anchor="middle" fill="#334155" font-size="11.5">• ماسح ضوئي TWAIN (LEADTOOLS v16 — غير متصل)</text>
+  <text x="215" y="858" text-anchor="middle" fill="#334155" font-size="11.5">• الطابعات الافتراضية بالبيئة: PDF, XPS, OneNote, Fax</text>
+  <text x="215" y="878" text-anchor="middle" fill="#334155" font-size="11.5">• طابعات الملصقات / الباركود المكتبية</text>
+
+  <!-- Connection Arrows -->
+  <line x1="1185" y1="210" x2="1080" y2="260" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="1185" y1="320" x2="1080" y2="290" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="1185" y1="430" x2="1080" y2="310" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="1185" y1="540" x2="1080" y2="340" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Main <-> DB -->
+  <line x1="650" y1="418" x2="650" y2="700" stroke="#00695c" stroke-width="2.5" marker-end="url(#arrTeal)" marker-start="url(#arrTeal)"/>
+  <text x="662" y="646" fill="#00695c" font-size="11.5" font-weight="bold">SQL المباشر (2-Tier)</text>
+
+  <!-- Main -> Helpers & LocalEnv -->
+  <line x1="560" y1="418" x2="560" y2="440" stroke="#15803d" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="930" y1="418" x2="930" y2="440" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Boundary Crossings (Left) -->
+  <line x1="470" y1="230" x2="380" y2="225" stroke="#b71c1c" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrRed)"/>
+  <line x1="470" y1="295" x2="380" y2="375" stroke="#b71c1c" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrRed)"/>
+  <line x1="470" y1="360" x2="380" y2="545" stroke="#b71c1c" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrRed)"/>
+  <line x1="470" y1="520" x2="380" y2="250" stroke="#b71c1c" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrRed)"/>
+  <line x1="830" y1="742" x2="380" y2="710" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" marker-start="url(#arrRed)"/>
+  <line x1="470" y1="390" x2="380" y2="835" stroke="#475569" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+
+  <!-- Footer -->
+  <rect x="0" y="955" width="1480" height="65" fill="#f1f5f9"/>
+  <line x1="0" y1="955" x2="1480" y2="955" stroke="#cbd5e1"/>
+  <text x="1450" y="982" text-anchor="end" fill="#1e293b" font-size="12.5" font-weight="bold">تصنيف الأدلة: خط متصل = اتصال/مسار مُتحقق منه حياً أو في التجميعة | خط متقطع أحمر = اتصال مقطوع / مفقود / خارج نطاق البيئة المحلية</text>
+  <text x="1450" y="1002" text-anchor="end" fill="#475569" font-size="11.5">المشروع: التحليل المؤسسي العكسي لنظام تراسل (PH-01: System Discovery) — جميع كلمات المرور والبيانات الحساسة محجوبة</text>
+</svg>

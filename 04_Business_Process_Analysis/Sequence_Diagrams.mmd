@@ -1,0 +1,54 @@
+sequenceDiagram
+    autonumber
+    actor Emp as الموظف المستلم / المقيد
+    participant App as الواجهة (SplScr / Forms)
+    participant Local as ملفات النظام والريجستري
+    participant DB as قاعدة البيانات Amran
+    participant Ext as Cover2022.exe
+
+    rect rgb(239, 246, 255)
+        Note over Emp,DB: 1. التسلسل التشغيلي للإقلاع والمصادقة (PROC-001)
+        Emp->>App: تشغيل 11نظام تراسل 2022.exe
+        App->>Local: قراءة user.config ثم conn.txt المشفر بـ TripleDES المفتاح 123
+        App->>DB: فحص الاتصال وفتح جدول prop (قراءة prop.share_on و prop.faw)
+        App->>Local: فحص تنسيق التاريخ في Registry (dd/MM/yyyy)
+        opt التاريخ مختلف و prop.share_on = False
+            App->>Emp: فتح fix_date وإلزام تعديل تاريخ ويندوز
+        end
+        App->>DB: جلب أسماء المستخدمين من جدول users
+        Emp->>App: إدخال اسم المستخدم وكلمة المرور
+        App->>DB: تنفيذ pass2() والتحقق من users
+        opt اسم المستخدم = admin
+            App-->>Emp: تحذير الحظر مع خلل نسيان Exit Sub (يواصل التحقق)
+        end
+        App->>DB: كتابة سجل الجلسة في logs وتحميل 116 صلاحية للذاكرة
+        App->>Emp: إطلاق g_mainform و contorolform وتشغيل timer_noti_Tick
+    end
+
+    rect rgb(240, 253, 244)
+        Note over Emp,DB: 2. قيد المعاملة العقارية، التوجيه، التداول والرد (PROC-002..004)
+        Emp->>App: فتح tamem وطلب maxid_tamem (قيد ثابت h_yr='1447')
+        Emp->>App: إدخال المشروع وأكواد nyaba_id (37 / 4 / 2) والمرفقات
+        App->>App: التحقق عبر Button4 (u_project والتاريخ ومجلد folder_w_s)
+        App->>DB: حفظ رأس المعاملة tamem ومرفقات Tb_Files
+        Emp->>App: فتح tawgih_tamem لاختيار القسم المستلم
+        App->>DB: استعلام hikal_flow المعكوس أو تجاوز زر هاني نواس الحر
+        App->>DB: إدراج إحالة جديدة في tamem_sub (t_open0=0, wageb=1) مع إغفال enjaz
+        App-->>Emp: مؤقت timer_noti_Tick يفحص التأخير ويطلق *_noti
+        Emp->>App: فتح الإحالة في *_inbox (تحديث t_open0=1)
+        Emp->>App: تأكيد الاستلام عبر taked (SureDone=1 وملاحظة)
+        Emp->>App: كتابة الرد في rd_in ثم حفظ في rodod وإغلاق الإحالة (tam=1)
+    end
+
+    rect rgb(254, 249, 195)
+        Note over Emp,Ext: 3. دورة الوارد وطباعة الغلاف والربط بالصادر (PROC-005..006)
+        Emp->>App: قيد عبر new_wared -> wared + مهلة w_rd_khlal
+        App->>DB: حفظ wared وتوجيه wared_sub عبر tawgih_wared
+        opt طلب طباعة الغلاف الرسمي
+            App->>Local: كتابة بيانات المعاملة في الملف النصي D:\cover.txt
+            App->>Ext: تشغيل Cover2022.exe
+            Ext->>DB: قراءة بيانات الغلاف (تنبيه: config يشير لقاعدة Trasal القديمة)
+        end
+        Emp->>App: تحرير جواب صادر عبر new_sader أو multi_sader
+        App->>DB: حفظ sader وتنفيذ الربط الثنائي update_wared / update_sader
+    end

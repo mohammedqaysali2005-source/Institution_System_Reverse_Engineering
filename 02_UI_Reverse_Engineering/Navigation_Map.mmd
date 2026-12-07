@@ -1,0 +1,93 @@
+flowchart TD
+    Entry["نقطة الدخول<br/>MyApplication"] --> Splash["SCR-001: SplScr<br/>شاشة البداية والتحميل"]
+    Entry --> Login["SCR-002: pass<br/>شاشة تسجيل الدخول"]
+    Splash -->|Timer| Intro["SCR-003: intro<br/>إعداد الاتصال والدعم الفني"]
+    Intro --> Login
+    Intro -.->|"عند تغيير الاتصال"| CnnDlg["ConnectionStringDialogTest.MainForm<br/>+ ConnectionStringDialog.dll"]
+    Intro -.->|"مفقود"| TV["[MISSING] TeamViewerQS.exe"]
+
+    Login -->|زر السنة الحالية| Years["SCR-004: years<br/>اختيار السنة المالية"]
+    Login -->|زر لوحة الأرقام| Tch["SCR-005: tch<br/>لوحة أرقام اللمس"]
+    Login -->|عدم توافق التاريخ| FixDate["SCR-006: fix_date<br/>تنبيه صيغة التاريخ والوقت"]
+    Login -->|دخول ناجح| Main["SCR-007: g_mainform<br/>النافذة الأم MDI (MenuStrip)"]
+    Login -->|الدعم الفني| Sup["SCR-009: suport<br/>الدعم الفني"]
+
+    Main -->|تفتح تلقائياً كـ MDI Child| Ctrl["SCR-008: contorolform<br/>الشاشة الرئيسية (7 تبويبات + لوحة عدادات)"]
+
+    %% قائمة البرنامج وأدوات النظام
+    Main -->|"البرنامج -> إعدادات البرنامج"| Props["SCR-080: props<br/>إعدادات البرنامج (11 تبويب)"]
+    Main -->|"البرنامج -> تصميم الباركود"| Barcode["SCR-096: barcode<br/>إعدادات الباركود"]
+    Main -->|"البرنامج -> أدوات إدارية"| Tools["SCR-098: tools<br/>أدوات إدارية"]
+    Main -->|"البرنامج -> نسخ احتياطي"| Backup["SCR-099: backup<br/>النسخ الاحتياطي"]
+    Main -->|"البرنامج -> استرجاع نسخة"| Restor["SCR-100: restor<br/>استرجاع النسخة"]
+    Main -->|"مساعدة"| Help["SCR-010: hawel / SCR-011: gawla / SCR-009: suport"]
+
+    %% وحدة معاملات السجل العقاري (tamem)
+    Ctrl & Main -->|"سجل معاملات"| AllTam["SCR-022: all_tamem<br/>البحث في معاملات السجل"]
+    Ctrl & Main -->|"إضافة معاملة جديدة"| Tam["SCR-020: tamem<br/>بطاقة المعاملة (5 تبويبات)"]
+    Ctrl & Main -->|"صندوق معاملات السجل"| TamBox["SCR-021: tamem_inbox<br/>صندوق معاملات السجل العقاري"]
+    Ctrl & Main -->|"البحث في الإحالات"| AllTamT["SCR-023: all_tamem_t<br/>البحث في إحالات السجل"]
+
+    Tam --> TawTam["SCR-024: tawgih_tamem<br/>توجيه وإحالة المعاملة"]
+    Tam --> TOpRd["SCR-025: t_op_rd<br/>بيانات الرد"]
+    Tam --> WNote["SCR-028: w_note<br/>إضافة ملاحظة"]
+    Tam --> Email["SCR-102: SendEMail1<br/>إرسال بريد إلكتروني"]
+    Tam --> SMS["SCR-106: sendsms<br/>رسائل الجوال"]
+    Tam -.->|"مفقود"| MissTam["[MISSING] Scanner.exe / tamem.exe"]
+
+    TamBox --> TakedT["SCR-026: taked_t<br/>تأكيد الاستلام"]
+    TamBox --> AllRdMemo["SCR-027: all_rd_memo<br/>جميع الإحالات والملاحظات"]
+    TamBox --> AllRodod["SCR-029: all_rodod<br/>الردود المباشرة"]
+    TamBox --> TawTam
+    TamBox --> TOpRd
+    TamBox -.->|"النزول الميداني [مفقود]"| MissEng["[MISSING] Eng.exe"]
+
+    %% وحدة الوارد (wared)
+    Ctrl & Main -->|"وارد جديد"| NewWar["SCR-032: new_wared<br/>اختيار نوع ومصدر الوارد"]
+    NewWar --> Wared["SCR-033: wared<br/>بطاقة الوارد (6 تبويبات)"]
+    Ctrl & Main -->|"سجل الوارد"| AllWar["SCR-034: all_wared<br/>سجل الوارد"]
+    Ctrl & Main -->|"إحالات الوارد"| AllWarT["SCR-035: all_wared_t<br/>البحث في إحالات الوارد"]
+    Ctrl & Main -->|"صندوق الوارد المحال"| WarBox["SCR-036: wared_inbox<br/>صندوق الوارد المحال"]
+    Ctrl & Main -->|"وارد واجب الرد"| WarAtt["SCR-042: wared_rd_atention<br/>وارد واجب الرد عليه"]
+    Wared --> TawWar["SCR-037: tawgih_wared"]
+    Wared --> Cover22["Helper: Cover2022.exe / cover2021.exe"]
+    Wared -.->|"مفقود"| MissWar["[MISSING] Scanner.exe / Wared_Move.exe"]
+    WarBox --> TakedW["SCR-039: taked"] & TOpRdW["SCR-040: t_op_rd_w"] & WOpRd["SCR-038: w_op_rd"] & AllRdMemoW["SCR-041: all_rd_memo_w"]
+
+    %% وحدة الصادر (sader)
+    Ctrl & Main -->|"صادر جديد"| NewSad["SCR-047: new_sader<br/>اختيار نوع ومصدر الصادر"]
+    NewSad --> Sader["SCR-048: sader<br/>بطاقة الصادر (6 تبويبات)"]
+    Ctrl & Main -->|"سجل الصادر"| AllSad["SCR-049: all_sader<br/>سجل الصادر"]
+    Ctrl & Main -->|"إحالات الصادر"| AllSadT["SCR-050: all_sader_t<br/>البحث في إحالات الصادر"]
+    Ctrl & Main -->|"صندوق الصادر المحال"| SadBox["SCR-051: sader_inbox<br/>صندوق الصادر المحال"]
+    Ctrl & Main -->|"صادر واجب الرد"| SadAtt["SCR-057: sader_rd_atention<br/>صادر واجب الرد عليه"]
+    Sader --> TawSad["SCR-052: tawgih_sader"] & MultiSad["SCR-060: multi_sader"]
+
+    %% وحدة الأرشفة الإلكترونية
+    Ctrl & Main -->|"أرشفة مستندات جديدة"| ArchMng["SCR-063: frm_attchmentsMange_2<br/>الأرشفة المنفصلة"]
+    Ctrl & Main -->|"البحث في الأرشيف"| ArchSrch["SCR-064: arch_search<br/>بحث في الأرشيف"]
+    Ctrl & Main -->|"تنبيهات المستندات"| ArchAtt["SCR-065: arch_attention<br/>تنبيهات انتهاء المستندات"]
+    Ctrl -->|"تبويب أرشيف الصناديق (مشروط faw)"| FrmFaw["SCR-074: frm_faw<br/>الأرشفة الخاصة"]
+    Ctrl -->|"بحث الأرشيف الخاص"| ArchFaw["SCR-075: arch_search_faw"]
+    Main -->|"أرشيف القيود (مخفي)"| Gornal["SCR-077: GornalArchive"]
+
+    %% التقارير الخارجية المفقودة
+    Ctrl -->|"تقارير المعاملات [مفقود]"| RepSaj["[MISSING] RepSajal.exe"]
+    Ctrl -->|"تقارير المراسلات [مفقود]"| RepExe["[MISSING] Rep.exe"]
+    Main -->|"إشعار الوثائق [مفقود]"| DocExe["[MISSING] Doc.exe"]
+
+    %% الإشعارات التلقائية
+    Ctrl -.->|"timer_noti_Tick"| Notis["SCR-030,045,046,061,062<br/>نوافذ الإشعار المنبثقة (5 نوافذ)"]
+
+    %% الإعدادات والصلاحيات
+    Props --> UsrCtrl["SCR-081: userscontrol<br/>116 صلاحية"]
+    Props --> Lookups["SCR-085..095<br/>edarat, aksam, emplo, gehat,<br/>halat, malafat, mashroo, momlah"]
+    Ctrl --> Usr2["SCR-082: users_2"] --> UsrEdit["SCR-083: user_edit"]
+    Ctrl --> Cnt["SCR-101: counter_01<br/>لوحة الإحصائيات"]
+
+    %% شاشات ميتة غير قابلة للوصول
+    subgraph UNREACHABLE ["شاشات وتقارير غير قابلة للوصول (Dead/Orphan: 11)"]
+        Dead1["Admin / regest / Form1 / Form2"]
+        Dead2["GornalArchiveIn / koyod / print_k / bar1"]
+        Dead3["msgbox_f / msgbox_save / msgbox_save2"]
+    end

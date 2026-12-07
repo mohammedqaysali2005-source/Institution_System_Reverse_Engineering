@@ -1,0 +1,4 @@
+﻿flowchart LR
+    W0["Wave 0 (P0 - فوري)<br/>حماية الإنتاج + قرارات DEC-007..014<br/>تدوير أسرار | نسخ FULL 3-2-1 | Audit & RBAC"] --> W1["Wave 1 (P1 - عاجل)<br/>تأسيس المعمارية الموحدة + ETL النظيف<br/>API/ORM | كيان موحد + FK | State Machine | Pagination"]
+    W1 --> W2["Wave 2 (P2 - متوسط)<br/>التقارير الموحدة + UX + التكاملات<br/>واجهات رشيقة | PDF/HTML | SignalR | Outbox | SLA | QR"]
+    W2 --> W3["Wave 3 (P3 - مخطط)<br/>الإزالة والإغلاق النهائي<br/>حذف MOD-10 والميت | CI/CD نظيف | إيقاف القديم"]

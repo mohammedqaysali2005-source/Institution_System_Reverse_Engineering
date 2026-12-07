@@ -1,0 +1,12 @@
+﻿flowchart TB
+    ROOT1["غياب الطبقة الخلفية الموحدة<br/>(Fat Client -> Direct SQL)"] --> A1["أمن: كلمات نصية + SQLi + مفتاح 123 (RCA-004)"]
+    ROOT1 --> A2["أداء وموثوقية: 0 TX + 0 Async + 0 Pagination (RCA-005/007)"]
+    ROOT1 --> A3["نسخ وتعافٍ: SIMPLE + D:\Backup\ + إغفال المرفقات (RCA-009)"]
+
+    ROOT2["تطوير بنمط Copy-Paste<br/>(3 وحدات متكررة + قالب قديم)"] --> B1["عيوب التباين: w_m_hala + wared_inbox3 + taked_s (RCA-001/006)"]
+    ROOT2 --> B2["ديون تقنية: 116 عمود bit + كود POS ميت + 5 EXEs"]
+
+    ROOT3["غياب قيود قاعدة البيانات<br/>والحوكمة المؤسسية"] --> C1["سلامة البيانات: 0 FKs → 10,333-12,336 يتيم (RCA-003)"]
+    ROOT3 --> C2["توطين وتدفق عمل: hikal_flow معكوس + 1447 صلبة + logs=6 (RCA-008/010)"]
+
+    BOUND["حدود الرصد (No Source Code / No Prod)"] --> D1["8 EXEs مفقودة + Aldiwan غير متاح + All_waradFinl crash (RCA-011/012)"]

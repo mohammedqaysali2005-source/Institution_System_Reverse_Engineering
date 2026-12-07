@@ -1,0 +1,44 @@
+﻿flowchart TB
+    subgraph LEGACY["الوضع الحالي المُلغى (As-Is Anti-Patterns Removed)"]
+        L1["WinForms 11نظام تراسل + 4 EXEs مساعدة<br/>اتصال SQL مباشر Port 1433 | conn.txt ('123')<br/>Crystal X86 | 13 .txt IPC | SIMPLE Backup"]
+    end
+
+    subgraph CLIENTS["خيارات طبقة العرض — معلَّقة لحسم DEC-014"]
+        direction LR
+        OPTA["خيار أ (OPT-A): الأبسط<br/>ASP.NET Core 8 MVC/Razor RTL<br/>متصفح LAN (صفر تثبيت)"]
+        OPTB["خيار ب (OPT-B): المعياري القابل للتوسع<br/>React/Blazor SPA (OpenAPI Client)<br/>متصفح LAN + تجربة تفاعلية"]
+        OPTC["خيار ج (OPT-C): المكيَّف للعتاد<br/>.NET 8 WPF/WinForms Client<br/>HTTPS REST فقط (USB TWAIN/Thermal)"]
+    end
+
+    HW["أجهزة المكاتب (OQ-028)<br/>ماسحات ضوئية (Web TWAIN / Agent) • طابعات QR حرارية"]
+
+    subgraph CORE["النواة الخادمية المؤمَّنة المشتركة — ASP.NET Core 8 (HTTPS / TLS 1.2+)"]
+        direction TB
+        GW["بوابة المصادقة والتحقق<br/>Argon2id + MFA + JWT/Cookie + Rate Limit + Parameterized ORM"]
+        subgraph MODS["الوحدات المستهدفة المعزولة (MOD-TGT-01 .. 08)"]
+            M1["MOD-TGT-01: الهوية RBAC / RLS / SoD / ar-YE UmAlQura"]
+            M2["MOD-TGT-02: سجل التدقيق Append-Only + Diff Viewer"]
+            M3["MOD-TGT-03: المراسلات والسجل العقاري + State Machine + Checklist"]
+            M4["MOD-TGT-04: الأرشفة والصناديق + المسح + Streaming ZIP"]
+            M5["MOD-TGT-05: الإدارة + محرر hikal_flow + الإعدادات + LegacyActors"]
+            M6["MOD-TGT-06: التقارير الموحدة PDF/XLSX + QR + لوحة SLA"]
+            M7["MOD-TGT-07: الإشعارات SignalR + Outbox (SMS +967 / SMTP — DEC-013)"]
+            M8["MOD-TGT-08: النسخ الآلي 3-2-1 + DR Drill + فحص صحة /health"]
+        end
+    end
+
+    subgraph DATA["طبقة البيانات والتخزين والتعافي المحصنة (On-Premises LAN Only)"]
+        DB[("SQL Server 2019+ (Compat>=150)<br/>FULL Recovery | RCSI=ON | Arabic_100_CI_AS<br/>PK + FK + SEQUENCE + Full-Text + AuditLogs")]
+        VAULT[("مخزن الملفات المركزي (File Share / MinIO S3)<br/>تجزئة SHA-256 | مفصول عن SQL BLOB")]
+        BKP[("النسخ الاحتياطي 3-2-1 والنسخة المعزولة NAS/Off-site<br/>Full يومي + Diff + Log 15m + VERIFYONLY (RPO<=15m / RTO<=2h)")]
+        GATE["بوابة معزولة حتى DEC-009:<br/>PropRequest* (817) & Quarantined Orphans (DEC-007)"]
+    end
+
+    OPTA & OPTB & OPTC -->|HTTPS / TLS 1.2+ Only| GW
+    HW -.-> OPTA & OPTB & OPTC
+    GW --> MODS
+    M1 & M2 & M3 & M5 & M6 & M7 --> DB
+    M4 --> VAULT
+    M4 --> DB
+    M8 --> DB & VAULT & BKP
+    DB --- GATE

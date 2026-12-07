@@ -1,0 +1,37 @@
+flowchart LR
+    subgraph UI["1. الشاشات والتقارير (180 عنصراً)"]
+        S1["الإقلاع والمصادقة (MOD-01)\nSplScr / pass / contorolform"]
+        S2["السجل العقاري (MOD-02)\ntamem / tawgih_tamem / tamem_inbox / all_tamem"]
+        S3["الوارد والصادر (MOD-03/04)\nwared* / sader* / multi_sader / *_inbox"]
+        S4["الأرشفة والملصقات (MOD-05/07)\nfrm_attch* / frm_faw / files_out / barcode"]
+        S5["الإدارة والتواصل (MOD-06/08)\nprops / userscontrol / SendEMail1 / sendsms"]
+        R1["التقارير (REP-001..030)\nXtraReports + Cover2022 + All_waradFinl"]
+    end
+
+    subgraph FN["2. الوظائف والقواعد (FUN & BR)"]
+        F1["FUN-001..006 | BR-001..010\nTripleDES + 116 bit + timer_noti"]
+        F2["FUN-007..011 | BR-011..020\nتعدد الجداول (9 جداول في tawgih_tamem)"]
+        F3["FUN-012..019 | BR-021..028\nربط ثنائي wared <-> sader + Cover2022"]
+        F4["FUN-020..023/027..028 | BR-029..040\nBLOB/Disk + Watermark + D:\\Backup"]
+        F5["FUN-024..026/029..030 | BR-033..042\nprops (12+ جدولاً) + mobily.ws"]
+    end
+
+    subgraph DP["3. القيم المحسوبة وتغير الحالة"]
+        C1["حسابات .NET و SQL\nid_ky • h_yr=1447 • UmAlQura • DATEADD"]
+        C2["حالات وأعلام وTrigger\nt_open0 • SureDone • tam/enjaz • update_delt"]
+        C3["عيوب الربط والحذف\n@etaha->w_m_hala • dell_* يغفل rodod"]
+    end
+
+    subgraph DB["4. قاعدة Amran والمجاهيل"]
+        D1[("نواة التراسل\ntamem* / wared* / sader* / rodod / notes")]
+        D2[("الأرشفة والهيكل\nTb_Files / w_s_kind* / hikal* / users / prop")]
+        U1["مجاهيل UDM-001..022\n10 جداول مفقودة + PropRequest* + 8 EXEs"]
+    end
+
+    S1 --> F1 --> D2
+    S2 --> F2 --> C1 & C2 & C3 --> D1 & D2
+    S3 --> F3 --> C1 & C2 & C3 --> D1 & D2
+    S4 --> F4 --> D2
+    S5 --> F5 --> D2
+    R1 --> F2 & F3 & F4 --> D1 & D2
+    F4 & F5 -.->|"انقطاع / غياب"| U1

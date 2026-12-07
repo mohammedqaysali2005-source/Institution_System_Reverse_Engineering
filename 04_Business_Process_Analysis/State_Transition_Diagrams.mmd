@@ -1,0 +1,32 @@
+stateDiagram-v2
+    direction RL
+
+    state "أولاً: حالات رأس المعاملة tamem.w_m_hala" as Hdr {
+        [*] --> Active : "قيد جديد tamem / save"
+        Active : "جاري العمل عليها — 216 معاملة (40.60%)"
+        Suspended : "معلق / إيقاف الإجراءات — 83 معاملة (15.60%)"
+        Completed : "منتهيه — 227 معاملة (42.67%)"
+        Rejected : "مرفوضه — 6 معاملات (1.13%)"
+
+        Active --> Suspended : "نواقص / اعتراض / إسقاط / اختصاص أمانة / 10 أسباب"
+        Suspended --> Active : "استيفاء النواقص واستئناف"
+        Active --> Completed : "توقيع وإقفال رسمي (الختم 0.38 يوم)"
+        Suspended --> Rejected : "تعذر المعالجة / رفض"
+        Active --> Rejected : "رفض مباشر"
+        Completed --> [*]
+        Rejected --> [*]
+    }
+
+    state "ثانياً: حالات خطوة الإحالة tamem_sub" as Sub {
+        [*] --> Unread : "إنشاء إحالة جديدة عبر tawgih_tamem"
+        Unread : "مُرسلة غير مقروءة — 202 (3.86%) | t_open0=0"
+        Opened : "مفتوحة قيد العمل — 257 (4.91%) | t_open0=1"
+        Confirmed : "مؤكدة الاستلام عالقة — 225 (4.30%) | SureDone=1"
+        Done : "منجزة ومقفلة قياسياً — 4,526 (86.44%) | tam=1, enjaz=1"
+
+        Unread --> Opened : "فتح الإحالة في *_inbox"
+        Opened --> Confirmed : "ضغط taked / taked_t"
+        Confirmed --> Done : "تسجيل الرد وإغلاق الإحالة"
+        Opened --> Done : "إغلاق مباشر أو مسار الصادر حيث taked_s يغفل SureDone"
+        Done --> [*]
+    }

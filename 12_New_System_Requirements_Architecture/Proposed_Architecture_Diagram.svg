@@ -1,0 +1,178 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1580 1120" width="1580" height="1120" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1580" height="1120" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1580" height="78" fill="#0f172a"/>
+  <text x="1548" y="34" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">المخطط المعماري المقترح للنظام الجديد — الهيئة العامة للأراضي (PH-12)</text>
+  <text x="1548" y="60" text-anchor="end" fill="#cbd5e1" font-size="13.5">البدائل المعمارية الثلاثة (OPT-A / OPT-B / OPT-C بانتظار قرار DEC-014) مرتكزةً على النواة المؤمَّنة الموحدة وطبقة البيانات والتعافي 3-2-1</text>
+
+  <!-- Removed Legacy Banner -->
+  <rect x="32" y="94" width="1516" height="58" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="6,3"/>
+  <text x="1528" y="118" text-anchor="end" fill="#9f1239" font-size="13.5" font-weight="bold">النمط المُلغى نهائياً (As-Is Retired Baseline):</text>
+  <text x="1528" y="139" text-anchor="end" fill="#881337" font-size="12">إزالة العميل السميك WinForms + اتصال SQL المباشر عبر المنفذ 1433 + ملف conn.txt ('123') + أسرار مصمم Cover2022 + Crystal X86 + 13 ملف .txt + نمط SIMPLE بدون نسخ + MOD-10 الميت</text>
+
+  <!-- Band 1: Presentation Options (DEC-014 Pending) -->
+  <rect x="32" y="168" width="1516" height="218" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <rect x="32" y="168" width="1516" height="36" rx="10" fill="#1e3a8a"/>
+  <text x="790" y="191" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="bold">1. طبقة العرض والتفاعل الطرفية (شبكة LAN داخلية — خاضعة لحسم قرار الإدارة DEC-014 وجرد OQ-028)</text>
+
+  <!-- Option A -->
+  <rect x="1044" y="218" width="484" height="152" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <rect x="1044" y="218" width="484" height="30" rx="8" fill="#dcfce7"/>
+  <text x="1514" y="238" text-anchor="end" fill="#14532d" font-size="13" font-weight="bold">الخيار أ (OPT-A): الأبسط والملائم لطاقم IT صغير</text>
+  <text x="1514" y="264" text-anchor="end" fill="#334155" font-size="11.5">• تطبيق ويب خادمي: ASP.NET Core 8 Razor Pages / MVC (RTL)</text>
+  <text x="1514" y="284" text-anchor="end" fill="#334155" font-size="11.5">• تفاعل خفيف بدون SPA (HTMX / Bootstrap RTL) — نشر واحد</text>
+  <text x="1514" y="304" text-anchor="end" fill="#334155" font-size="11.5">• صفر تثبيت على أجهزة الموظفين (المسح عبر رفع/وكيل محلي خفيف)</text>
+  <text x="1514" y="324" text-anchor="end" fill="#15803d" font-size="11" font-weight="bold">✓ أقل تعقيد وأسرع تنفيذ | ✗ مرونة واجهة أقل من SPA</text>
+  <text x="1514" y="352" text-anchor="end" fill="#475569" font-size="10.5">التكامل العتادي: Web TWAIN / Local Agent + طباعة PDF عبر المتصفح</text>
+
+  <!-- Option B -->
+  <rect x="538" y="218" width="484" height="152" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="538" y="218" width="484" height="30" rx="8" fill="#dbeafe"/>
+  <text x="1008" y="238" text-anchor="end" fill="#1e3a8a" font-size="13" font-weight="bold">الخيار ب (OPT-B): المعياري القابل للتوسع (Modular + SPA)</text>
+  <text x="1008" y="264" text-anchor="end" fill="#334155" font-size="11.5">• واجهة تفاعلية حديثة: React / TypeScript أو Blazor WebAssembly</text>
+  <text x="1008" y="284" text-anchor="end" fill="#334155" font-size="11.5">• فصل تام عبر عقود OpenAPI / REST عن الـ Modular Monolith</text>
+  <text x="1008" y="304" text-anchor="end" fill="#334155" font-size="11.5">• مهيأ لبوابة PropRequest* (DEC-009) ولوحات SLA ومصمم مسارات</text>
+  <text x="1008" y="324" text-anchor="end" fill="#1d4ed8" font-size="11" font-weight="bold">✓ أعلى قابلية توسع ونظافة | ✗ يحتاج مهارة Frontend + مساري بناء</text>
+  <text x="1008" y="352" text-anchor="end" fill="#475569" font-size="10.5">التكامل العتادي: Web TWAIN / Local Scan Bridge + PDF Stream</text>
+
+  <!-- Option C -->
+  <rect x="52" y="218" width="464" height="152" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <rect x="52" y="218" width="464" height="30" rx="8" fill="#fef3c7"/>
+  <text x="502" y="238" text-anchor="end" fill="#92400e" font-size="13" font-weight="bold">الخيار ج (OPT-C): البديل الهجين للقيود العتادية والتشغيلية</text>
+  <text x="502" y="264" text-anchor="end" fill="#334155" font-size="11.5">• عميل سطح مكتب حديث: .NET 8 WPF / WinForms (64-bit, DPI, RTL)</text>
+  <text x="502" y="284" text-anchor="end" fill="#334155" font-size="11.5">• يتصل حصرياً بالخادم عبر HTTPS REST API + JWT بالذاكرة فقط</text>
+  <text x="502" y="304" text-anchor="end" fill="#334155" font-size="11.5">• 0 اتصال SQL أو أسرار بالطرفية؛ توزيع آلي بـ MSIX/ClickOnce</text>
+  <text x="502" y="324" text-anchor="end" fill="#b45309" font-size="11" font-weight="bold">✓ تكامل أصيل مع USB TWAIN/الحرارية | ✗ إدارة تحديث الطرفيات</text>
+  <text x="502" y="352" text-anchor="end" fill="#475569" font-size="10.5">الأجهزة: WIA/TWAIN أصيل + Spooler / ESC-POS مباشر</text>
+
+  <!-- Security Boundary Arrows -->
+  <line x1="1286" y1="386" x2="1286" y2="430" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <line x1="780" y1="386" x2="780" y2="430" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <line x1="284" y1="386" x2="284" y2="430" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <rect x="520" y="394" width="520" height="26" rx="13" fill="#1e293b"/>
+  <text x="780" y="411" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="bold">بروتوكول إلزامي: HTTPS / TLS 1.2+ فقط — المنفذ 1433 مغلق تماماً عن محطات العمل</text>
+
+  <!-- Band 2: Shared Core Backend Services -->
+  <rect x="32" y="434" width="1516" height="346" rx="10" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.8"/>
+  <rect x="32" y="434" width="1516" height="36" rx="10" fill="#581c87"/>
+  <text x="790" y="457" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="bold">2. النواة الخادمية المؤمَّنة المشتركة — ASP.NET Core 8 (الوحدات المستهدفة MOD-TGT-01 .. MOD-TGT-08)</text>
+
+  <!-- Security & Cross-cutting Strip -->
+  <rect x="52" y="482" width="1476" height="44" rx="6" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.4"/>
+  <text x="1512" y="509" text-anchor="end" fill="#4c1d95" font-size="12.5" font-weight="bold">بوابة العبور المشتركة:  Argon2id/BCrypt + MFA  |  RBAC + RLS (4 نطاقات) + SoD + Maker-Checker  |  DB Transactions ذرية  |  Global Exception + Serilog  |  UmAlQuraCalendar (ar-YE)</text>
+
+  <!-- Row 1 of Modules (4 cards right-to-left) -->
+  <!-- MOD-TGT-01 -->
+  <rect x="1166" y="538" width="362" height="104" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="1514" y="560" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">MOD-TGT-01: الهوية والصلاحيات والتوطين</text>
+  <text x="1514" y="580" text-anchor="end" fill="#334155" font-size="11">• استبدال pass و116 بت و"هاني نواس" بـ RBAC</text>
+  <text x="1514" y="598" text-anchor="end" fill="#334155" font-size="11">• قفل 5 محاولات، JWT/Cookie، وإلغاء الريغستري</text>
+  <text x="1514" y="616" text-anchor="end" fill="#6b21a8" font-size="10.5">Wave 0/1 | DEC-010, OQ-006, OQ-020</text>
+
+  <!-- MOD-TGT-02 -->
+  <rect x="794" y="538" width="356" height="104" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="1136" y="560" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">MOD-TGT-02: سجل التدقيق Append-Only</text>
+  <text x="1136" y="580" text-anchor="end" fill="#334155" font-size="11">• التتبع التلقائي لـ CRUD + Before/After JSON</text>
+  <text x="1136" y="598" text-anchor="end" fill="#334155" font-size="11">• أحداث الدخول والفشل والتصدير والطباعة</text>
+  <text x="1136" y="616" text-anchor="end" fill="#6b21a8" font-size="10.5">Wave 0/2 | تقنيع PII + منع UPDATE/DELETE</text>
+
+  <!-- MOD-TGT-03 -->
+  <rect x="422" y="538" width="356" height="104" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="764" y="560" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">MOD-TGT-03: المراسلات والعقار وسير العمل</text>
+  <text x="764" y="580" text-anchor="end" fill="#334155" font-size="11">• توحيد tamem/wared/sader + ترقيم SEQUENCE</text>
+  <text x="764" y="598" text-anchor="end" fill="#334155" font-size="11">• State Machine، تصحيح w_m_hala، وقائمة التحصيل</text>
+  <text x="764" y="616" text-anchor="end" fill="#6b21a8" font-size="10.5">Wave 1 | DEC-004/005/008 + Pagination</text>
+
+  <!-- MOD-TGT-04 -->
+  <rect x="52" y="538" width="354" height="104" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="392" y="560" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">MOD-TGT-04: الأرشفة والصناديق والمسح</text>
+  <text x="392" y="580" text-anchor="end" fill="#334155" font-size="11">• فصل المرفقات بالبث وSHA-256 + حذف kesm</text>
+  <text x="392" y="598" text-anchor="end" fill="#334155" font-size="11">• مسح ضوئي مدمج + تصدير ZIP بدون Win32Ex</text>
+  <text x="392" y="616" text-anchor="end" fill="#6b21a8" font-size="10.5">Wave 1/2 | علامة مائية + OQ-005/028</text>
+
+  <!-- Row 2 of Modules -->
+  <!-- MOD-TGT-05 -->
+  <rect x="1166" y="656" width="362" height="104" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="1514" y="678" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">MOD-TGT-05: الإدارة والهيكل والمسارات</text>
+  <text x="1514" y="698" text-anchor="end" fill="#334155" font-size="11">• محرر hikal_flow (المعكوس) + تفكيك props (70)</text>
+  <text x="1514" y="716" text-anchor="end" fill="#334155" font-size="11">• LegacyActors (26) + تدوير السنوات والعطل</text>
+  <text x="1514" y="734" text-anchor="end" fill="#6b21a8" font-size="10.5">Wave 1/2 | DEC-011/012 + إلغاء \View.txt</text>
+
+  <!-- MOD-TGT-06 -->
+  <rect x="794" y="656" width="356" height="104" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="1136" y="678" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">MOD-TGT-06: التقارير، QR، وتحليلات SLA</text>
+  <text x="1136" y="698" text-anchor="end" fill="#334155" font-size="11">• مولد PDF/XLSX خادمي بدل Crystal/Cover2022</text>
+  <text x="1136" y="716" text-anchor="end" fill="#334155" font-size="11">• QR للتحقق وكشوف التسليم + لوحة SLA و95 إرجاع</text>
+  <text x="1136" y="734" text-anchor="end" fill="#6b21a8" font-size="10.5">Wave 2 | OQ-003 (All_waradFinl) + OQ-016</text>
+
+  <!-- MOD-TGT-07 -->
+  <rect x="422" y="656" width="356" height="104" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="764" y="678" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">MOD-TGT-07: الإشعارات وطابور Outbox</text>
+  <text x="764" y="698" text-anchor="end" fill="#334155" font-size="11">• دفع لحظي SignalR/SSE بدل مؤقت 10 ثوانٍ</text>
+  <text x="764" y="716" text-anchor="end" fill="#334155" font-size="11">• طابور Outbox (SMS اليمن +967 / SMTP)</text>
+  <text x="764" y="734" text-anchor="end" fill="#6b21a8" font-size="10.5">Wave 2 | DEC-013 + OQ-004</text>
+
+  <!-- MOD-TGT-08 -->
+  <rect x="52" y="656" width="354" height="104" rx="7" fill="#ffffff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="392" y="678" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">MOD-TGT-08: النسخ الآلي 3-2-1 و/health</text>
+  <text x="392" y="698" text-anchor="end" fill="#334155" font-size="11">• أتمتة خادمية: Full يومي + Diff + Log كل 15m</text>
+  <text x="392" y="716" text-anchor="end" fill="#334155" font-size="11">• شمول المرفقات + VERIFYONLY + تمرين شهري</text>
+  <text x="392" y="734" text-anchor="end" fill="#6b21a8" font-size="10.5">Wave 0/2 | OQ-025 (RPO&lt;=15m / RTO&lt;=2h)</text>
+
+  <!-- Persistence Arrows -->
+  <line x1="1150" y1="780" x2="1150" y2="824" stroke="#15803d" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="600" y1="780" x2="600" y2="824" stroke="#15803d" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="210" y1="780" x2="210" y2="824" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrO)"/>
+
+  <!-- Band 3: Persistence, Storage, Backup & Conditional Isolation -->
+  <rect x="32" y="828" width="1516" height="260" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <rect x="32" y="828" width="1516" height="36" rx="10" fill="#166534"/>
+  <text x="790" y="851" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="bold">3. طبقة البيانات، التخزين المركزي، النسخ الاحتياطي 3-2-1، والعزل المعلق (On-Premises Infrastructure)</text>
+
+  <!-- SQL Server -->
+  <rect x="926" y="878" width="602" height="190" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.8"/>
+  <text x="1512" y="902" text-anchor="end" fill="#14532d" font-size="13.5" font-weight="bold">قاعدة البيانات الموحدة: SQL Server 2019+ (Compat &gt;= 150)</text>
+  <text x="1512" y="924" text-anchor="end" fill="#334155" font-size="11.5">• نمط الاستعادة: FULL Recovery | عزل القراءة: RCSI = ON | الترتيب: Arabic_100_CI_AS</text>
+  <text x="1512" y="944" text-anchor="end" fill="#334155" font-size="11.5">• التكامل المرجعي: 100% PK (لا HEAP) + FKs صارمة + CHECK + Soft Delete</text>
+  <text x="1512" y="964" text-anchor="end" fill="#334155" font-size="11.5">• الأداء: Covering Indexes + Full-Text Search + تسلسلات SEQUENCE سنوية</text>
+  <text x="1512" y="984" text-anchor="end" fill="#334155" font-size="11.5">• القياسية: أنواع datetime2(7) و nvarchar و varbinary (لا image / text / BLOBs كبيرة)</text>
+  <text x="1512" y="1008" text-anchor="end" fill="#b45309" font-size="11.5" font-weight="bold">• حساب خدمة وحيد مقيد + سر محفوظ في Vault/Env + اتصال مشفر بالخادم فقط</text>
+  <text x="1512" y="1032" text-anchor="end" fill="#475569" font-size="11">• بوابة مرحلية محمية: خط ETL بعد حسم DEC-007 (10,333 يتيماً) + فحص Aldiwan</text>
+  <text x="1512" y="1052" text-anchor="end" fill="#475569" font-size="11">• عزل معلق لـ PropRequest* (817 صفاً) وجداول ArchiveOrphans حتى الحسم</text>
+
+  <!-- Central File Store -->
+  <rect x="484" y="878" width="424" height="190" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.8"/>
+  <text x="892" y="902" text-anchor="end" fill="#14532d" font-size="13.5" font-weight="bold">مخزن الملفات المركزي (File Vault / MinIO S3)</text>
+  <text x="892" y="924" text-anchor="end" fill="#334155" font-size="11.5">• حفظ مرفقات المراسلات والأرشيف والملفات الممسوحة</text>
+  <text x="892" y="944" text-anchor="end" fill="#334155" font-size="11.5">• بصمة SHA-256 لكل ملف ومنع الوصول المباشر عبر المسار</text>
+  <text x="892" y="964" text-anchor="end" fill="#334155" font-size="11.5">• بث تدفقي عبر API المصادق فقط (إلغاء D:\mlafat)</text>
+  <text x="892" y="984" text-anchor="end" fill="#334155" font-size="11.5">• حزم ZIP ديناميكية آمنة وتطبيق العلامة المائية</text>
+  <text x="892" y="1012" text-anchor="end" fill="#15803d" font-size="11" font-weight="bold">✓ يحفظ حجم MDF/LDF صغيراً وسريع الاستعادة</text>
+  <text x="892" y="1034" text-anchor="end" fill="#475569" font-size="11">OPT-A/C: مجلد SMB محمي بحساب الخدمة فقط</text>
+  <text x="892" y="1054" text-anchor="end" fill="#475569" font-size="11">OPT-B: MinIO S3 متوافق أو File Share مهيكل</text>
+
+  <!-- 3-2-1 Backup & NAS -->
+  <rect x="52" y="878" width="414" height="190" rx="8" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+  <text x="450" y="902" text-anchor="end" fill="#92400e" font-size="13.5" font-weight="bold">منظومة النسخ الاحتياطي 3-2-1 والتعافي (DR)</text>
+  <text x="450" y="924" text-anchor="end" fill="#334155" font-size="11.5">• 3 نسخ، على وسائط مختلفة، 1 خارج المقر/معزولة (NAS)</text>
+  <text x="450" y="944" text-anchor="end" fill="#334155" font-size="11.5">• شمول 100% لقاعدة SQL + مخزن المرفقات + التهيئة</text>
+  <text x="450" y="964" text-anchor="end" fill="#334155" font-size="11.5">• تشفير النسخ + CHECKSUM + RESTORE VERIFYONLY</text>
+  <text x="450" y="984" text-anchor="end" fill="#334155" font-size="11.5">• أهداف مقترحة: RPO &lt;= 15m | RTO &lt;= 2h (OQ-025)</text>
+  <text x="450" y="1012" text-anchor="end" fill="#b45309" font-size="11" font-weight="bold">✓ استعادة معزولة بـ SINGLE_USER + Maker-Checker</text>
+  <text x="450" y="1034" text-anchor="end" fill="#475569" font-size="11">• بانتظار ميزانية وتجهيز NAS الداخلي/الخارجي</text>
+  <text x="450" y="1054" text-anchor="end" fill="#475569" font-size="11">• دليل تشغيل DR Runbook وتمرين دوري شهري</text>
+</svg>

@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 1060" width="1520" height="1060" font-family="Tahoma, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#475569"/>
+    </marker>
+    <marker id="arrow-dash" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/>
+    </marker>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1520" height="1060" fill="#f8fafc"/>
+  <rect x="16" y="14" width="1488" height="62" rx="10" fill="#0f172a"/>
+  <text x="760" y="43" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">خريطة الملاحة والتنقل الشاملة — نظام تراسل (TRASOL) — 11نظام تراسل 2022.exe</text>
+  <text x="760" y="64" text-anchor="middle" fill="#94a3b8" font-size="12">134 كياناً في النظام الرئيسي (123 قابلة للوصول + 11 غير قابلة للوصول) | 8 ملفات تنفيذية خارجية مفقودة | 5 وحدات مساعدة</text>
+
+  <!-- Layer 1: Boot & Auth -->
+  <g filter="url(#shadow)">
+    <rect x="610" y="95" width="300" height="48" rx="8" fill="#1e40af" stroke="#1d4ed8"/>
+    <text x="760" y="117" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">MyApplication (نقطة الإقلاع)</text>
+    <text x="760" y="135" text-anchor="middle" fill="#dbeafe" font-size="11">SplScr (شاشة البداية) + pass (تسجيل الدخول)</text>
+
+    <rect x="260" y="95" width="240" height="48" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="380" y="117" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="bold">SCR-003: intro + CnnDlgTest</text>
+    <text x="380" y="135" text-anchor="middle" fill="#475569" font-size="10">الربط بالسيرفر | TeamViewerQS (مفقود)</text>
+
+    <rect x="1020" y="95" width="290" height="48" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="1165" y="117" text-anchor="middle" fill="#9a3412" font-size="12" font-weight="bold">حوارات ما قبل الدخول (من pass)</text>
+    <text x="1165" y="135" text-anchor="middle" fill="#7c2d12" font-size="10">years | tch | fix_date | suport | loc</text>
+  </g>
+  <line x1="610" y1="119" x2="504" y2="119" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="910" y1="119" x2="1016" y2="119" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Layer 2: MDI Shell & Main Dashboard -->
+  <g filter="url(#shadow)">
+    <rect x="440" y="168" width="640" height="58" rx="10" fill="#0f766e" stroke="#0d9488" stroke-width="2"/>
+    <text x="760" y="192" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">SCR-007: g_mainform (النافذة الأم MDI) ⇄ SCR-008: contorolform (الشاشة الرئيسية)</text>
+    <text x="760" y="213" text-anchor="middle" fill="#ccfbf1" font-size="11">MenuStrip (7 قوائم رئيسية + 1 مخفية) | TabPane (7 تبويبات) | 6 أيقونات صناديق وعدادات | 5 نوافذ إشعارات تلقائية (*_noti)</text>
+  </g>
+  <line x1="760" y1="143" x2="760" y2="164" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 3: Core Modules (6 Columns) -->
+  <!-- Column 1: Tamem (Real Estate) -->
+  <g filter="url(#shadow)">
+    <rect x="24" y="260" width="236" height="445" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect x="24" y="260" width="236" height="36" rx="10" fill="#0284c7"/>
+    <text x="142" y="283" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">معاملات السجل العقاري (tamem)</text>
+
+    <rect x="38" y="308" width="208" height="40" rx="6" fill="#e0f2fe" stroke="#0284c7"/>
+    <text x="142" y="326" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="bold">tamem (بطاقة المعاملة - 5 تبويبات)</text>
+    <text x="142" y="341" text-anchor="middle" fill="#475569" font-size="9">p_tamem | p_tamem_memo</text>
+
+    <rect x="38" y="356" width="208" height="38" rx="6" fill="#e0f2fe" stroke="#0284c7"/>
+    <text x="142" y="373" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="bold">tamem_inbox (صندوق السجل)</text>
+    <text x="142" y="388" text-anchor="middle" fill="#475569" font-size="9">6 فلاتر حالة × 4 مستويات صلاحية</text>
+
+    <rect x="38" y="402" width="208" height="38" rx="6" fill="#f0f9ff" stroke="#38bdf8"/>
+    <text x="142" y="419" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="bold">all_tamem + all_tamem_t</text>
+    <text x="142" y="434" text-anchor="middle" fill="#475569" font-size="9">سجل المعاملات وبحث الإحالات</text>
+
+    <rect x="38" y="448" width="208" height="58" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="142" y="465" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">حوارات التوجيه والرد</text>
+    <text x="142" y="480" text-anchor="middle" fill="#475569" font-size="9.5">tawgih_tamem | taked_t | t_op_rd</text>
+    <text x="142" y="495" text-anchor="middle" fill="#475569" font-size="9.5">all_rd_memo | all_rodod | w_note</text>
+
+    <rect x="38" y="514" width="208" height="52" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="142" y="531" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">النماذج المرجعية والفاكس</text>
+    <text x="142" y="547" text-anchor="middle" fill="#475569" font-size="9.5">haikal_in | mash_in | FaxColl</text>
+    <text x="142" y="560" text-anchor="middle" fill="#475569" font-size="9.5">SendEMail1 | sendsms | tamem_noti</text>
+
+    <rect x="38" y="576" width="208" height="44" rx="6" fill="#fef3c7" stroke="#d97706"/>
+    <text x="142" y="595" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="bold">تقارير XtraReports (4)</text>
+    <text x="142" y="610" text-anchor="middle" fill="#78350f" font-size="9">all_tamem_01 | all_tam_01_t / t2</text>
+
+    <rect x="38" y="630" width="208" height="60" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-dasharray="4,2"/>
+    <text x="142" y="648" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="bold">ملفات خارجية مفقودة</text>
+    <text x="142" y="663" text-anchor="middle" fill="#b91c1c" font-size="9.5">Eng.exe | tamem.exe | Scanner.exe</text>
+    <text x="142" y="678" text-anchor="middle" fill="#b91c1c" font-size="9.5">Doc.exe | RepSajal.exe</text>
+  </g>
+
+  <!-- Column 2: Wared (Incoming) -->
+  <g filter="url(#shadow)">
+    <rect x="272" y="260" width="236" height="445" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+    <rect x="272" y="260" width="236" height="36" rx="10" fill="#16a34a"/>
+    <text x="390" y="283" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">المراسلات الواردة (wared)</text>
+
+    <rect x="286" y="308" width="208" height="40" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="390" y="326" text-anchor="middle" fill="#14532d" font-size="11" font-weight="bold">new_wared ➔ wared (6 تبويبات)</text>
+    <text x="390" y="341" text-anchor="middle" fill="#475569" font-size="9">عام / سري / مخصص (داخلي/خارجي)</text>
+
+    <rect x="286" y="356" width="208" height="38" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="390" y="373" text-anchor="middle" fill="#14532d" font-size="11" font-weight="bold">wared_inbox (صندوق الوارد)</text>
+    <text x="390" y="388" text-anchor="middle" fill="#475569" font-size="9">GridView4 + 6 حالات + 4 صلاحيات</text>
+
+    <rect x="286" y="402" width="208" height="38" rx="6" fill="#f0fdf4" stroke="#4ade80"/>
+    <text x="390" y="419" text-anchor="middle" fill="#14532d" font-size="11" font-weight="bold">all_wared + all_wared_t</text>
+    <text x="390" y="434" text-anchor="middle" fill="#475569" font-size="9">بحث الوارد وبحث الإحالات وكشف تسليم</text>
+
+    <rect x="286" y="448" width="208" height="68" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="390" y="465" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">التوجيه والمتابعة والرد</text>
+    <text x="390" y="480" text-anchor="middle" fill="#475569" font-size="9.5">tawgih_wared | taked | w_op_rd</text>
+    <text x="390" y="494" text-anchor="middle" fill="#475569" font-size="9.5">t_op_rd_w | all_rd_memo_w | k_taslem_w</text>
+    <text x="390" y="508" text-anchor="middle" fill="#475569" font-size="9.5">wared_rd_atention | edit_atten | geha_in</text>
+
+    <rect x="286" y="524" width="208" height="44" rx="6" fill="#fef3c7" stroke="#d97706"/>
+    <text x="390" y="542" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="bold">تقارير XtraReports (7)</text>
+    <text x="390" y="557" text-anchor="middle" fill="#78350f" font-size="9">p_wared* | all_wared_01* (5 نماذج)</text>
+
+    <rect x="286" y="576" width="208" height="52" rx="6" fill="#ecfeff" stroke="#0891b2"/>
+    <text x="390" y="594" text-anchor="middle" fill="#155e75" font-size="10.5" font-weight="bold">وحدات مساعدة (Cover)</text>
+    <text x="390" y="610" text-anchor="middle" fill="#0e7490" font-size="9.5">Cover2022.exe | cover2021.exe</text>
+    <text x="390" y="623" text-anchor="middle" fill="#0e7490" font-size="8.5">(تواصل عبر ملف D:\cover.txt)</text>
+
+    <rect x="286" y="636" width="208" height="54" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-dasharray="4,2"/>
+    <text x="390" y="655" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="bold">ملفات خارجية مفقودة</text>
+    <text x="390" y="672" text-anchor="middle" fill="#b91c1c" font-size="9.5">Wared_Move.exe | Scanner.exe | Rep.exe</text>
+  </g>
+
+  <!-- Column 3: Sader (Outgoing) -->
+  <g filter="url(#shadow)">
+    <rect x="520" y="260" width="236" height="445" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+    <rect x="520" y="260" width="236" height="36" rx="10" fill="#7c3aed"/>
+    <text x="638" y="283" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">المراسلات الصادرة (sader)</text>
+
+    <rect x="534" y="308" width="208" height="40" rx="6" fill="#f3e8ff" stroke="#7c3aed"/>
+    <text x="638" y="326" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="bold">new_sader ➔ sader (6 تبويبات)</text>
+    <text x="638" y="341" text-anchor="middle" fill="#475569" font-size="9">الجدول sader فارغ في Amran (0 صف)</text>
+
+    <rect x="534" y="356" width="208" height="38" rx="6" fill="#f3e8ff" stroke="#7c3aed"/>
+    <text x="638" y="373" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="bold">sader_inbox (صندوق الصادر)</text>
+    <text x="638" y="388" text-anchor="middle" fill="#475569" font-size="9">+ تبويب 6: خطاب الصادر (u_new_op1)</text>
+
+    <rect x="534" y="402" width="208" height="38" rx="6" fill="#faf5ff" stroke="#a855f7"/>
+    <text x="638" y="419" text-anchor="middle" fill="#4c1d95" font-size="11" font-weight="bold">all_sader + all_sader_t</text>
+    <text x="638" y="434" text-anchor="middle" fill="#475569" font-size="9">سجل الصادر وبحث الإحالات</text>
+
+    <rect x="534" y="448" width="208" height="72" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="638" y="465" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">التوجيه والرد والجهات المتعددة</text>
+    <text x="638" y="480" text-anchor="middle" fill="#475569" font-size="9.5">tawgih_sader | taked_s | s_op_rd</text>
+    <text x="638" y="494" text-anchor="middle" fill="#475569" font-size="9.5">t_op_rd_s | all_rd_memo_s | k_taslem</text>
+    <text x="638" y="508" text-anchor="middle" fill="#475569" font-size="9.5">multi_sader | sader_rd_atention | edit_atten_s</text>
+
+    <rect x="534" y="528" width="208" height="44" rx="6" fill="#fef3c7" stroke="#d97706"/>
+    <text x="638" y="546" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="bold">تقارير XtraReports (7)</text>
+    <text x="638" y="561" text-anchor="middle" fill="#78350f" font-size="9">p_sader* | all_sader_01* (5 نماذج)</text>
+
+    <rect x="534" y="582" width="208" height="44" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-dasharray="4,2"/>
+    <text x="638" y="601" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="bold">ملفات خارجية مفقودة</text>
+    <text x="638" y="616" text-anchor="middle" fill="#b91c1c" font-size="9.5">Scanner.exe | Rep.exe</text>
+
+    <rect x="534" y="636" width="208" height="54" rx="6" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="638" y="655" text-anchor="middle" fill="#334155" font-size="10" font-weight="bold">إشعارات الصادر المنبثقة</text>
+    <text x="638" y="672" text-anchor="middle" fill="#475569" font-size="9.5">sader_noti | sader_noti_rd</text>
+  </g>
+
+  <!-- Column 4: Archiving & Files -->
+  <g filter="url(#shadow)">
+    <rect x="768" y="260" width="236" height="445" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+    <rect x="768" y="260" width="236" height="36" rx="10" fill="#d97706"/>
+    <text x="886" y="283" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">الأرشفة الإلكترونية والوثائق</text>
+
+    <rect x="782" y="308" width="208" height="46" rx="6" fill="#fef3c7" stroke="#d97706"/>
+    <text x="886" y="326" text-anchor="middle" fill="#78350f" font-size="11" font-weight="bold">frm_attchmentsMange_2</text>
+    <text x="886" y="342" text-anchor="middle" fill="#475569" font-size="9">الأرشفة المنفصلة + شجرة المجلدات w_s_kind</text>
+
+    <rect x="782" y="362" width="208" height="40" rx="6" fill="#fffbeb" stroke="#f59e0b"/>
+    <text x="886" y="379" text-anchor="middle" fill="#78350f" font-size="11" font-weight="bold">arch_search + arch_attention</text>
+    <text x="886" y="394" text-anchor="middle" fill="#475569" font-size="9">بحث الأرشيف وتنبيهات انتهاء الصلاحية</text>
+
+    <rect x="782" y="410" width="208" height="54" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="886" y="427" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">الحوارات الفرعية للأرشيف</text>
+    <text x="886" y="442" text-anchor="middle" fill="#475569" font-size="9.5">arch_folder | ins_file | ins_folder</text>
+    <text x="886" y="456" text-anchor="middle" fill="#475569" font-size="9.5">arc_atten | arc_atten2 | print_arch</text>
+
+    <rect x="782" y="472" width="208" height="58" rx="6" fill="#fef3c7" stroke="#b45309"/>
+    <text x="886" y="489" text-anchor="middle" fill="#78350f" font-size="11" font-weight="bold">الأرشفة الخاصة والقيود</text>
+    <text x="886" y="504" text-anchor="middle" fill="#475569" font-size="9.5">frm_faw | frm_faw_det | arch_search_faw</text>
+    <text x="886" y="519" text-anchor="middle" fill="#475569" font-size="9">GornalArchive (قائمة مخفية) | files_out</text>
+
+    <rect x="782" y="538" width="208" height="44" rx="6" fill="#fee2e2" stroke="#ef4444"/>
+    <text x="886" y="556" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="bold">تحذير تكامل (add_u_arch)</text>
+    <text x="886" y="572" text-anchor="middle" fill="#7f1d1d" font-size="9">يستعلم جداول kesm و arch_user المفقودة!</text>
+
+    <rect x="782" y="592" width="208" height="40" rx="6" fill="#fef3c7" stroke="#d97706"/>
+    <text x="886" y="610" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="bold">تقرير: arch_par (XtraReport)</text>
+    <text x="886" y="624" text-anchor="middle" fill="#78350f" font-size="9">باركود الأرشفة</text>
+
+    <rect x="782" y="640" width="208" height="48" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-dasharray="4,2"/>
+    <text x="886" y="659" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="bold">ملفات خارجية مفقودة</text>
+    <text x="886" y="676" text-anchor="middle" fill="#b91c1c" font-size="9.5">Scanner.exe | Doc.exe</text>
+  </g>
+
+  <!-- Column 5: Settings, Security & Barcodes -->
+  <g filter="url(#shadow)">
+    <rect x="1016" y="260" width="236" height="445" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+    <rect x="1016" y="260" width="236" height="36" rx="10" fill="#334155"/>
+    <text x="1134" y="283" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">الإعدادات والصلاحيات والباركود</text>
+
+    <rect x="1030" y="308" width="208" height="44" rx="6" fill="#f1f5f9" stroke="#475569"/>
+    <text x="1134" y="326" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="bold">props (إعدادات البرنامج - 11 تبويباً)</text>
+    <text x="1134" y="342" text-anchor="middle" fill="#475569" font-size="9">التقويم، الترقيم، الأرشفة، الشعار، الصناديق</text>
+
+    <rect x="1030" y="360" width="208" height="44" rx="6" fill="#f1f5f9" stroke="#475569"/>
+    <text x="1134" y="378" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="bold">userscontrol (116 بت × 8 تبويبات)</text>
+    <text x="1134" y="394" text-anchor="middle" fill="#475569" font-size="9">users_2 | user_edit | add_u_sender | add_u_folder</text>
+
+    <rect x="1030" y="412" width="208" height="62" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1134" y="429" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">شاشات القوائم المرجعية (8)</text>
+    <text x="1134" y="445" text-anchor="middle" fill="#475569" font-size="9.5">edarat | aksam | koko | emplo</text>
+    <text x="1134" y="460" text-anchor="middle" fill="#475569" font-size="9.5">gehat | halat | malafat | mashroo | momlah</text>
+
+    <rect x="1030" y="482" width="208" height="50" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1134" y="499" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">إدارة الباركود والطباعة</text>
+    <text x="1134" y="515" text-anchor="middle" fill="#475569" font-size="9.5">barcode (72 حقلاً) | print_barcode</text>
+    <text x="1134" y="527" text-anchor="middle" fill="#78350f" font-size="8.5">تقارير: bar_p | bar_p2</text>
+
+    <rect x="1030" y="540" width="208" height="56" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1134" y="557" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">أدوات الصيانة والإحصاء</text>
+    <text x="1134" y="573" text-anchor="middle" fill="#475569" font-size="9.5">tools | backup | restor | files_out</text>
+    <text x="1134" y="587" text-anchor="middle" fill="#475569" font-size="9.5">counter_01 (إحصائيات الصناديق والأقسام)</text>
+
+    <rect x="1030" y="604" width="208" height="84" rx="6" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="1134" y="623" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="bold">شاشات البريد والرسائل SMS</text>
+    <text x="1134" y="640" text-anchor="middle" fill="#475569" font-size="9.5">SendEMail1 | maillist | mailfiles</text>
+    <text x="1134" y="655" text-anchor="middle" fill="#475569" font-size="9.5">t_outlook (من new_wared / new_sader)</text>
+    <text x="1134" y="670" text-anchor="middle" fill="#475569" font-size="9.5">sendsms (mobily.ws) | sms_temp</text>
+  </g>
+
+  <!-- Column 6: Unreachable & Helper EXEs -->
+  <g filter="url(#shadow)">
+    <rect x="1264" y="260" width="236" height="445" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+    <rect x="1264" y="260" width="236" height="36" rx="10" fill="#991b1b"/>
+    <text x="1382" y="283" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">مناطق ميتة ووحدات مساعدة</text>
+
+    <rect x="1278" y="308" width="208" height="170" rx="6" fill="#fef2f2" stroke="#ef4444"/>
+    <text x="1382" y="326" text-anchor="middle" fill="#991b1b" font-size="11" font-weight="bold">غير قابلة للوصول (11 كياناً)</text>
+    <text x="1382" y="344" text-anchor="middle" fill="#7f1d1d" font-size="9.5">• Admin (دخول قديم من stor1)</text>
+    <text x="1382" y="360" text-anchor="middle" fill="#7f1d1d" font-size="9.5">• regest (تفعيل البرنامج غير مربوط)</text>
+    <text x="1382" y="376" text-anchor="middle" fill="#7f1d1d" font-size="9.5">• GornalArchiveIn (بديل مهجور لـ frm_faw)</text>
+    <text x="1382" y="392" text-anchor="middle" fill="#7f1d1d" font-size="9.5">• koyod + print_k (أرشيف قيود محاسبية)</text>
+    <text x="1382" y="408" text-anchor="middle" fill="#7f1d1d" font-size="9.5">• Form1 + Form2 (نوافذ تجريبية يتيمة)</text>
+    <text x="1382" y="424" text-anchor="middle" fill="#7f1d1d" font-size="9.5">• bar1 (ملصق باركود مخزني قديم)</text>
+    <text x="1382" y="440" text-anchor="middle" fill="#7f1d1d" font-size="9.5">• msgbox_f / save / save2 (رسائل مهجورة)</text>
+    <text x="1382" y="464" text-anchor="middle" fill="#b91c1c" font-size="9" font-style="italic">(تم التحقق من انعزالها عبر IL Graph)</text>
+
+    <rect x="1278" y="488" width="208" height="202" rx="6" fill="#f0fdfa" stroke="#0d9488"/>
+    <text x="1382" y="506" text-anchor="middle" fill="#115e59" font-size="11" font-weight="bold">الوحدات التنفيذية المساعدة</text>
+    <text x="1382" y="524" text-anchor="middle" fill="#134e4a" font-size="9.5">• Cover2022.exe (4 شاشات + 3 تقارير)</text>
+    <text x="1382" y="540" text-anchor="middle" fill="#134e4a" font-size="9.5">• cover2021.exe (4 شاشات + 1 تقرير)</text>
+    <text x="1382" y="556" text-anchor="middle" fill="#134e4a" font-size="9.5">• cover2021_3.exe (نسخة احتياطية)</text>
+    <text x="1382" y="572" text-anchor="middle" fill="#b91c1c" font-size="9.5">• All_waradFinl.exe [معطل - DotNetBar2]</text>
+    <text x="1382" y="588" text-anchor="middle" fill="#134e4a" font-size="9.5">• ConnectionStringDialogTest.exe (3)</text>
+    <text x="1382" y="604" text-anchor="middle" fill="#134e4a" font-size="9.5">• ConnectionStringDialog.dll (8)</text>
+    <text x="1382" y="622" text-anchor="middle" fill="#475569" font-size="9">• جداول بلا واجهة في EXE الرئيسي:</text>
+    <text x="1382" y="636" text-anchor="middle" fill="#b91c1c" font-size="9">PropRequest* (817 صفاً) | aksamSajal</text>
+    <text x="1382" y="650" text-anchor="middle" fill="#b91c1c" font-size="9">Visitors | w_eng | docx_Files</text>
+    <text x="1382" y="672" text-anchor="middle" fill="#0f766e" font-size="9">(تستلزم استيضاح الإدارة OQ-001/003)</text>
+  </g>
+
+  <!-- Connectors from Shell to Columns -->
+  <path d="M550 226 L550 242 L142 242 L142 256" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M620 226 L620 242 L390 242 L390 256" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M700 226 L700 242 L638 242 L638 256" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M820 226 L820 242 L886 242 L886 256" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M900 226 L900 242 L1134 242 L1134 256" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Bottom Legend & Summary Box -->
+  <rect x="24" y="725" width="1476" height="315" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="24" y="725" width="1476" height="34" rx="10" fill="#1e293b"/>
+  <text x="760" y="747" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">ملخص شجرة القوائم العلوية (g_mainform.MenuStrip) وتبويبات الشاشة الرئيسية (contorolform.TabPane1)</text>
+
+  <!-- Left Table: MenuStrip -->
+  <text x="1120" y="782" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="bold">القوائم العلوية في g_mainform</text>
+  <text x="1470" y="805" text-anchor="end" fill="#334155" font-size="11">1. البرنامج (_FileMenu): إعدادات البرنامج (props) | أدوات إدارية [مخفي] | باركود [مخفي] | نسخ احتياطي | استرجاع | تسجيل خروج | إنهاء</text>
+  <text x="1470" y="828" text-anchor="end" fill="#334155" font-size="11">2. خط سير المعاملات (_EditMenu): سجل معاملات (all_tamem) | إضافة معاملة جديدة (tamem) | المعاملات الواردة (tamem_inbox) | البحث في المعاملات (all_tamem_t)</text>
+  <text x="1470" y="851" text-anchor="end" fill="#334155" font-size="11">3. سجل المعاملات الوارده (_ToolsMenu): سجل الوارد (all_wared) | إضافة وراد[!] (new_wared) | صندوق الوارد (wared_inbox) | واجب الرد (wared_rd_atention) | بحث الإحالات (all_wared_t)</text>
+  <text x="1470" y="874" text-anchor="end" fill="#334155" font-size="11">4. سجل المعاملات الصادرة: سجل الصادر (all_sader) | إضافة صادر (new_sader) | صندوق الصادر (sader_inbox) | واجب الرد (sader_rd_atention) | بحث الإحالات (all_sader_t)</text>
+  <text x="1470" y="897" text-anchor="end" fill="#334155" font-size="11">5. الأرشفة الإلكترونية المستقلة: أرشفة مستندات جديدة (frm_attchmentsMange_2) | البحث في الأرشيف (arch_search) | إعدادات مجلدات الحفظ [غير مربوط] | تنبيهات المستندات (arch_attention)</text>
+  <text x="1470" y="920" text-anchor="end" fill="#334155" font-size="11">6. إشعار الوثائق: الاشعارات المطلوبة ➔ Process.Start(\Doc.exe) [ملف مفقود]</text>
+  <text x="1470" y="943" text-anchor="end" fill="#64748b" font-size="11">7. أرشيف القيود [Vis=False مخفي]: بحث عن قيد (GornalArchive)  |  8. مساعدة [Vis=False مخفي]: دعم فني (suport) | دروس (gawla) | موقع | اتصل بنا | حول البرنامج (hawel)</text>
+
+  <!-- Right Box: TabPane1 & Quick Boxes -->
+  <line x1="745" y1="765" x2="745" y2="1025" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="380" y="782" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="bold">تبويبات لوحة التحكم في contorolform (TabPane1)</text>
+  <text x="725" y="805" text-anchor="end" fill="#334155" font-size="11">• TabN1 (إعدادات البرنامج): زر إعدادات البرنامج (props)</text>
+  <text x="725" y="828" text-anchor="end" fill="#334155" font-size="11">• TabN2 (عمليات الوارد) [مخفي بالتصميم Vis=False]: سجل الوارد | سجل الإحالات | وارد جديد</text>
+  <text x="725" y="851" text-anchor="end" fill="#334155" font-size="11">• TabN3 (عمليات الصادر): سجل الإحالات | صادر جديد | سجل الصادر</text>
+  <text x="725" y="874" text-anchor="end" fill="#334155" font-size="11">• TabN4 (خطوط سير المعاملات): سجل الإحالات (all_tamem_t) | معاملة جديد (tamem) | سجل معاملات (all_tamem)</text>
+  <text x="725" y="897" text-anchor="end" fill="#334155" font-size="11">• TabN5 (الأرشيف المستقل): تنبيهات الوثائق | بحث في الأرشيف المستقل | أرشفة جديد</text>
+  <text x="725" y="920" text-anchor="end" fill="#334155" font-size="11">• TabN6 (أرشيف الصناديق - مشروط بـ prop.faw): تنبيهات الوثائق | أرشفة جديد (frm_faw) | بحث الأرشيف الخاص (arch_search_faw)</text>
+  <text x="725" y="943" text-anchor="end" fill="#b91c1c" font-size="11">• TabN7 (التقارير - تبويب بلا عنوان): تقارير المراسلات (\Rep.exe مفقود) | تقارير المعاملات (\RepSajal.exe مفقود)</text>
+
+  <rect x="40" y="965" width="1440" height="58" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="760" y="987" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="bold">بطاقات الوصول السريع على سطح contorolform (تتحدث آلياً عبر timer_noti_Tick)</text>
+  <text x="760" y="1008" text-anchor="middle" fill="#334155" font-size="10.5">[صندوق معاملات السجل ➔ tamem_inbox]  •  [صندوق إحالات الوارد ➔ wared_inbox]  •  [وارد واجب الرد ➔ wared_rd_atention]  •  [صندوق إحالات الصادر ➔ sader_inbox]  •  [صادر واجب الرد ➔ sader_rd_atention]  •  [وثائق تحتاج تجديد ➔ arch_attention]</text>
+</svg>

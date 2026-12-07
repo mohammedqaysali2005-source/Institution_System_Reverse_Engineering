@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 990" width="1500" height="990" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Main Title -->
+  <rect width="1500" height="990" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1500" height="72" fill="#1b305a"/>
+  <text x="1470" y="33" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">مخططات انتقال الحالات (State Transition Diagrams — PH-04)</text>
+  <text x="1470" y="56" text-anchor="end" fill="#cbd5e1" font-size="13">تمثيل حالتي: رأس المعاملة (tamem.w_m_hala / etaha — 532 صفاً) وخطوة الإحالة الفردية (tamem_sub — 5,236 صفاً) مع الحالات الشاذة المكتشفة</text>
+
+  <!-- ZONE 1: Transaction Header State Machine -->
+  <rect x="25" y="88" width="1450" height="415" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
+  <text x="1455" y="114" text-anchor="end" fill="#1e3a8a" font-size="15" font-weight="bold">أولاً: آلة حالات المعاملة الرئيسية (tamem.w_m_hala — 532 معاملة) وإتاحة التعديل (etaha)</text>
+
+  <!-- Initial State S0 -> S1 -->
+  <circle cx="1415" cy="200" r="12" fill="#1e3a8a"/>
+  <line x1="1403" y1="200" x2="1353" y2="200" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+
+  <!-- S1: Active -->
+  <rect x="1080" y="146" width="270" height="106" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text x="1215" y="176" text-anchor="middle" fill="#1e3a8a" font-size="15" font-weight="bold">جاري العمل عليها</text>
+  <text x="1215" y="198" text-anchor="middle" fill="#334155" font-size="12.5">216 معاملة (40.60%)</text>
+  <text x="1215" y="218" text-anchor="middle" fill="#64748b" font-size="11">القيد الابتدائي عند الحفظ في tamem</text>
+  <text x="1215" y="236" text-anchor="middle" fill="#b45309" font-size="11">ملاحظة: 200 معاملة بدون أي إحالات في tamem_sub</text>
+
+  <!-- S4: Completed (Direct green arrow left from S1) -->
+  <rect x="350" y="146" width="320" height="106" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+  <text x="510" y="176" text-anchor="middle" fill="#14532d" font-size="15" font-weight="bold">منتهيه (مقفلة نهائياً)</text>
+  <text x="510" y="198" text-anchor="middle" fill="#166534" font-size="12.5">227 معاملة (42.67%)</text>
+  <text x="510" y="218" text-anchor="middle" fill="#334155" font-size="11">بعد محطة الختم والإقفال (0.38 يوم متوسط)</text>
+  <text x="510" y="236" text-anchor="middle" fill="#b91c1c" font-size="11">شذوذ: 10 معاملات آخر إحالتها بأعلام أصفار</text>
+
+  <line x1="1080" y1="199" x2="674" y2="199" stroke="#15803d" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="877" y="189" text-anchor="middle" fill="#15803d" font-size="12" font-weight="bold">إتمام التوقيع والختم والإقفال الرسمي</text>
+
+  <!-- Final Stop for S4 -->
+  <line x1="350" y1="199" x2="290" y2="199" stroke="#15803d" stroke-width="2.2" marker-end="url(#arrG)"/>
+  <circle cx="272" cy="199" r="13" fill="none" stroke="#15803d" stroke-width="2.5"/>
+  <circle cx="272" cy="199" r="7.5" fill="#15803d"/>
+
+  <!-- S2: Suspended / Halted (Center-Bottom) -->
+  <rect x="640" y="302" width="410" height="176" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="845" y="328" text-anchor="middle" fill="#92400e" font-size="14.5" font-weight="bold">معلق / إيقاف الإجراءات (83 معاملة = 15.60%)</text>
+  <text x="845" y="349" text-anchor="middle" fill="#78350f" font-size="11.5">• استيفاء نواقص (22) • مشاكل الإسقاط (10) • اختصاص الأمانة (10)</text>
+  <text x="845" y="368" text-anchor="middle" fill="#78350f" font-size="11.5">• إيقاف الإجراءات (9) • الفرز مع البائع (8) • اعتراض (8) • مخططات (7)</text>
+  <text x="845" y="387" text-anchor="middle" fill="#78350f" font-size="11.5">• لجنة عسكرية (6) • أملاك الدولة (2) • لا توجد مساحة (1)</text>
+  <line x1="660" y1="400" x2="1030" y2="400" stroke="#f59e0b" stroke-width="1"/>
+  <text x="845" y="422" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="bold">ثغرة معمارية: التعليق يُحفظ في tamem.w_m_hala فقط بينما tamem_sub.hala</text>
+  <text x="845" y="439" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="bold">تبقى 'جاري العمل عليها' • وحقل edit_hala = NULL في جميع الصفوف (532/532)</text>
+  <text x="845" y="460" text-anchor="middle" fill="#64748b" font-size="10.5">جدول halat يحوي 21 قيمة (8 غير مستخدمة وتكرارات نصية بلا PK)</text>
+
+  <!-- Transitions S1 <-> S2 -->
+  <path d="M 1130 252 L 1130 355 L 1054 355" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arrO)"/>
+  <text x="1095" y="300" text-anchor="end" fill="#b45309" font-size="11" font-weight="bold">تعليق / مانع</text>
+  <path d="M 1050 420 L 1175 420 L 1175 256" fill="none" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrB)"/>
+  <text x="1152" y="440" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="bold">استيفاء</text>
+
+  <!-- S3: Rejected -->
+  <rect x="200" y="328" width="280" height="96" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="340" y="356" text-anchor="middle" fill="#991b1b" font-size="15" font-weight="bold">مرفوضه (إغلاق بالرفض)</text>
+  <text x="340" y="378" text-anchor="middle" fill="#7f1d1d" font-size="12.5">6 معاملات (1.13%)</text>
+  <text x="340" y="400" text-anchor="middle" fill="#991b1b" font-size="11">لا يتوفر حذف للمعاملة عبر واجهة all_tamem</text>
+
+  <!-- Arrow S2 -> S3 & S4 bypass -> S3 -->
+  <line x1="640" y1="376" x2="484" y2="376" stroke="#b91c1c" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="562" y="366" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="bold">تعذر المعالجة / رفض</text>
+  <line x1="200" y1="376" x2="145" y2="376" stroke="#b91c1c" stroke-width="2" marker-end="url(#arrR)"/>
+  <circle cx="127" cy="376" r="13" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+  <circle cx="127" cy="376" r="7.5" fill="#b91c1c"/>
+
+  <!-- Side Box: etaha + BUG-001 -->
+  <rect x="1195" y="302" width="255" height="176" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+  <text x="1322" y="328" text-anchor="middle" fill="#9f1239" font-size="13.5" font-weight="bold">حالة الإتاحة (etaha) وخلل قاتل</text>
+  <text x="1322" y="352" text-anchor="middle" fill="#334155" font-size="11.5">الإعداد القياسي: متاح ⇄ مغلق</text>
+  <text x="1322" y="372" text-anchor="middle" fill="#334155" font-size="11">عبر Button10_Click في الصناديق</text>
+  <line x1="1210" y1="386" x2="1435" y2="386" stroke="#fda4af" stroke-width="1"/>
+  <text x="1322" y="408" text-anchor="middle" fill="#be123c" font-size="11.5" font-weight="bold">خلل wared_inbox.Button10_Click:</text>
+  <text x="1322" y="427" text-anchor="middle" fill="#881337" font-size="11">يكتب قيمة @etaha خطأً داخل العمود</text>
+  <text x="1322" y="444" text-anchor="middle" fill="#881337" font-size="11">w_m_hala مما يلوث حالة الوارد!</text>
+  <text x="1322" y="464" text-anchor="middle" fill="#64748b" font-size="10.5">(طمس صامت للحالة الأصلية)</text>
+  <line x1="1280" y1="252" x2="1280" y2="299" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrR)"/>
+
+  <!-- ZONE 2: Referral Step State Machine (tamem_sub) -->
+  <rect x="25" y="520" width="1450" height="415" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="1455" y="546" text-anchor="end" fill="#14532d" font-size="15" font-weight="bold">ثانياً: آلة حالات خطوة الإحالة الفردية (tamem_sub — 5,236 صفاً) عبر مصفوفة الأعلام الخمسة (BR-019)</text>
+
+  <!-- Initial dot R0 -->
+  <circle cx="1432" cy="645" r="11" fill="#1e3a8a"/>
+  <line x1="1421" y1="645" x2="1386" y2="645" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrB)"/>
+
+  <!-- R1 -->
+  <rect x="1142" y="588" width="240" height="114" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="1262" y="614" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="bold">1. مُرسلة غير مقروءة</text>
+  <text x="1262" y="636" text-anchor="middle" fill="#b45309" font-size="12" font-weight="bold">202 إحالة (3.86%)</text>
+  <text x="1262" y="658" text-anchor="middle" fill="#334155" font-size="11">t_open0=0 | SureDone=0</text>
+  <text x="1262" y="676" text-anchor="middle" fill="#334155" font-size="11">tam=0 | enjaz=0 | wageb=1</text>
+  <text x="1262" y="693" text-anchor="middle" fill="#64748b" font-size="10.5">تظهر بلون تنبيهي في *_inbox</text>
+
+  <!-- R2 -->
+  <rect x="815" y="588" width="240" height="114" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="935" y="614" text-anchor="middle" fill="#0369a1" font-size="14" font-weight="bold">2. مفتوحة قيد العمل</text>
+  <text x="935" y="636" text-anchor="middle" fill="#0369a1" font-size="12" font-weight="bold">257 إحالة (4.91%)</text>
+  <text x="935" y="658" text-anchor="middle" fill="#334155" font-size="11">t_open0=1 | SureDone=0</text>
+  <text x="935" y="676" text-anchor="middle" fill="#334155" font-size="11">tam=0 | enjaz=0 | wageb=1</text>
+  <text x="935" y="693" text-anchor="middle" fill="#64748b" font-size="10.5">تم الاطلاع دون تأكيد الاستلام بعد</text>
+
+  <!-- R3 -->
+  <rect x="480" y="588" width="248" height="114" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="604" y="614" text-anchor="middle" fill="#92400e" font-size="14" font-weight="bold">3. مؤكدة الاستلام (بلا إنجاز)</text>
+  <text x="604" y="636" text-anchor="middle" fill="#b45309" font-size="12" font-weight="bold">225 إحالة عالقة (4.30%)</text>
+  <text x="604" y="658" text-anchor="middle" fill="#334155" font-size="11">t_open0=1 | SureDone=1</text>
+  <text x="604" y="676" text-anchor="middle" fill="#334155" font-size="11">tam=0 | enjaz=0 | wageb=1</text>
+  <text x="604" y="693" text-anchor="middle" fill="#b91c1c" font-size="10.5">عالقة لغياب الرد أو الإغلاق النهائي</text>
+
+  <!-- R4 -->
+  <rect x="115" y="588" width="275" height="114" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+  <text x="252" y="614" text-anchor="middle" fill="#14532d" font-size="14" font-weight="bold">4. منجزة ومقفلة قياسياً</text>
+  <text x="252" y="636" text-anchor="middle" fill="#15803d" font-size="12.5" font-weight="bold">4,526 إحالة (86.44%)</text>
+  <text x="252" y="658" text-anchor="middle" fill="#334155" font-size="11">t_open0=1 | SureDone=1</text>
+  <text x="252" y="676" text-anchor="middle" fill="#334155" font-size="11">tam=1 | enjaz=1 | wageb=1</text>
+  <text x="252" y="693" text-anchor="middle" fill="#166534" font-size="10.5">تطابق tam مع enjaz في 99.96%</text>
+
+  <!-- Final Stop for R4 -->
+  <line x1="115" y1="645" x2="72" y2="645" stroke="#15803d" stroke-width="2" marker-end="url(#arrG)"/>
+  <circle cx="55" cy="645" r="12" fill="none" stroke="#15803d" stroke-width="2.5"/>
+  <circle cx="55" cy="645" r="7" fill="#15803d"/>
+
+  <!-- Progression Arrows R1 -> R2 -> R3 -> R4 -->
+  <line x1="1142" y1="645" x2="1059" y2="645" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="1100" y="636" text-anchor="middle" fill="#1e3a8a" font-size="10.5" font-weight="bold">فتح *_inbox</text>
+
+  <line x1="815" y1="645" x2="732" y2="645" stroke="#d97706" stroke-width="2" marker-end="url(#arrO)"/>
+  <text x="774" y="636" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="bold">taked</text>
+
+  <line x1="480" y1="645" x2="394" y2="645" stroke="#15803d" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="437" y="636" text-anchor="middle" fill="#15803d" font-size="10.5" font-weight="bold">rd_in / إقفال</text>
+
+  <!-- Direct Bypass R2 -> R4 (when SureDone omitted e.g. taked_s / direct close) -->
+  <path d="M 935 588 Q 595 538 252 585" fill="none" stroke="#1e3a8a" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrB)"/>
+  <text x="595" y="556" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="bold">مسار مباشر عند الإنجاز الفوري أو في الصادر حيث taked_s يغفل SureDone=1</text>
+
+  <!-- Bottom Anomaly & Structure Cards in Zone 2 -->
+  <rect x="990" y="738" width="455" height="175" rx="8" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="1428" y="764" text-anchor="end" fill="#9f1239" font-size="13" font-weight="bold">1. أعطال برمجية في محرك الأعلام (Code Bugs)</text>
+  <text x="1428" y="790" text-anchor="end" fill="#334155" font-size="11.5">• الصادر taked_s: يثبّت ملاحظة الاستلام لكنه ينسى تحديث SureDone=1.</text>
+  <text x="1428" y="814" text-anchor="end" fill="#334155" font-size="11.5">• التوجيه tawgih_sader و tawgih_tamem: يغفلان ضبط علم enjaz في السجلات.</text>
+  <text x="1428" y="838" text-anchor="end" fill="#334155" font-size="11.5">• زر Button10_Click بالوارد: يلوّث w_m_hala بقيمة @etaha بدلاً من الإتاحة.</text>
+  <text x="1428" y="862" text-anchor="end" fill="#334155" font-size="11.5">• ربط خاطئ: tamem_inbox و View wared_inbox3 يقرآن من جداول مغايرة.</text>
+  <text x="1428" y="886" text-anchor="end" fill="#64748b" font-size="11">• النتيجة: حالات مزدوجة غير متسقة وتقارير إنجاز مضللة للمديرين.</text>
+
+  <rect x="505" y="738" width="465" height="175" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="952" y="764" text-anchor="end" fill="#92400e" font-size="13" font-weight="bold">2. حالات شاذة ومخرجات غير مكتملة (Data Anomalies)</text>
+  <text x="952" y="790" text-anchor="end" fill="#334155" font-size="11.5">• 10 معاملات w_m_hala='منتهيه' تنتهي بإحالة 'منتهيه' بأعلام = 0 جميعها!</text>
+  <text x="952" y="814" text-anchor="end" fill="#334155" font-size="11.5">• 225 إحالة عالقة في الحالة (3) بـ SureDone=1 بلا تأشير tam أو enjaz.</text>
+  <text x="952" y="838" text-anchor="end" fill="#334155" font-size="11.5">• 9 إحالات مصنفة للعلم فقط (wageb=0 — 0.17%) لا تخضع لمؤقت المتابعة.</text>
+  <text x="952" y="862" text-anchor="end" fill="#334155" font-size="11.5">• 78 إحالة بمدة استجابة سالبة (أدناها -37 يوماً) و682 بلا date_rd.</text>
+  <text x="952" y="886" text-anchor="end" fill="#64748b" font-size="11">• فقط 2 من أصل 5,236 إحالة اختلف فيها tam عن enjaz (تكرار وظيفي 99.96%).</text>
+
+  <rect x="45" y="738" width="440" height="175" rx="8" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="468" y="764" text-anchor="end" fill="#1e3a8a" font-size="13" font-weight="bold">3. هيكل الشجرة والتفرع المتوازي (ParentFieldName)</text>
+  <text x="468" y="790" text-anchor="end" fill="#334155" font-size="11.5">• 625 إحالة جذرية (ParentFieldName = 0) و4,509 صلة أب سليمة.</text>
+  <text x="468" y="814" text-anchor="end" fill="#b91c1c" font-size="11.5">• 102 إحالة بروابط أب مكسورة (&gt;0 لكن سجل الأب غير موجود بالجدول!).</text>
+  <text x="468" y="838" text-anchor="end" fill="#334155" font-size="11.5">• 99.67% سلاسل خطية متتابعة (Linear) من موظف لآخر.</text>
+  <text x="468" y="862" text-anchor="end" fill="#334155" font-size="11.5">• 0.33% فقط (15 أباً) تفرعات ثنائية متوازية (مثل الإعلان + المدير العام).</text>
+  <text x="468" y="886" text-anchor="end" fill="#64748b" font-size="11">• غياب FK بين tamem و tamem_sub خلّف 381 معاملة يتيمة و200 بلا إحالات.</text>
+
+  <!-- Footer Legend -->
+  <rect x="25" y="948" width="1450" height="30" rx="6" fill="#e2e8f0"/>
+  <text x="1460" y="968" text-anchor="end" fill="#1e293b" font-size="12" font-weight="bold">ملاحظة التدقيق: جميع الأعداد والنسب مستخرجة من التدقيق الكمي لقاعدة Amran (Mining 08_workflow و 09_routing) مع تفصيل الأعطال البرمجية المباشرة</text>
+</svg>

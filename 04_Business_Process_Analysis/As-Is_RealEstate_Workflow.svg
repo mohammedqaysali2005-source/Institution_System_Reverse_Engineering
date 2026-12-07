@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1050" width="1500" height="1050" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+
+  <rect width="1500" height="1050" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1500" height="74" fill="#1b305a"/>
+  <text x="1470" y="34" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">مخطط تدفق العمل الفعلي As-Is — دورة معاملات السجل العقاري (tamem / 5,236 إحالة)</text>
+  <text x="1470" y="58" text-anchor="end" fill="#cbd5e1" font-size="13">مستخرج من تحليل المسارات الميدانية (Mining 09_routing) وكود التوجيه المعكوس hikal_flow (تغطي 83.29% قياسي + 16.71% تجاوز وإرجاع)</text>
+
+  <!-- Row 1: الجمهور والمطابقة -->
+  <rect x="30" y="96" width="1440" height="160" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="1450" y="122" text-anchor="end" fill="#1e40af" font-size="14" font-weight="bold">المرحلة 1: الاستقبال، الفحص القانوني المبدئي، والمطابقة</text>
+
+  <rect x="1150" y="140" width="290" height="92" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="1295" y="168" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="bold">1. خدمات الجمهور / الإدخال الآلي</text>
+  <text x="1295" y="190" text-anchor="middle" fill="#334155" font-size="12">قيد tamem + كود nyaba_id (37 / 4 / 2)</text>
+  <text x="1295" y="210" text-anchor="middle" fill="#64748b" font-size="11.5">بداية المسار (532 معاملة | 20 محطة قياسية)</text>
+
+  <rect x="780" y="140" width="270" height="92" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="915" y="168" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="bold">2. الفاحص القانوني</text>
+  <text x="915" y="190" text-anchor="middle" fill="#334155" font-size="12">291 إحالة مباشرة من الإدخال</text>
+  <text x="915" y="210" text-anchor="middle" fill="#0f766e" font-size="11.5">المتوسط: 1.39 يوم (الوسيط: 0)</text>
+
+  <rect x="420" y="140" width="270" height="92" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="555" y="168" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="bold">3. قسم الاعتراضات</text>
+  <text x="555" y="190" text-anchor="middle" fill="#334155" font-size="12">592 إحالة مستلمة</text>
+  <text x="555" y="210" text-anchor="middle" fill="#b91c1c" font-size="11.5">المتوسط: 1.51 يوم (أدنى شاذ: -37 يوماً!)</text>
+
+  <rect x="60" y="140" width="270" height="92" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="195" y="168" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="bold">4. السجل: المطابقة والتنزيل</text>
+  <text x="195" y="190" text-anchor="middle" fill="#334155" font-size="12">528 إحالة مستلمة</text>
+  <text x="195" y="210" text-anchor="middle" fill="#0f766e" font-size="11.5">المتوسط: 3.58 يوم (99% استلام)</text>
+
+  <!-- Row 1 Arrows + Bypass -->
+  <line x1="1150" y1="186" x2="1053" y2="186" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <text x="1102" y="178" text-anchor="middle" fill="#1e3a8a" font-size="11">291</text>
+  <line x1="780" y1="186" x2="693" y2="186" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="420" y1="186" x2="333" y2="186" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <path d="M 1295 140 Q 925 82 555 138" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arrO)"/>
+  <text x="925" y="102" text-anchor="middle" fill="#b45309" font-size="12" font-weight="bold">تجاوز شائع خارج القالب: 333 مرة (القفز مباشرة للاعتراضات)</text>
+
+  <!-- Row 2: المساحة والوثائق والأراضي -->
+  <rect x="30" y="280" width="1440" height="170" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="1450" y="306" text-anchor="end" fill="#166534" font-size="14" font-weight="bold">المرحلة 2: الأعمال المساحية والفحص الفني والأراضي</text>
+
+  <rect x="60" y="330" width="270" height="92" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="195" y="358" text-anchor="middle" fill="#14532d" font-size="14" font-weight="bold">5. قسم المساحة</text>
+  <text x="195" y="380" text-anchor="middle" fill="#334155" font-size="12">أعلى استقبال (615 إحالة)</text>
+  <text x="195" y="400" text-anchor="middle" fill="#0f766e" font-size="11.5">المتوسط: 3.46 يوم</text>
+
+  <rect x="420" y="330" width="270" height="92" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="555" y="358" text-anchor="middle" fill="#14532d" font-size="14" font-weight="bold">6. قسم الإسقاط + لجنة الفرز</text>
+  <text x="555" y="380" text-anchor="middle" fill="#334155" font-size="12">الإسقاط (348) • لجنة الفرز (102)</text>
+  <text x="555" y="400" text-anchor="middle" fill="#b45309" font-size="11.5">متوسط الفرز: 7.13 يوم (61.8% بلا رد!)</text>
+
+  <rect x="780" y="330" width="270" height="92" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="915" y="358" text-anchor="middle" fill="#14532d" font-size="14" font-weight="bold">7. قسم الوثائق والفحص</text>
+  <text x="915" y="380" text-anchor="middle" fill="#334155" font-size="12">502 إحالة (تخزين/تدقيق السندات)</text>
+  <text x="915" y="400" text-anchor="middle" fill="#b91c1c" font-size="11.5">المتوسط: 5.81 يوم (22 مدة سالبة)</text>
+
+  <rect x="1150" y="330" width="290" height="92" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="1295" y="358" text-anchor="middle" fill="#14532d" font-size="14" font-weight="bold">8. سكرتارية إدارة الأراضي</text>
+  <text x="1295" y="380" text-anchor="middle" fill="#334155" font-size="12">427 إحالة مستلمة</text>
+  <text x="1295" y="400" text-anchor="middle" fill="#0f766e" font-size="11.5">المتوسط: 1.58 يوم (من الوثائق 279+100)</text>
+
+  <!-- Row 1 to Row 2 Vertical + Row 2 Arrows -->
+  <line x1="195" y1="232" x2="195" y2="327" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="330" y1="376" x2="417" y2="376" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="690" y1="376" x2="777" y2="376" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="1050" y1="376" x2="1147" y2="376" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <path d="M 195 422 Q 555 470 915 424" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrO)"/>
+  <text x="555" y="444" text-anchor="middle" fill="#b45309" font-size="11.5" font-weight="bold">تجاوز مِساري: 214 مرة من المساحة للوثائق مباشرة</text>
+
+  <!-- Row 3: الشؤون القانونية والمتابعة والمدير العام -->
+  <rect x="30" y="472" width="1440" height="170" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="1450" y="498" text-anchor="end" fill="#9a3412" font-size="14" font-weight="bold">المرحلة 3: الإعلان القانوني، المراجعة، واعتماد المدير العام</text>
+
+  <rect x="1120" y="520" width="320" height="96" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <text x="1280" y="548" text-anchor="middle" fill="#991b1b" font-size="14" font-weight="bold">9. صياغة الإعلان والنشر القانوني</text>
+  <text x="1280" y="570" text-anchor="middle" fill="#334155" font-size="12">صياغة (103) + قسم الإعلان (48+15)</text>
+  <text x="1280" y="592" text-anchor="middle" fill="#b91c1c" font-size="12" font-weight="bold">أكبر عنق زجاجة: متوسط 20.25 يوم!</text>
+
+  <rect x="760" y="520" width="280" height="96" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="900" y="548" text-anchor="middle" fill="#9a3412" font-size="14" font-weight="bold">10. الفحص القانوني والمتابعة</text>
+  <text x="900" y="570" text-anchor="middle" fill="#334155" font-size="12">الفحص القانوني (307) • المتابعة (124)</text>
+  <text x="900" y="592" text-anchor="middle" fill="#b45309" font-size="11.5">المتابعة متوسط: 12.45 يوم (عنق زجاجة #2)</text>
+
+  <rect x="410" y="520" width="270" height="96" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="545" y="548" text-anchor="middle" fill="#9a3412" font-size="14" font-weight="bold">11. المدير العام (أعمال السجل)</text>
+  <text x="545" y="570" text-anchor="middle" fill="#334155" font-size="12">314 إحالة | مراجعة واعتماد مالي</text>
+  <text x="545" y="592" text-anchor="middle" fill="#0f766e" font-size="11.5">المتوسط: 3.95 يوم (وسيط 0)</text>
+
+  <rect x="60" y="520" width="270" height="96" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="195" y="548" text-anchor="middle" fill="#9a3412" font-size="14" font-weight="bold">12. التحصيل</text>
+  <text x="195" y="570" text-anchor="middle" fill="#334155" font-size="12">284 إحالة (من المدير العام 180)</text>
+  <text x="195" y="592" text-anchor="middle" fill="#b45309" font-size="11.5">المتوسط: 5.54 يوم (22 مدة سالبة)</text>
+
+  <line x1="1295" y1="422" x2="1295" y2="517" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="1120" y1="568" x2="1043" y2="568" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="760" y1="568" x2="683" y2="568" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="410" y1="568" x2="333" y2="568" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+
+  <!-- Rework Loop Arrow from التحصيل to الإسقاط -->
+  <path d="M 110 520 C 10 470, 380 460, 490 424" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrR)"/>
+  <text x="270" y="464" text-anchor="middle" fill="#b91c1c" font-size="11.5" font-weight="bold">إرجاع / إعادة فحص (Rework): 95 مرة التحصيل ← الإسقاط</text>
+
+  <!-- Row 4: الترقيم، القيد، التوقيع، الختم، والتعليق/الرفض -->
+  <rect x="30" y="666" width="1440" height="270" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+  <text x="1450" y="692" text-anchor="end" fill="#0f172a" font-size="14" font-weight="bold">المرحلة 4: ترقيم العقار، القيد النهائي، التوقيع، الختم، أو التعليق/الرفض</text>
+
+  <rect x="60" y="715" width="270" height="86" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="195" y="742" text-anchor="middle" fill="#134e4a" font-size="14" font-weight="bold">13. المساحة: ترقيم العقار</text>
+  <text x="195" y="764" text-anchor="middle" fill="#334155" font-size="12">145 إحالة (المتوسط: 2.63 يوم)</text>
+
+  <rect x="410" y="715" width="270" height="86" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="545" y="742" text-anchor="middle" fill="#134e4a" font-size="14" font-weight="bold">14. السجل: القيد والمعلومات</text>
+  <text x="545" y="764" text-anchor="middle" fill="#334155" font-size="12">183 إحالة (المتوسط: 8.58 يوم)</text>
+
+  <rect x="760" y="715" width="280" height="86" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="900" y="742" text-anchor="middle" fill="#134e4a" font-size="14" font-weight="bold">15. التوقيع على الوثيقة + الإدخال</text>
+  <text x="900" y="764" text-anchor="middle" fill="#334155" font-size="12">التوقيع (105) ← الإدخال الآلي (87)</text>
+
+  <rect x="1120" y="715" width="320" height="86" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+  <text x="1280" y="742" text-anchor="middle" fill="#14532d" font-size="14" font-weight="bold">16. مكتب المدير العام: الختم والإقفال</text>
+  <text x="1280" y="764" text-anchor="middle" fill="#166534" font-size="12">78 إحالة (0.38 يوم — 100% مغلقة) ← منتهيه (227)</text>
+
+  <!-- Suspension & Rejection Side Boxes in Row 4 -->
+  <rect x="410" y="828" width="1030" height="86" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="925" y="854" text-anchor="middle" fill="#991b1b" font-size="14" font-weight="bold">مسارات التوقف والتعليق والرفض المسجلة في tamem.w_m_hala (98 معاملة = 18.42% من 532)</text>
+  <text x="925" y="876" text-anchor="middle" fill="#7f1d1d" font-size="12">• معلق (83 = 15.6%): نواقص (22) | مشاكل إسقاط (10) | اختصاص الأمانة (10) | فرز مع البائع (8) | اعتراض (8) | مخططات (7) | لجنة عسكرية (6) | أملاك الدولة (2) | لا توجد مساحة (1) | إيقاف (9)</text>
+  <text x="925" y="896" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="bold">• مرفوض نهائياً: مرفوضه (6 معاملات = 1.13%) • ملاحظة خطيرة: أسباب التعليق لا تنعكس في جدول الإحالات الفرعي tamem_sub.hala!</text>
+
+  <line x1="195" y1="616" x2="195" y2="712" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="330" y1="758" x2="407" y2="758" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="680" y1="758" x2="757" y2="758" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <line x1="1040" y1="758" x2="1117" y2="758" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#arrB)"/>
+
+  <!-- Footer -->
+  <rect x="0" y="965" width="1500" height="85" fill="#f1f5f9"/>
+  <text x="1470" y="994" text-anchor="end" fill="#1e293b" font-size="13" font-weight="bold">الدلالات اللونية: أزرق متصل = المسار القياسي في hikal_flow (83.29%) | برتقالي متقطع = تجاوز مراحل خارج القالب (875 إحالة) | أحمر متقطع = إرجاع/توقف</text>
+  <text x="1470" y="1018" text-anchor="end" fill="#475569" font-size="12">نسب الأداء: 34.76% من الإحالات تجاوزت المهلة المحددة khlal؛ و62.47% من الإحالات صادرة عن معرفات موظفين محذوفة حالياً من جدول hikal.</text>
+</svg>

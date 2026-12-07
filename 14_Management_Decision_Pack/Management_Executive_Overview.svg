@@ -1,0 +1,98 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1580 1020" width="1580" height="1020" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <rect width="1580" height="1020" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1580" height="82" fill="#0f172a"/>
+  <text x="1546" y="36" text-anchor="end" fill="#ffffff" font-size="22" font-weight="bold">لوحة العرض التنفيذي للإدارة العليا — تحديث نظام تراسل (الهيئة العامة للأراضي)</text>
+  <text x="1546" y="63" text-anchor="end" fill="#cbd5e1" font-size="13.5">ملخص بصري غير تقني: الواقع الحالي • نقاط القوة • المخاطر العاجلة • البدائل الثلاثة • القرارات المطلوبة من الإدارة</text>
+
+  <!-- Card 1 (Top Right): What Exists & Strengths -->
+  <rect x="802" y="102" width="746" height="240" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <rect x="802" y="102" width="746" height="36" rx="10" fill="#166534"/>
+  <text x="1530" y="125" text-anchor="end" fill="#ffffff" font-size="14.5" font-weight="bold">1. ما لدينا حالياً ونقاط القوة التي سنحافظ عليها</text>
+  <text x="1530" y="160" text-anchor="end" fill="#1e293b" font-size="12.5" font-weight="bold">• الحجم الموثَّق: 13 مستخدماً نشطاً | 29 إدارة | 71 قسماً | 532 معاملة عقارية و5,236 إحالة</text>
+  <text x="1530" y="186" text-anchor="end" fill="#15803d" font-size="12">✓ دورة سجل عقاري واقعية متكاملة (استقبال ← إسقاط ← فرز ← إعلان ← تحصيل ← ختم)</text>
+  <text x="1530" y="210" text-anchor="end" fill="#15803d" font-size="12">✓ دقة تحويل هجري بأم القرى 99.98%+، ونظام حزم الوثائق (FaxColl) وأرشيف الصناديق بالعلامة المائية</text>
+  <text x="1530" y="234" text-anchor="end" fill="#15803d" font-size="12">✓ تدرج صلاحيات الرؤية الأربع، التوزيع المتعدد للصادر، والباركود لتسريع التداول</text>
+  <rect x="822" y="256" width="706" height="68" rx="7" fill="#ffffff" stroke="#86efac"/>
+  <text x="1514" y="280" text-anchor="end" fill="#14532d" font-size="12" font-weight="bold">التزام التحديث: نحفظ هذه المكاسب التشغيلية كاملةً ونُصلح ونُؤمِّن البنية التي تقف تحتها.</text>
+  <text x="1514" y="304" text-anchor="end" fill="#475569" font-size="11.5">تنبيه: خادم الإنتاج الفعلي (Aldiwan) لم يُفحص بعد — وأول خطوة فورية هي أخذ نسخة قراءة فقط منه.</text>
+
+  <!-- Card 2 (Top Left): Verified Problems & Risks -->
+  <rect x="32" y="102" width="746" height="240" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+  <rect x="32" y="102" width="746" height="36" rx="10" fill="#9f1239"/>
+  <text x="760" y="125" text-anchor="end" fill="#ffffff" font-size="14.5" font-weight="bold">2. لماذا التحديث عاجل؟ (أبرز المخاطر والمشاكل المؤكدة)</text>
+  <text x="760" y="160" text-anchor="end" fill="#881337" font-size="12" font-weight="bold">✗ خطر ضياع الأرشيف: قاعدة بنمط SIMPLE بلا نسخ مكتمل + استبعاد 100% من المرفقات (D:\mlafat)</text>
+  <text x="760" y="185" text-anchor="end" fill="#881337" font-size="12" font-weight="bold">✗ خطر توقف سنوي حتمي: تثبيت سنة 1447هـ في الكود يهدد العمل عند حلول 1448هـ</text>
+  <text x="760" y="210" text-anchor="end" fill="#881337" font-size="12">✗ ثغرات أمنية وقانونية: كلمات مرور مكشوفة، اتصال مباشر، و0 تسجيل لتعديل أو حذف المعاملات</text>
+  <text x="760" y="235" text-anchor="end" fill="#881337" font-size="12">✗ هدر تشغيلي: 95 إرجاعاً من التحصيل للإسقاط، 20.25 يوماً بالإعلان، وانقلاب المسارات 98.22%</text>
+  <text x="760" y="260" text-anchor="end" fill="#881337" font-size="12">✗ تآكل التاريخ: 10,333 سجلاً يتيماً، 2,004 ملاحظة ملوثة، وضياع أسماء 26 موظفاً سابقاً (62.47%)</text>
+  <text x="760" y="285" text-anchor="end" fill="#881337" font-size="12">✗ أعطال يومية: اختفاء برنامج المسح الضوئي، انهيار التصدير وتقرير All_waradFinl، وبطء الشاشات</text>
+  <rect x="52" y="298" width="706" height="30" rx="6" fill="#ffe4e6"/>
+  <text x="744" y="318" text-anchor="end" fill="#9f1239" font-size="11.5" font-weight="bold">المطلوب فوراً (Wave 0): نسخ احتياطي FULL + 3-2-1 وتدوير كلمات السر على Aldiwan قبل بدء البناء!</text>
+
+  <!-- Card 3 (Middle): 3 Architecture Options -->
+  <rect x="32" y="362" width="1516" height="214" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <rect x="32" y="362" width="1516" height="36" rx="10" fill="#1e3a8a"/>
+  <text x="1530" y="385" text-anchor="end" fill="#ffffff" font-size="14.5" font-weight="bold">3. الخيارات الثلاثة لبناء النظام الجديد (محايدة بانتظار قرار الإدارة DEC-014 بعد جرد العتاد)</text>
+
+  <rect x="1044" y="414" width="484" height="146" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="1512" y="440" text-anchor="end" fill="#14532d" font-size="13.5" font-weight="bold">الخيار أ (OPT-A): ويب متكامل أبسط (MVC)</text>
+  <text x="1512" y="464" text-anchor="end" fill="#334155" font-size="11.5">• تشغيل من المتصفح داخل الشبكة بلا تثبيت على الأجهزة</text>
+  <text x="1512" y="486" text-anchor="end" fill="#334155" font-size="11.5">• أقل تعقيد صيانة لفريق تقنية المعلومات وأسرع إنجاز</text>
+  <text x="1512" y="510" text-anchor="end" fill="#15803d" font-size="12" font-weight="bold">الجهد: 182–279–404 يوم-عمل | المدة: 18–26 أسبوعاً</text>
+  <text x="1512" y="534" text-anchor="end" fill="#64748b" font-size="11">الأنسب إذا كفت الماسحات الشبكية أو وكيل رفع مبسط</text>
+
+  <rect x="538" y="414" width="484" height="146" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="1006" y="440" text-anchor="end" fill="#1e3a8a" font-size="13.5" font-weight="bold">الخيار ب (OPT-B): معياري تفاعلي (Modular + SPA)</text>
+  <text x="1006" y="464" text-anchor="end" fill="#334155" font-size="11.5">• واجهة ويب تفاعلية متقدمة + فصل خدمات مهيأ للتوسع</text>
+  <text x="1006" y="486" text-anchor="end" fill="#334155" font-size="11.5">• مثالي لربط بوابة PropRequest* أو الفروع مستقبلاً</text>
+  <text x="1006" y="510" text-anchor="end" fill="#1d4ed8" font-size="12" font-weight="bold">الجهد: 215–340–505 يوم-عمل | المدة: 22–32 أسبوعاً</text>
+  <text x="1006" y="534" text-anchor="end" fill="#64748b" font-size="11">يتطلب مهارة أعلى في الواجهات وإدارة مساري بناء</text>
+
+  <rect x="52" y="414" width="464" height="146" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+  <text x="500" y="440" text-anchor="end" fill="#92400e" font-size="13.5" font-weight="bold">الخيار ج (OPT-C): سطح مكتب حديث + API آمن</text>
+  <text x="500" y="464" text-anchor="end" fill="#334155" font-size="11.5">• تطبيق ويندوز حديث شبيه باعتياد الموظفين (0 اتصال SQL)</text>
+  <text x="500" y="486" text-anchor="end" fill="#334155" font-size="11.5">• أقوى تكامل مباشر مع ماسحات USB وطابعات الباركود</text>
+  <text x="500" y="510" text-anchor="end" fill="#b45309" font-size="12" font-weight="bold">الجهد: 205–320–470 يوم-عمل | المدة: 21–30 أسبوعاً</text>
+  <text x="500" y="534" text-anchor="end" fill="#64748b" font-size="11">يحتاج نظام تحديث آلي على حواسيب المكاتب</text>
+
+  <!-- Card 4 (Bottom Right): Roadmap & Safeguards -->
+  <rect x="802" y="594" width="746" height="398" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+  <rect x="802" y="594" width="746" height="36" rx="10" fill="#334155"/>
+  <text x="1530" y="617" text-anchor="end" fill="#ffffff" font-size="14.5" font-weight="bold">4. كيف ننفذ ونرحل البيانات بأمان؟ (خارطة الطريق ودرع الترحيل)</text>
+  <text x="1530" y="654" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">• الخطوة 0 (MS-00 — 2-4 أسابيع): تأمين Aldiwan + فحص النسخة + جرد العتاد + توقيع القرارات</text>
+  <text x="1530" y="680" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">• البناء المتدرج (11 مرحلة): الأساس والأمن أولاً ← العقار والمراسلات وسير العمل ← التقارير وSLA ← الاختبار</text>
+  <text x="1530" y="706" text-anchor="end" fill="#0f172a" font-size="12.5" font-weight="bold">• القبول والإطلاق: تشغيل تجريبي (Pilot) مع الموظفين ← تدريب كامل ← قطع نهاية الأسبوع ومرافقة 72 ساعة</text>
+  <rect x="822" y="726" width="706" height="122" rx="8" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="1512" y="750" text-anchor="end" fill="#92400e" font-size="13" font-weight="bold">ضمانات ترحيل البيانات التاريخية (Zero Data Loss Guarantee):</text>
+  <text x="1512" y="774" text-anchor="end" fill="#78350f" font-size="11.5">1) الإبقاء على نسخة أصلية مجمدة للقراءة فقط من النظام القديم كمرجع قانوني</text>
+  <text x="1512" y="796" text-anchor="end" fill="#78350f" font-size="11.5">2) استنقاذ 2,004 ملاحظة، عكس 56 مساراً، وحفظ الـ 26 موظفاً سابقاً دون حذف مادي</text>
+  <text x="1512" y="818" text-anchor="end" fill="#78350f" font-size="11.5">3) 3 بروفات ترحيل + 10 بوابات تحقق + محضر مطابقة محاسبية 100% بتوقيع القانونية وIT</text>
+  <text x="1512" y="840" text-anchor="end" fill="#78350f" font-size="11.5">4) خطة تراجع فورية محمية في حال ظهور أي عائق عند القطع</text>
+  <text x="1530" y="882" text-anchor="end" fill="#1e3a8a" font-size="12" font-weight="bold">المزايا الجديدة المضمونة: سجل تدقيق لا يُمس • لوحة SLA • مسح ضوئي مدمج • QR كود • تدوير 1448هـ آلياً</text>
+  <text x="1530" y="908" text-anchor="end" fill="#64748b" font-size="11.5">ميزات مرفوضة لحماية الميزانية: تطبيق الجوال للمواطنين، الذكاء الاصطناعي، والبلوكشين (غير مبررة حالياً)</text>
+  <text x="1530" y="942" text-anchor="end" fill="#475569" font-size="11.5">الميزانية المالية: تُحدَّد بضرب أيام العمل (PD) في تكلفة الفريق المعتمدة لدى الهيئة، ولا تُطلق ساعة البناء</text>
+  <text x="1530" y="964" text-anchor="end" fill="#475569" font-size="11.5">بمواعيد تقويمية ملزمة قبل حسم MS-00 وفحص Aldiwan.</text>
+
+  <!-- Card 5 (Bottom Left): Decisions Required Today -->
+  <rect x="32" y="594" width="746" height="398" rx="10" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.8"/>
+  <rect x="32" y="594" width="746" height="36" rx="10" fill="#581c87"/>
+  <text x="760" y="617" text-anchor="end" fill="#ffffff" font-size="14.5" font-weight="bold">5. القرارات المطلوب حسمها من الإدارة في الاجتماع (15 بنداً في Decision Pack)</text>
+  <text x="760" y="656" text-anchor="end" fill="#3b0764" font-size="12.5" font-weight="bold">أ. تفويض الطوارئ الفوري (من الغد صباحاً):</text>
+  <text x="760" y="680" text-anchor="end" fill="#334155" font-size="11.5">1. تفعيل نسخ FULL + 3-2-1 وتدوير أسرار Aldiwan وتسليم نسخة فحص قراءة فقط (MGT-DEC-01)</text>
+  <text x="760" y="702" text-anchor="end" fill="#334155" font-size="11.5">2. اعتماد أهداف التعافي RPO&lt;=15m / RTO&lt;=2h وتكليف جرد الأجهزة OQ-027/028 (MGT-DEC-02/14)</text>
+
+  <text x="760" y="736" text-anchor="end" fill="#3b0764" font-size="12.5" font-weight="bold">ب. قرارات النطاق والبيانات الحاكمة:</text>
+  <text x="760" y="760" text-anchor="end" fill="#334155" font-size="11.5">3. فصل أم توحيد مسار السجل العقاري والمراسلات؟ (DEC-008) ومصير بوابة PropRequest* (DEC-009)</text>
+  <text x="760" y="782" text-anchor="end" fill="#334155" font-size="11.5">4. مصير الـ 10,333 سجل يتيم (رؤوس بديلة STUB أم أرشيف معزول؟ — DEC-007)</text>
+  <text x="760" y="804" text-anchor="end" fill="#334155" font-size="11.5">5. معالجة الـ 26 موظفاً سابقاً والأسماء المكررة (DEC-011) والـ 325+ تاريخاً شاذاً (DEC-012)</text>
+
+  <text x="760" y="838" text-anchor="end" fill="#3b0764" font-size="12.5" font-weight="bold">ج. الحوكمة، الإجراءات، والمعمارية:</text>
+  <text x="760" y="862" text-anchor="end" fill="#334155" font-size="11.5">6. اعتماد الأدوار وفصل المهام والوظيفة البديلة لـ"هاني نواس" في التوجيه الحر (DEC-010)</text>
+  <text x="760" y="884" text-anchor="end" fill="#334155" font-size="11.5">7. فرض قائمة تدقيق التحصيل (لمنع 95 إرجاعاً)، تفعيل SMS (+967)/SMTP (DEC-013)، وحذف MOD-10</text>
+  <text x="760" y="906" text-anchor="end" fill="#334155" font-size="11.5">8. اعتماد المعمارية (OPT-A / OPT-B / OPT-C — DEC-014) بمجرد وصول نتيجة جرد العتاد</text>
+
+  <rect x="52" y="926" width="706" height="48" rx="7" fill="#f3e8ff" stroke="#9333ea"/>
+  <text x="742" y="955" text-anchor="end" fill="#581c87" font-size="12.5" font-weight="bold">ملاحظة حوكمة: كافة الخانات بمصفوفة Decision_Pack.xlsx مفتوحة للتأشير الإداري الرسمي دون قرار مسبق منا.</text>
+</svg>

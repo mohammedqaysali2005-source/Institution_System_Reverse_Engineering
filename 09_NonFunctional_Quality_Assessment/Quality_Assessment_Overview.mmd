@@ -1,0 +1,32 @@
+﻿flowchart LR
+    subgraph SYS["النظام الحالي (As-Is Legacy Baseline)"]
+        APP["11نظام تراسل 2022.exe<br/>109 شاشات | 16,365 دالة | 0 Async"]
+        DB["Amran (SQL LocalDB)<br/>40 جدولاً | 0 FK | 0 Non-PK Idx"]
+        BKP["النسخ والاستعادة<br/>SIMPLE Model | D:\Backup\ | بلا تحقق"]
+    end
+
+    subgraph CRIT["فجوات الجودة الحرجة (Critical NFR Blockers)"]
+        C1["الأداء والتوسع<br/>196 SELECT* | 841 LIKE '%<br/>0 Pagination | RCSI OFF"]
+        C2["الموثوقية وسلامة البيانات<br/>0 SQL Transactions | 10,333-12,336 يتيم<br/>files_out Crash | update_delt Bug"]
+        C3["الأمان والتدقيق<br/>كلمات نصية | SQLi | مفتاح '123'<br/>logs = 6 صفوف فقط"]
+        C4["النسخ والتعافي والإتاحية<br/>RPO/RTO غير معرّف | إغفال المرفقات<br/>8 EXEs مفقودة | All_waradFinl Crash"]
+    end
+
+    subgraph TARGET["مستهدفات الجودة للنظام الجديد (To-Be NFR Targets)"]
+        T1["أداء واستجابة <= 500ms<br/>Pagination + Covering Indexes + Async"]
+        T2["سلامة وموثوقية عالية<br/>FKs + Transactions + Unit Tests"]
+        T3["أمان وتدقيق شامل<br/>Argon2id + Backend API + RBAC + Audit"]
+        T4["استمرارية وتعافٍ موثق<br/>FULL Recovery + 3-2-1 Backup + DR Test"]
+    end
+
+    APP --> C1
+    APP --> C2
+    DB --> C1
+    DB --> C2
+    DB --> C3
+    BKP --> C4
+
+    C1 --> T1
+    C2 --> T2
+    C3 --> T3
+    C4 --> T4
